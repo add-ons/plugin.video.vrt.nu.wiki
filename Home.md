@@ -15,4 +15,5 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 - Add programs per channel/brand (so we have Eén, Canvas, Ketnet Junior, Ketnet, Sporza?)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
 - Move away completely from web scraping ?
-- Content disappears regularly, maybe a menu item "Last chance to watch" could be useful ?
+- Content disappears regularly, maybe a menu item "Last chance to watch" could be useful?
+- Could addon's be added to the list of startup window? (would be a nice feature)
