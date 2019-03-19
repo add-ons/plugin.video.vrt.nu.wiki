@@ -4,7 +4,7 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 - [[Autostart]]
 - [[DRM]]
 - [[Proxy caching]]
-- [[Troubleshoot]]
+- [[Troubleshooting]]
 
 ## Development
 - [[Ideas]]
