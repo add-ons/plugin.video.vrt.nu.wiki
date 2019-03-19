@@ -6,5 +6,8 @@
 
 ## Refactor codebase
 - Maybe we can add docstrings to everything first?
-- Probably easiest if we sit together to discuss this first?
-- Add more integration tests
+- Can we move our code out of *resources/lib* ?
+- Probably easiest if we sit together to discuss refactoring codebase first?
+- Add more unit tests
+  - Test everything (that doesn't require credentials) automatically
+  - Test with credentials (either from Kodi, or stored in a private file)
