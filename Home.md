@@ -9,6 +9,7 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 ## Refactor codebase
 - Maybe we can add docstrings to everything first?
 - Probably easiest if we sit together to discuss this first?
+- Add more integration tests
 
 ## Interesting ideas
 - Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)
@@ -23,3 +24,4 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 - Move away completely from web scraping ?
 - Content disappears regularly, maybe a menu item "Last chance to watch" could be useful?
 - Could addon's be added to the list of startup window? (would be a nice feature)
+- Would be useful to easily get to the current/last stream played (for debugging purposes)
