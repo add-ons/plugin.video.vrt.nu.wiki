@@ -2,7 +2,7 @@
 - [[Autostart]]
 - [[DRM]]
 - [[Proxy caching]]
-- [[Troubleshoot]]
+- [[Troubleshooting]]
 
 **Development**
 - [[Ideas]]
