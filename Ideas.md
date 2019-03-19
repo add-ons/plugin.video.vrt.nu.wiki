@@ -1,4 +1,3 @@
-# Interesting ideas
 ## Visual improvements
 - Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)
 - Add category description (just repeat category name)
