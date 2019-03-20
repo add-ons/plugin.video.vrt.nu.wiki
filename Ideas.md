@@ -1,6 +1,6 @@
 ## Visual improvements
 - ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
-- ~Add category description (just repeat category name)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
+- ~Add category description (just repeat category name)~
 ## New menu items
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
