@@ -8,7 +8,7 @@
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Disappearing content** when content is expected to disappear soon
 ## Features
-- Move away completely from web scraping ?
+- **Move away completely from web scraping!**
 - Add full proxy support (currently everything using Requests is not proxied)
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
