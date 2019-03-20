@@ -9,3 +9,4 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 ## Development
 - [[Ideas]]
 - [[Roadmap]]
+- [[Test plan]]
