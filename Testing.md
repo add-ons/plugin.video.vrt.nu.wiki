@@ -30,7 +30,17 @@ This will perform some basic sanity checks of your (modified) code and then crea
 
 Finally you can transfer this zip package to your Kodi system (if needed) and install it in Kodi.
 
+    $ scp -rp plugin.video.vrt.nu-1.6.0-fd627b8.zip root@kodi01:
+
 **Add-ons** » **Install from zip file**
 
 In Kodi the best way to reload an addon is by loading another addon first, and then return to the VRT.NU addon.
 This guarantees no older code is still active.
+
+### Tip: Semi-automating zip package installation
+
+An easy way to install a zip file on a remote Kodi system is by running:
+
+    $ ssh root@kodi01 kodi-send -a InstallFromZip
+
+This will pop up the "Install from zip file"  window so you can select the right zip package and install it with ease.
