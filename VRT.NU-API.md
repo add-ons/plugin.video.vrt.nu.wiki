@@ -5,6 +5,13 @@ The VRT is using some kind of ElasticSearch instance. This can be discovered fro
 
 This public API seems limited, like shown here: https://www.vrt.be/etc/clientlibs/components/search.js
 
+## Domains
+The VRT.NU API is using the following domains:
+- search.vrt.be
+- vrtnu-api.vrt.be
+
+They are not entirely interchangeable, it seems the **vrtnu-api.vrt.be** is a proxy for requests to **search.vrt.be**.
+
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
 
