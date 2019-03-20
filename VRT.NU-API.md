@@ -8,9 +8,9 @@ This public API seems limited, like shown here: https://www.vrt.be/etc/clientlib
 ## Domains
 The VRT.NU API is using the following domains:
 - search.vrt.be
-- vrtnu-api.vrt.be
+- vrtnu-api.vrt.be (Reverse proxy for search.vrt.be)
 
-They are not entirely interchangeable, it seems the **vrtnu-api.vrt.be** is a proxy for requests to **search.vrt.be**.
+It is probably better to use the **vrtnu-api.vrt.be** for all requests.
 
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
