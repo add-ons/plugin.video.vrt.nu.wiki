@@ -28,9 +28,11 @@ This will perform some basic sanity checks of your (modified) code and then crea
 
 ## Transfer, install and test
 
-Finally you can transfer this zip package to your Kodi system (if needed) and install it in Kodi.
+Finally you can transfer this zip package to your Kodi system (if needed).
 
     $ scp -rp plugin.video.vrt.nu-1.6.0-fd627b8.zip root@kodi01:
+
+And install it in Kodi:
 
 **Add-ons** » **Install from zip file**
 
