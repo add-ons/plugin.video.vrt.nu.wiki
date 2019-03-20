@@ -1,6 +1,6 @@
 # Testing the latest code
 
-It is not that hard to test the latest master branch code when making changes to the VRT.NU addon.
+It is not that hard to test the latest master branch code for testing or when improving the VRT.NU addon.
 
 ## Preparation
 
