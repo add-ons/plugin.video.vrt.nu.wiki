@@ -11,3 +11,4 @@ This is the collaboration space for the VRT.NU Kodi Addon.
 - [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
+- [[VRT.NU API]]
