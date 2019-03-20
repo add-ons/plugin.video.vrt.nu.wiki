@@ -1,7 +1,6 @@
 ## Visual improvements
-- Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)
-  - It would be nice to reuse the images from the Videos section (when hovering TV shows, Playlists, Files)
-- Add category description (just repeat category name)
+- ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
+- ~Add category description (just repeat category name)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
 ## New menu items
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
