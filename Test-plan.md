@@ -19,3 +19,4 @@ These tests can only be run from a private system.
 It requires your credentials to be stored somewhere and then used by unit tests.
 
 ### Test when removing existing tokens
+To ensure tokens are recreated correctly, tests should be performed with and without tokens.
