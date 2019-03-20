@@ -13,3 +13,6 @@ From time to time this plugin will check and update the existing Widevine librar
 To enable the 720p live streams using DRM, please enable them in the addon's settings page:
 
 **Settings - VRT Nu** » **DRM** » **Use DRM for 720p HD-quality livestreams**
+
+## More information
+- [The script.module.inputstreamhelper project](https://github.com/emilsvennesson/script.module.inputstreamhelper)
