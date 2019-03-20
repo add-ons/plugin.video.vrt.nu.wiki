@@ -1,6 +1,6 @@
 # How to enable autostart for the VRT.NU addon
 
-You can make Kodi perform actions on startup by creating a *autoexec.py* file in your Kodi userdata directory.
+You can make Kodi perform actions on startup by creating an *autoexec.py* file in your Kodi userdata directory.
 
 On a typical Linux system this path would be:
 - *~/.kodi/userdata/autoexec.py*
