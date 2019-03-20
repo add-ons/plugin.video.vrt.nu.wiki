@@ -2,14 +2,14 @@
 - ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
 - When Live TV channel is added to favourites, use text-logo (instead of screenshot)
 ## New menu items
+- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Sporza?)
+- Add a **Search** menu item
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
-- Add a **Search** menu item
-- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Sporza?)
 - Add a **Disappearing content** when content is expected to disappear soon
 ## Features
-- Add full proxy support (currently everything using Requests is not proxied)
-- Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
 - Move away completely from web scraping ?
-- Could addons be added to the list of startup window? (would be a nice feature)
+- Add full proxy support (currently everything using Requests is not proxied)
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
+- Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
+- Could addons be added to the list of startup window? (would be a nice feature)
