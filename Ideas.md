@@ -10,7 +10,14 @@
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - Use TV show fanart for season/episode listing
   - Use Category fanart for program listing
-- When Live TV channel is added to favourites, use text-logo (instead of screenshot)
+- Indicate geo-blocked content
+  [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
+- Add more video metadata
+  [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
+- Add support for NOT_AVAILABLE_YET episodes (greyed out)
+- ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
+  [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
+- Go back to using VRT channel logos for live streams
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, MNM, Studio Brussel)
 - Add a **Search** menu item
