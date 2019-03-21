@@ -11,7 +11,7 @@
   - Use Category fanart for program listing
 - When Live TV channel is added to favourites, use text-logo (instead of screenshot)
 ## New menu items
-- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Sporza?)
+- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, MNM, Studio Brussel)
 - Add a **Search** menu item
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
