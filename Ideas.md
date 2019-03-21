@@ -14,6 +14,7 @@
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
 - Add more video metadata
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
+  - Display in plot when content is expected to be removed (assetOffTime)
 - Add support for NOT_AVAILABLE_YET episodes (greyed out)
 - ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
