@@ -1,6 +1,8 @@
 ## Visual improvements
-- ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~ [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
-- Keep static order in main menu (not sorted alphabetically)
+- ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~
+  [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
+- ~Keep static order in main menu (not sorted alphabetically)~
+  [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
 - Show Menu listing/Directory fanart
   - Use TV show fanart for season/episode listing
   - Use Category fanart for program listing
