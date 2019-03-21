@@ -1,12 +1,13 @@
 ## Visual improvements
 - ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~
   [#73](https://github.com/pietje666/plugin.video.vrt.nu/pull/73)
-- Keep static order in main menu (not sorted alphabetically)
+- ~Keep static order in main menu (not sorted alphabetically)~
   [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
-- Set correct Menu listing/Directory content type (so context menu fits content)
+- ~Set correct Menu listing/Directory content type (so context menu fits content)~
   [#81](https://github.com/pietje666/plugin.video.vrt.nu/pull/81)
 - Add directory icons for main menu and live menu
-- Show Menu listing/Directory fanart
+- ~Show Menu listing/Directory fanart~
+  [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - Use TV show fanart for season/episode listing
   - Use Category fanart for program listing
 - When Live TV channel is added to favourites, use text-logo (instead of screenshot)
