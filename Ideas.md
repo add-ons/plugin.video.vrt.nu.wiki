@@ -5,6 +5,7 @@
   [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
 - Set correct Menu listing/Directory content type (so context menu fits content)
   [#81](https://github.com/pietje666/plugin.video.vrt.nu/pull/81)
+- Add directory icons for main menu and live menu
 - Show Menu listing/Directory fanart
   - Use TV show fanart for season/episode listing
   - Use Category fanart for program listing
