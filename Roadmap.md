@@ -35,7 +35,6 @@ This would bring us from:
 |   |   |   `-- vrtplayer
 |   |   `-- media
 |   `-- vrtnutests
-|       `-- examples
 `-- plugin.video.vrt.nu.packagemaker
 ```
 to:
