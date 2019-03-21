@@ -16,6 +16,11 @@
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Continue watching** or **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Disappearing content** when content is expected to disappear soon
+## Live channels
+- Add Sporza live stream
+- Add Ketnet live stream
+- Add MNM live stream
+- Add Studio Brussel live stream
 ## Features
 - **Move away completely from web scraping!**
 - Add full proxy support (currently everything using Requests is not proxied)
