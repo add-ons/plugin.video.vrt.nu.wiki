@@ -42,13 +42,14 @@ to:
 .
 |-- packagemaker
 |-- plugin.video.vrt.nu
-|   |-- helperobjects
-|   |-- kodiwrappers
-|   |-- resources
-|   |   |-- language
-|   |   |   |-- resource.language.en_gb
-|   |   |   `-- resource.language.nl_nl
-|   |   `-- media
-|   `-- vrtplayer
+|   |-- lib
+|   |   |-- helperobjects
+|   |   |-- kodiwrappers
+|   |   `-- vrtplayer
+|   `-- resources
+|       |-- language
+|       |   |-- resource.language.en_gb
+|       |   `-- resource.language.nl_nl
+|       `-- media
 `-- test
 ```
