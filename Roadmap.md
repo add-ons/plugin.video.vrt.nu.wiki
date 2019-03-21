@@ -16,7 +16,7 @@
 - Move *plugin.video.vrt.nu/vrtnutests/* into *test/*
   - This moves the tests outside of the codebase (since we don't need to package those)
   - Also makes it easier to test our codebase (while excluding tests)
-- Move *plugin.video.vrt.nu/lib/resources/** into *plugin.video.vrt.nu/*
+- Move *plugin.video.vrt.nu/resources/lib/** into *plugin.video.vrt.nu/*
   - This moves our own classes into a cleaner namespace, and is easier to develop IMO
 - Rename *plugin.video.vrt.nu.packagemaker/* into *packagemaker/*
   - I find it confusing that it appears as a plugin, which it is not
