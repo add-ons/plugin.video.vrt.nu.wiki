@@ -10,11 +10,10 @@
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - Use TV show fanart for season/episode listing
   - Use Category fanart for program listing
-- Indicate geo-blocked content
+- ~Indicate in plot geo-blocked content~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
-- Add more video metadata
+- ~Indicate in plot when content is disappearing the next 3 months~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
-  - Display in plot when content is expected to be removed (assetOffTime)
 - Add support for NOT_AVAILABLE_YET episodes (greyed out)
 - ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
