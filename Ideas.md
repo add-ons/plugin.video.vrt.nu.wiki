@@ -31,7 +31,8 @@
 - Add Studio Brussel live stream
 ## Features
 - **Move away completely from web scraping!**
-- Add full proxy support (currently everything using Requests is not proxied)
+- ~Add full proxy support (currently everything using Requests is not proxied)~
+  [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
 - Could addons be added to the list of startup window? (would be a nice feature)
