@@ -24,7 +24,7 @@ This will perform some basic sanity checks of your (modified) code and then crea
 
 ## Make a zip package on Windows
 
-&lt;to be done&gt;
+You can create a zip package by running MakeZipWindows.bat from the root plugin.video.vrt.nu folder
 
 ## Transfer, install and test
 
