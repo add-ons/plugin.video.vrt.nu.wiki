@@ -6,7 +6,7 @@
 
 ## Refactor codebase
 - Maybe we can add docstrings to everything first?
-- Can we move our code out of *resources/lib* ?
+- ~Can we move our code out of *resources/lib* ?~
 - Probably easiest if we sit together to discuss refactoring codebase first?
 - Add more unit tests
   - Test everything (that doesn't require credentials) automatically
