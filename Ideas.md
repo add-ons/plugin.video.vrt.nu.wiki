@@ -36,4 +36,4 @@
 - Add addon-specific proxy support or disable global proxy settings
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
-- Could addons be added to the list of startup window? (would be a nice feature)
+- Could addons be added to the settings list of startup window?
