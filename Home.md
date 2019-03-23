@@ -3,7 +3,7 @@
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-yellow.svg)](https://opensource.org/licenses/GPLv3)
 [![Contributors](https://img.shields.io/github/contributors/pietje666/plugin.video.vrt.nu.svg)](https://github.com/pietje666/plugin.video.vrt.nu/graphs/contributors)
 
-This is the collaboration space for the VRT.NU Kodi Addon.
+This is the collaborative space for the VRT.NU Kodi Addon.
 
 ## Documentation
 - [[Autostart]]
