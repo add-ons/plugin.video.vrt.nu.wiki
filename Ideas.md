@@ -34,13 +34,5 @@
 - ~Add full proxy support (currently everything using Requests is not proxied)~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
 - Add addon-specific proxy support or disable global proxy settings
-- Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate (see: https://github.com/jelly/plugin.video.fosdem/blob/master/addon.py#L56)
-- Improve logging messages
-  - Currently some log messages as NOTICE don't make any sense to end-users (should be using INFO or DEBUG)
-  - Make an overview of what needs to be logged as ERROR, NOTICE, INFO or DEBUG
-    - Specific valuable information to end-users as NOTICE (e.g. all accessed URLs and their usage!)
-    - INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)
-    - DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)
-- Would be useful to easily get to the current/last stream played (for debugging purposes)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
 - Could addons be added to the settings list of startup window?
