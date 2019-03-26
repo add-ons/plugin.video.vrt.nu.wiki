@@ -11,3 +11,11 @@
 - Add more unit tests
   - Test everything (that doesn't require credentials) automatically
   - Test with credentials (either from Kodi, or stored in a private file)
+- Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate (see: https://github.com/jelly/plugin.video.fosdem/blob/master/addon.py#L56)
+- Improve logging messages
+  - Currently some log messages as NOTICE don't make any sense to end-users (should be using INFO or DEBUG)
+  - Make an overview of what needs to be logged as ERROR, NOTICE, INFO or DEBUG
+    - Specific valuable information to end-users as NOTICE (e.g. all accessed URLs and their usage!)
+    - INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)
+    - DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)
+- Would be useful to easily get to the current/last stream played (for debugging purposes)
