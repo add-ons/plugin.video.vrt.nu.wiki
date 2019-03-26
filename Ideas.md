@@ -9,7 +9,7 @@
 - ~Show Menu listing/Directory fanart~
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - Use TV show fanart for season/episode listing
-  - Use Category fanart for program listing
+  - ~Use Category fanart for program listing~ *Confusing*
 - ~Indicate in plot geo-blocked content~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
 - ~Indicate in plot when content is disappearing the next 3 months~
