@@ -34,6 +34,7 @@
 - ~Add full proxy support (currently everything using Requests is not proxied)~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
 - Add addon-specific proxy support or disable global proxy settings
+- Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate (see: https://github.com/jelly/plugin.video.fosdem/blob/master/addon.py#L56)
 - Improve logging messages
   - Currently some log messages as NOTICE don't make any sense to end-users (should be using INFO or DEBUG)
   - Make an overview of what needs to be logged as ERROR, NOTICE, INFO or DEBUG
