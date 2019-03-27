@@ -4,7 +4,7 @@
 
 ## Automatic updates
 By default your Kodi setup will update its repositories **once every day (every 24 hours)**.
-If a newer version is available and you did not disable automatic updates of the addon, your Kodi will automatically update the VRT.NU addon to the latest available version.
+If a newer version is available and you did not disable automatic updates, your Kodi will automatically update the VRT.NU addon to the latest available version.
 
 ## Get an update faster
 If you know a newer version has been released, you can speed up this automatic update.
