@@ -25,6 +25,9 @@ The Search API gives access to all program info, e.g. https://search.vrt.be/sear
 ### Recent listing
 - List 50 most recent episodes from ketnet: https://vrtnu-api.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
+### Dotted notation
+You can use dot notation in facets to navigate a level deeper in the JSON data:
+- https://vrtnu-api.vrt.be/search?i=video&facets[programTags.title]=Kinderen
 
 ## Suggest API
 The Suggest API gives access to short program info, e.g. https://search.vrt.be/suggest?q=waes
