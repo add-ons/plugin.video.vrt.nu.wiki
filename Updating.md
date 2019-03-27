@@ -1,5 +1,7 @@
 # Updating your VRT.NU addon
 
+**This ought to work out-of-the-box.**
+
 ## Automatic updates
 By default your Kodi setup will be updating its repositories **every 6 hours (4 times a day)**.
 If a newer version is available and you did not disable automatic updates of the addon, your Kodi will automatically update the VRT.NU addon to the latest available version.
