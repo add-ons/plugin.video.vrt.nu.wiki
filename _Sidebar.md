@@ -3,6 +3,7 @@
 - [[DRM]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
+- [[Updating]]
 
 **Development**
 - [[Ideas]]
