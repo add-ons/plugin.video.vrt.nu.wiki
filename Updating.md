@@ -8,7 +8,7 @@ If a newer version is available and you did not disable automatic updates of the
 
 ## Get an update faster
 If you know a newer version has been released, you can speed up this automatic update.
-Simple go to the following menu:
+Simply go to the following menu:
 
 **Settings** » **Add-ons** » **Install from repository** » **Kodi Add-on repository**
 
