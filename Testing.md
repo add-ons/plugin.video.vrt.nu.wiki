@@ -34,7 +34,7 @@ Finally you can transfer this zip package to your Kodi system (if needed).
 
 And install it in Kodi:
 
-**Add-ons** » **Install from zip file**
+**Settings** » **Add-ons** » **Install from zip file**
 
 ### Tip: Semi-automating zip package installation
 
