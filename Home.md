@@ -10,6 +10,7 @@ This is the collaborative space for the VRT.NU Kodi Addon.
 - [[DRM]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
+- [[Updating]]
 
 ## Development
 - [[Ideas]]
