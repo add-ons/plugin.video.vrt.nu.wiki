@@ -3,16 +3,17 @@
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-yellow.svg)](https://opensource.org/licenses/GPLv3)
 [![Contributors](https://img.shields.io/github/contributors/pietje666/plugin.video.vrt.nu.svg)](https://github.com/pietje666/plugin.video.vrt.nu/graphs/contributors)
 
-This is the collaborative space for the VRT.NU Kodi Addon.
+# VRT.NU Kodi Add-on
+This is the collaborative space for the VRT.NU Kodi Add-on.
 
-## Documentation
+## Add-on Documentation
 - [[Autostart]]
 - [[DRM]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
 - [[Updating]]
 
-## Development
+## Add-on Development
 - [[Ideas]]
 - [[Roadmap]]
 - [[Test plan]]
