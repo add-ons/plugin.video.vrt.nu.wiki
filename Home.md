@@ -6,14 +6,14 @@
 # VRT.NU Kodi Add-on
 This is the collaborative space for the VRT.NU Kodi Add-on.
 
-## Add-on Documentation
+## Documentation
 - [[Autostart]]
 - [[DRM]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
 - [[Updating]]
 
-## Add-on Development
+## Development
 - [[Ideas]]
 - [[Roadmap]]
 - [[Test plan]]
