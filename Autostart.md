@@ -27,7 +27,7 @@ xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
 
 Possible actions include:
 - For the **A-Z** listing, use `action=listingaztvshows`
-- For the **Categories** listing, use: `action=listingcategories
+- For the **Categories** listing, use: `action=listingcategories`
 - For the **Live TV** listing, use: `action=listinglive`
 - For the **Recently added** listing, use `action=listingepisode&video_url=recent`
 - For a specific TV show listing, use: `action=listingcategorytvshows&video_url=<video>`
