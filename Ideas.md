@@ -25,8 +25,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#106](https://github.com/pietje666/plugin.video.vrt.nu/issues/106)
 - Include **TV-Gids** information into the Live stream listing
   - It would be nice if the description of the live stream could show:
-    - What show was running before (what you missed) *greyed out*
-    - What show is running now *bold*
+    - What show was running before (what you missed) *(greyed out)*
+    - What show is running now *(bold)*
     - What show(s) are running next
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
