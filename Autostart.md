@@ -17,7 +17,15 @@ xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu)')
 ```
 
 ## Starting within a menu
-You can also go directly inside one of the menus, by using one of the following actions:
+You can also go directly inside one of the menus, by specifying an action:
+
+Add the statements below to this *autoexec.py* file.
+```python
+import xbmc
+xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
+```
+
+Possible actions include:
 - For the **A-Z** listing, use `action=listingaztvshows`
 - For the **Categories** listing, use: `action=listingcategories
 - For the **Live TV** listing, use: `action=listinglive`
@@ -25,12 +33,6 @@ You can also go directly inside one of the menus, by using one of the following 
 - For a specific TV show listing, use: `action=listingcategorytvshows&video_url=<video>`
 - For a specific Episode listing, use: `action=listingepisode&video_url=<video>`
 - To play a video, use: `action=play&video_url=<video>&video_id=<id>&publication_id=<id>`
-
-Add the statements below to this *autoexec.py* file.
-```python
-import xbmc
-xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
-```
 
 ## More information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
