@@ -43,4 +43,6 @@ The Suggest API gives access to short program info, e.g. https://search.vrt.be/s
 - List episodes by season: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
 
 ## Screenshot API
-- Channel screenshot: https://vrtnu-api.vrt.be/screenshots/een.jpg
+- Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
+- Canvas: https://vrtnu-api.vrt.be/screenshots/canvas.jpg
+- Ketnet: https://vrtnu-api.vrt.be/screenshots/ketnet.jpg
