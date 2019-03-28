@@ -3,7 +3,7 @@
 ## Easy install
 The VRT.NU Kodi addon ships in the default **Kodi Add-ons repository**.
 
-In Kodi, simply **Search add-ons** for `VRT NU`, and install the add-on.
+In Kodi, simply **Search add-ons** for `VRT`, and install the add-on.
 
 ## Installing from a ZIP file
 Alternatively, you can download a ZIP archive from the [GitHub releases](https://github.com/pietje666/plugin.video.vrt.nu/releases)
