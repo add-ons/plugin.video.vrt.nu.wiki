@@ -9,7 +9,7 @@ The steps are easy:
 
 Use that username and password to enter in the plugin settings when prompted.
 
-## Signing in when using a Google or Facebook VRT.NU account
+## Using an existing Google or Facebook VRT.NU account
 This plugin currently only supports signing in using the first method (user name and password). If you already have a VRT NU account and sign in with another method, it is easy to get a password:
 
 - Sign out of your VRT NU account by clicking [here](https://token.vrt.be/vrtnulogout?destination=https://www.vrt.be/vrtnu/)
