@@ -27,10 +27,15 @@
 - Add a **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Last chance watching** menu item for content that is disappearing soon
 ## Live channels
-- Add Sporza live stream
-- Add Ketnet live stream
-- Add MNM live stream
-- Add Studio Brussel live stream
+- See [live channels](https://services.vrt.be/videoplayer/r/live.json)
+  - What is the purpose of the *geo* streams? Redundancy or geo-blocking ? (live-aka.vrtcdn.be vs live-b.lwc.vrtcdn.be)
+  - Should we have a toggle for this or fallback mechanism ? 
+- Add [Nieuws stream](https://live-aka.vrtcdn.be/groupa/live/3fb07b82-f3a3-4c93-8c26-6ac0d4588c2e/live.isml/.m3u8)
+- Add [Journaal stream](https://live-aka.vrtcdn.be/groupa/live/5c84cb7c-c801-487d-bccc-b8d84d5538c1/live.isml/.m3u8)
+- Add [Sporza live stream](https://live-vrt.akamaized.net/groupa/live/7d5f0e4a-3429-4861-91d4-aa3229d7ad7b/live_aes.isml/.m3u8)
+- Add Ketnet Junior live stream
+- Add [MNM live stream](https://live-aka.vrtcdn.be/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8)
+- Add [Studio Brussel live stream](https://live-aka.vrtcdn.be/groupb/live/0f394a26-c87d-475e-8590-e9c6e79b28d9/live.isml/.m3u8)
 ## Features
 - **Move away completely from web scraping!**
 - ~Add full proxy support (currently everything using Requests is not proxied)~
