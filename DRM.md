@@ -1,6 +1,6 @@
 # How to enable DRM playback on VRT.NU addon
 
-**This ought to work out-of-the-box.**
+**This ought to work out-of-the-box on Kodi v17 (Krypton) and Kodi v18 (Leia).**
 
 Some streams on VRT.NU are DRM-protected, this includes the 720p live streams.
 
