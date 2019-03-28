@@ -13,7 +13,7 @@ It is probably better to use the **vrtnu-api.vrt.be** for all requests.
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
 
-The Search API returns JSON, but does not set the correct content-type, this causes browsers to show it as plain test.
+The Search API returns JSON information and content-type *application/json*.
 
 ### Category listing
 - https://search.vrt.be/search?size=150&facets[categories]=docu
@@ -32,7 +32,7 @@ You can use dot notation in facets to navigate a level deeper in the JSON data:
 ## Suggest API
 The Suggest API gives access to short program info, e.g. https://search.vrt.be/suggest?q=waes
 
-The Suggest API returns JSON, but does not set the correct content-type, this causes browsers to show it as plain test.
+The Suggest API returns JSON information and content-type *application/json*.
 
 ### A-Z listing
 - Example A-Z listing: https://search.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
