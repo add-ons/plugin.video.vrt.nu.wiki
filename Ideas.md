@@ -18,7 +18,8 @@
 - Add support for NOT_AVAILABLE_YET episodes (greyed out)
 - ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
-- Go back to using VRT channel logos for live streams
+- ~Go back to using VRT channel logos for live streams~
+  [#106](https://github.com/pietje666/plugin.video.vrt.nu/issues/106)
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, MNM, Studio Brussel)
 - Add a **Search** menu item
