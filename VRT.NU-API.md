@@ -42,6 +42,38 @@ The Suggest API gives access to short program info, e.g. https://search.vrt.be/s
 - Detect multiple seasons by facets/buckets in episode list: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
 - List episodes by season: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
 
+## VRT API parameters
+This is a limited list, there are more parameters to be used.
+Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
+
+### i
+- **value:** _video_ or _corporate_
+- index, select which index to search, to search VRT NU this value is always **video**, to search corporate vrt.be website, use **corporate**
+
+### q
+- **query:** keywords for your search query
+
+### size
+- **value:** integer between 1 and 150
+- size, number of results per page, maximum value is 150.
+- Defaults to 10.
+
+### from
+- **value:** integer between 1 and ...
+- from, the starting index of the hits to return, combined with parameter size you can browse all results.
+- Defaults to 0.
+
+### order
+- **value:** _desc_ or _asc_
+- **order:** sort search results descending or ascending.  Defaults to desc
+
+### facets[key]=[values]
+- **value:** keys and values from the api
+- facets, narrow down results by providing keys and values, it's possible combine multiple "facets" in one query
+- examples:
+  - `facets[brands]=[radio1,stubru]`
+  - `facets[brands]=[een]&facets[formattedBroadcastShortDate]=18/02`
+
 ## Screenshot API
 - Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
 - Canvas: https://vrtnu-api.vrt.be/screenshots/canvas.jpg
