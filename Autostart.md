@@ -18,8 +18,6 @@ xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu)')
 
 ## Starting within a menu
 You can also go directly inside one of the menus, by specifying an action:
-
-Add the statements below to this *autoexec.py* file.
 ```python
 import xbmc
 xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
