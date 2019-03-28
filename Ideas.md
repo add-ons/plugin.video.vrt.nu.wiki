@@ -11,8 +11,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add overlay directory icons for main menu and live menu
 - ~Show Menu listing/Directory fanart~
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
-  - Use TV show fanart for season/episode listing
-  - Use TV show group fanart as fanart (background) for episode listing
+  - Use TV show group thumbnail as thumbnail (background) and fanart for season listing
+  - Use TV show group thumbnail as fanart (background) for episode listing
+    (This would show a different thumbnail and background for episodes !)
   - ~Use Category fanart for program listing~ *Confusing*
 - ~Indicate in plot geo-blocked content~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
