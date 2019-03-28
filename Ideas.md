@@ -18,7 +18,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
 - ~Indicate in plot when content is disappearing the next 3 months~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
-- Add support for NOT_AVAILABLE_YET episodes (greyed out)
+- Add support for NOT_AVAILABLE_YET episodes *(greyed out)*
 - ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
 - ~Go back to using VRT channel logos for live streams~
