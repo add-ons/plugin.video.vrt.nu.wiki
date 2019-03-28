@@ -27,7 +27,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - It would be nice if the description of the live stream could show:
     - What show was running before (what you missed) *(greyed out)*
     - What show is running now *(bold)*
-    - What show(s) are running next
+    - What show is running next
+    - What show(s) are running next *(greyed out)*
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
 - Add a **Search** menu item
