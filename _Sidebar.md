@@ -1,6 +1,8 @@
 **Documentation**
 - [[Autostart]]
+- [[Credentials]]
 - [[DRM]]
+- [[Installing]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
 - [[Updating]]
