@@ -1,4 +1,4 @@
-We welcome others to help out or contribute with any of the below ideas.
+We welcome others to contribute or help out with any of the below ideas.
 If you have more ideas, feel free to add them here, or discuss them in a [GitHub issue](https://github.com/pietje666/plugin.video.vrt.nu/issues/new?template=propose_feature.md).
 
 ## Visual improvements
