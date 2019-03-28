@@ -8,7 +8,9 @@ This is the collaborative space for the VRT.NU Kodi Add-on.
 
 ## Documentation
 - [[Autostart]]
+- [[Credentials]]
 - [[DRM]]
+- [[Installing]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
 - [[Updating]]
