@@ -1,9 +1,7 @@
 # VRT.NU API documentation
-*A lot of the information below was discovered by testing. The original discussion leading up to this is available in [PR #57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57).*
+*The original discussion leading up to this is available in [PR #57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57).*
 
-The VRT is using some kind of ElasticSearch instance. This can be discovered from [inducing an error](https://search.vrt.be/search?facets[programUrl]=test&facets[programUrl]=test).
-
-This public API seems limited, like shown here: https://www.vrt.be/etc/clientlibs/components/search.js
+The VRT is using an ElasticSearch instance. The public API seems limited, like shown here: https://www.vrt.be/etc/clientlibs/components/search.js
 
 ## Domains
 The VRT.NU API is using the following domains:
