@@ -5,10 +5,11 @@
   [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
 - ~Set correct Menu listing/Directory content type (so context menu fits content)~
   [#81](https://github.com/pietje666/plugin.video.vrt.nu/pull/81)
-- Add directory icons for main menu and live menu
+- Add overlay directory icons for main menu and live menu
 - ~Show Menu listing/Directory fanart~
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - Use TV show fanart for season/episode listing
+  - Use TV show group fanart as fanart (background) for episode listing
   - ~Use Category fanart for program listing~ *Confusing*
 - ~Indicate in plot geo-blocked content~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
