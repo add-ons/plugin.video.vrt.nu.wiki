@@ -1,5 +1,5 @@
 We welcome others to help out or contribute with any of the below ideas.
-If you have more ideas, feel free to add them here, or discuss them in a [GitHub issue](https://github.com/pietje666/plugin.video.vrt.nu/issues/new).
+If you have more ideas, feel free to add them here, or discuss them in a [GitHub issue](https://github.com/pietje666/plugin.video.vrt.nu/issues/new?template=propose_feature.md).
 
 ## Visual improvements
 - ~Add logo/description for the main menu items (A-Z, Categories, Live TV, Most recent)~
