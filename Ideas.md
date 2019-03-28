@@ -21,7 +21,7 @@
 - ~Go back to using VRT channel logos for live streams~
   [#106](https://github.com/pietje666/plugin.video.vrt.nu/issues/106)
 ## New menu items
-- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, MNM, Studio Brussel)
+- Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
 - Add a **Search** menu item
 - Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
 - Add a **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
