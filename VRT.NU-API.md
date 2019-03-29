@@ -25,6 +25,9 @@ The Search API only accepts GET requests and returns JSON information using cont
 ### Recent listing
 - List 50 most recent episodes from ketnet: https://vrtnu-api.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
+### Everything
+- https://search.vrt.be/search?q=/.*n/
+
 ### Dotted notation
 You can use dot notation in facets to navigate a level deeper in the JSON data:
 - https://vrtnu-api.vrt.be/search?i=video&facets[programTags.title]=Kinderen
@@ -95,6 +98,10 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
   - one of: AVAILABLE
 - **allowedRegion**
   - one of: BE, WORLD
+
+## Requests
+Requests are limited to a maximum size of 150 entries.
+
 
 ## Screenshot API
 - Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
