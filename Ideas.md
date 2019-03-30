@@ -16,7 +16,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - ~Use TV show group thumbnail as fanart (background) for episode listing
     (This would show a different thumbnail and background for episodes !)~
     [#115](https://github.com/pietje666/plugin.video.vrt.nu/pull/115)
-  - ~Use Category fanart for program listing~ *Confusing*
+  - ~Use Category fanart for program listing~ *(confusing)*
 - ~Indicate in plot geo-blocked content~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
 - ~Indicate in plot when content is disappearing the next 3 months~
