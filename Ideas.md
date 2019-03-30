@@ -8,7 +8,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
 - ~Set correct Menu listing/Directory content type (so context menu fits content)~
   [#81](https://github.com/pietje666/plugin.video.vrt.nu/pull/81)
-- Add overlay directory icons for main menu and live menu
+- Add overlay directory icons for main menu and live menu *(don't work)*
 - ~Show Menu listing/Directory fanart~
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - ~Use TV show group thumbnail as thumbnail (background) and fanart for season listing~
