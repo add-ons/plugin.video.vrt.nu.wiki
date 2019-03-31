@@ -22,7 +22,7 @@ If the latest release is not yet available in the Kodi Addon repository, you can
 
 then select the ZIP file.
 
-## Running the master branch
+## Running the latest development tree (master branch)
 By far the easiest way to test the latest and greatest code is by downloading the master branch ZIP archive.
 You can do this from the GitHub project page using the **Clone or download** button and clicking [Download ZIP](https://github.com/pietje666/plugin.video.vrt.nu/archive/master.zip).
 
