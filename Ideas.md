@@ -32,6 +32,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     - What show is running now *(bold)*
     - What show is running next
     - What show(s) are running next *(greyed out)*
+- ~Add screenshots~
+  [#108](https://github.com/pietje666/plugin.video.vrt.nu/issues/108)
+
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
 - Add a **Search** menu item
