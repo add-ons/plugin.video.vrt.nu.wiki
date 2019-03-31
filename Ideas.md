@@ -50,6 +50,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Studio Brussel live stream
 ## Features
 - **Move away completely from web scraping!**
+- Translate to French and German
 - ~Add full proxy support (currently everything using Requests is not proxied)~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
 - Multi-page in **Recent** listing
