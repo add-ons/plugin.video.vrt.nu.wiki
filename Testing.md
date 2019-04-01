@@ -55,4 +55,4 @@ This will pop up the "Install from zip file"  window so you can select the right
 ## Reloading the VRT.NU addon before testing
 
 In Kodi the best way to reload an addon is by loading another addon first, and then return to the VRT.NU addon.
-This guarantees no older code is still active.
+This guarantees the addon is started afresh.
