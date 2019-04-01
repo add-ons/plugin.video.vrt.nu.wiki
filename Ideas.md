@@ -34,6 +34,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     - What show(s) are running next *(greyed out)*
 - ~Add screenshots~
   [#108](https://github.com/pietje666/plugin.video.vrt.nu/issues/108)
+- Skip to first item in the menu (not the parent folder item *..*)
+  - Menus look better without parent folder items at the moment
+  - Or add fanart to parent folder if possible
+  - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
 
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
