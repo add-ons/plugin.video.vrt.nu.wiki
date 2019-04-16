@@ -4,6 +4,7 @@
 - [[DRM]]
 - [[Installing]]
 - [[Proxy caching]]
+- [[Recording]]
 - [[Troubleshooting]]
 - [[Updating]]
 
