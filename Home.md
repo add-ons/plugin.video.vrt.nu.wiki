@@ -12,6 +12,7 @@ This is the collaborative space for the VRT.NU Kodi Add-on.
 - [[DRM]]
 - [[Installing]]
 - [[Proxy caching]]
+- [[Recording]]
 - [[Troubleshooting]]
 - [[Updating]]
 
