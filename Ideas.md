@@ -13,8 +13,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - ~Use TV show group thumbnail as thumbnail (background) and fanart for season listing~
     [#115](https://github.com/pietje666/plugin.video.vrt.nu/pull/115)
-  - ~Use TV show group thumbnail as fanart (background) for episode listing
-    (This would show a different thumbnail and background for episodes !)~
+  - ~Show a different thumbnail (background) and fanart for episodes~
     [#115](https://github.com/pietje666/plugin.video.vrt.nu/pull/115)
   - ~Use Category fanart for program listing~ *(confusing)*
 - ~Indicate in plot geo-blocked content~
