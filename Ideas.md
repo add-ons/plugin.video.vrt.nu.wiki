@@ -62,7 +62,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - **Move away completely from web scraping!**
   [#57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57)
 - Translate to French and German
-- ~Add full proxy support (currently everything using Requests is not proxied)~
+- ~Add full proxy support~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
 - Multi-page in **Recent** listing
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
