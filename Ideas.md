@@ -26,14 +26,14 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
 - ~Go back to using VRT channel logos for live streams~
   [#106](https://github.com/pietje666/plugin.video.vrt.nu/issues/106)
+- ~Add plugin screenshots~
+  [#108](https://github.com/pietje666/plugin.video.vrt.nu/issues/108)
 - Include **TV-Gids** information into the Live stream listing
   - It would be nice if the description of the live stream could show:
     - What show was running before (what you missed) *(greyed out)*
     - What show is running now *(bold)*
     - What show is running next
     - What show(s) are running next *(greyed out)*
-- ~Add screenshots~
-  [#108](https://github.com/pietje666/plugin.video.vrt.nu/issues/108)
 - Skip to (or select) first item in the menu (not the parent folder item *..*)
   - Menus look better without parent folder items at the moment
   - Or add fanart to parent folder if possible
