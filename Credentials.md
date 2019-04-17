@@ -17,3 +17,6 @@ This plugin currently only supports signing in using the first method (user name
 - Click the **Wachtwoord vergeten?** hyperlink, and enter your email address.
 
 You will receive an email that allows you to set a password. Use that password to enter in the plugin settings when prompted.
+
+## Related information
+- [[Geo-locked content|Geo-locked]]
