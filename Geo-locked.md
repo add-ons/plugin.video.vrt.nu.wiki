@@ -1,0 +1,2 @@
+# Geo-locked content
+Some VRT.NU content is accessible worldwide, but most content is geo-locked (geographically locked) to Belgium. However, if you register on the VRT.NU website and use your credentials in the VRT.NU Kodi addon you can access *Geo-locked* content from within Europe, just as you would from the VRT.NU website.
