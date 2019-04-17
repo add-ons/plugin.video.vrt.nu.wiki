@@ -60,6 +60,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 ## Features
 - **Move away completely from web scraping!**
   [#57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57)
+  - Only used for live-streams and category-listing
 - Translate to French and German
 - ~Add full proxy support~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
