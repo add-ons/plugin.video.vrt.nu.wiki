@@ -32,5 +32,5 @@ Possible actions include:
 - For a specific Episode listing, use: `action=listingepisode&video_url=<video>`
 - To play a video, use: `action=play&video_url=<video>&video_id=<id>&publication_id=<id>`
 
-## More information
+## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
