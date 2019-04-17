@@ -8,3 +8,7 @@ Most (if not all) geo-locked content is also [[DRM protected|DRM]].
 - VRT content licensed to others (or valuable to be licensed to others)
 - Sport events (e.g. cycling, tennis, football)
 - Live TV streams
+
+## Related information
+- [VRT: Ik kan in het buitenland geen aangekochte programma's herbekijken op VRT NU](https://www.vrt.be/nl/heb-je-een-vraag/ik-kan-in-het-buitenland-geen-aangekochte-programma-s-herbekijke/)
+- [EU: Portability of digital services](http://www.consilium.europa.eu/nl/press/press-releases/2017/06/08/portability-of-digital-services/)
