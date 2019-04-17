@@ -2,6 +2,7 @@
 - [[Autostart]]
 - [[Credentials]]
 - [[DRM]]
+- [[Geo-locked]]
 - [[Installing]]
 - [[Proxy caching]]
 - [[Troubleshooting]]
