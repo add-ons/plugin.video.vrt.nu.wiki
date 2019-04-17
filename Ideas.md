@@ -42,9 +42,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 ## New menu items
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
 - Add a **Search** menu item
-- Add a **Popular content** menu item (like is visible on https://www.vrt.be/vrtnu/)
-- Add a **Recommended for you** menu item (like is visible on https://www.vrt.be/vrtnu/)
+- Add a **Popular content** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/)
+- Add a **Recommended for you** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/)
 - Add a **Last chance watching** menu item for content that is disappearing soon
+- Add a **TV-Gids** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/)
+
 ## Live channels
 - See [live channels](https://services.vrt.be/videoplayer/r/live.json)
   - What is the purpose of the *geo* streams? Redundancy or geo-blocking ? (live-aka.vrtcdn.be vs live-b.lwc.vrtcdn.be)
@@ -55,6 +57,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Ketnet Junior live stream
 - Add MNM live stream
 - Add Studio Brussel live stream
+
 ## Features
 - **Move away completely from web scraping!**
 - Translate to French and German
