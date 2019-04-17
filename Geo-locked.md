@@ -1,2 +1,10 @@
 # Geo-locked content
-Some VRT.NU content is accessible worldwide, but most content is geo-locked (geographically locked) to Belgium. However, if you register on the VRT.NU website and use your credentials in the VRT.NU Kodi addon you can access *Geo-locked* content from within Europe, just as you would from the VRT.NU website.
+Some VRT.NU content is accessible worldwide, but most content is geo-locked (geographically locked) to Belgium. However, if you [[register on the VRT.NU website|Credentials]] using a Belgium phone number and use these credentials in the VRT.NU Kodi addon you can access *Geo-locked* content anywhere from within Europe, just as you would from the VRT.NU website.
+
+Most (if not all) geo-locked content is also [[DRM protected|DRM]].
+
+## List of geo-locked content
+- 3rd party content licensed to VRT (restricted to its audience)
+- VRT content licensed to others (or valuable to be licensed to others)
+- Sport events (e.g. cycling, tennis, football)
+- Live TV streams
