@@ -46,6 +46,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Recommended for you** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/))
 - Add a **Last chance watching** menu item for content that is disappearing soon
 - Add a **TV-Gids** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/))
+  - EPG data available from https://www.vrt.be/bin/epg/schedule.2019-04-17.json
 
 ## Live channels
 - See [live channels](https://services.vrt.be/videoplayer/r/live.json)
