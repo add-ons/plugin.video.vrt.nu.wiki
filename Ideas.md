@@ -28,6 +28,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add plugin screenshots~
   [#108](https://github.com/pietje666/plugin.video.vrt.nu/issues/108)
 - Include **TV-Gids** information into the Live stream listing
+  - EPG data available from: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
   - It would be nice if the description of the live stream could show:
     - What show was running before (what you missed) *(greyed out)*
     - What show is running now *(bold)*
