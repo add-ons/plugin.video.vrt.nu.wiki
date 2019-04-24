@@ -119,3 +119,8 @@ Requests are limited to a maximum size of 150 entries.
 ## Various other links
 - Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
 - Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
+
+## Interesting errors
+- https://vrtnu-api.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
+- https://search.vrt.be/search?facets%5BprogramUrl%5D=test&facets%5BprogramUrl%5D=test
+- https://vrtnu-api.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
