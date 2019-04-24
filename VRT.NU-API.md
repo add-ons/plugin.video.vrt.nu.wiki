@@ -10,6 +10,12 @@ The VRT.NU API is using the following domains:
 
 It is probably better to use the **vrtnu-api.vrt.be** for all requests.
 
+## Channel listing
+These are the internal channel codes (e.g. as used for EPG):
+- Eén: 08
+- Canvas: 1H
+- Ketnet: 09
+
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
 
@@ -102,8 +108,14 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 ## Requests
 Requests are limited to a maximum size of 150 entries.
 
-
 ## Screenshot API
 - Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
 - Canvas: https://vrtnu-api.vrt.be/screenshots/canvas.jpg
 - Ketnet: https://vrtnu-api.vrt.be/screenshots/ketnet.jpg
+
+## EPG API
+- EPG information: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
+
+## Various other links
+- Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
+- Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
