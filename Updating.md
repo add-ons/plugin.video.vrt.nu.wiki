@@ -15,7 +15,7 @@ Or click to the left to select **Check for updates**.
 
 This will update the repository that holds the VRT.NU addon and it will cause the addon to update to the latest version available.
 
-## Manual installation
+## Manual updating
 ### Installing other releases
 If the latest release is not yet available in the Kodi Addon repository, you can download a newer released ZIP file from our [GitHub releases page](https://github.com/pietje666/plugin.video.vrt.nu/releases), transfer it to your Kodi system and install it manually:
 
