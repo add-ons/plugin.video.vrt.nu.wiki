@@ -21,7 +21,7 @@ If the latest release is not yet available in the Kodi Addon repository, you can
 
 **Settings** » **Add-ons** » **Install from zip file**
 
-then select the ZIP file you justdownloaded.
+then select the ZIP file you just downloaded.
 
 ### Running the latest development tree (master branch)
 By far the easiest way to test the latest and greatest code is by downloading the master branch ZIP archive.
