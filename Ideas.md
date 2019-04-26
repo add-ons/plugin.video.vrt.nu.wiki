@@ -38,6 +38,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Menus look better without parent folder items at the moment
   - Or add fanart to parent folder if possible
   - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
+- Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/tv-gids/))~
