@@ -12,9 +12,9 @@ It is probably better to use the **vrtnu-api.vrt.be** for all requests.
 
 ## Channel listing
 These are the internal channel codes (e.g. as used for EPG):
-- Eén: 08
+- Eén: O8
 - Canvas: 1H
-- Ketnet: 09
+- Ketnet: O9
 
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
