@@ -41,13 +41,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 
 ## New menu items
-- ~Add a **TV-Gids** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/tv-gids/))~
+- ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
   [#142](https://github.com/pietje666/plugin.video.vrt.nu/issues/142)
 - Add a **Channels** menu item (with channels/brands: Eén, Canvas, Ketnet Junior, Ketnet, Radio 1, Studio Brussel, MNM)
 - Add a **Search** menu item
 - Add a **Last chance watching** or **Soon to disappear** menu item for content that is disappearing soon
-- Add a **Popular content** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/))
-- Add a **Recommended for you** menu item (like on [VRT.NU website](https://www.vrt.be/vrtnu/))
+- Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
+- Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
 ## Live channels
 - See [live channels](https://services.vrt.be/videoplayer/r/live.json)
