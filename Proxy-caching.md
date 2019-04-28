@@ -2,7 +2,7 @@
 Some organizations (e.g. schools) may want to cache specific streams to save on bandwidth.
 
 Just configure your proxy server to proxy only specific domains.
-Streaming data for VRT.NU uses the following domains:
+Streaming data for VRT NU uses the following domains:
 - images.vrt.be
 - live-cf-vrt.akamaized.net
 - ondemand-cf-vrt.akamaized.net
