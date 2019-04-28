@@ -4,8 +4,8 @@
 [![Contributors](https://img.shields.io/github/contributors/pietje666/plugin.video.vrt.nu.svg)](https://github.com/pietje666/plugin.video.vrt.nu/graphs/contributors)
 [![Donate!](https://img.shields.io/static/v1.svg?label=&message=Donate!&color=lightgrey&logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6C58R2PNAWTNW&source=url)
 
-# VRT.NU Kodi Add-on
-This is the collaborative space for the VRT.NU Kodi Add-on.
+# VRT NU Kodi Add-on
+This is the collaborative space for the VRT NU Kodi Add-on.
 
 ## Documentation
 - [[Autostart]]
@@ -22,4 +22,4 @@ This is the collaborative space for the VRT.NU Kodi Add-on.
 - [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
-- [[VRT.NU API]]
+- [[VRT NU API]]
