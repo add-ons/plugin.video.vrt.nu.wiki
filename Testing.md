@@ -52,7 +52,7 @@ An easy way to install a zip file on a remote Kodi system is by running:
 
 This will pop up the "Install from zip file"  window so you can select the right zip package and install it with ease.
 
-## Reloading the VRT.NU addon before testing
+## Reloading the VRT NU addon before testing
 
 In Kodi the best way to reload an addon is by loading another addon first, and then return to the VRT.NU addon.
 This guarantees the addon is started afresh.
