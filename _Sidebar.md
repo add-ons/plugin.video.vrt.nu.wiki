@@ -13,7 +13,7 @@
 - [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
-- [[VRT.NU API]]
+- [[VRT NU API]]
 
 **Other links**<br/>
 [Facebook](https://www.facebook.com/kodivrtnu/),
