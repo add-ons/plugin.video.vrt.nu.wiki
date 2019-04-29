@@ -8,7 +8,7 @@ In Kodi, simply **Search add-ons** for `VRT`, and install the add-on.
 ## Installing from a ZIP file
 Alternatively, you can download a ZIP archive from the [GitHub releases](https://github.com/pietje666/plugin.video.vrt.nu/releases)
 or the [Kodi plugin page](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0) and install it directly in Kodi
-using the **Install via Zip** option.
+using the **Install from zip file** option.
 
 Information about [[Updating]] or [[Testing]] the addon is available in this Wiki.
 
