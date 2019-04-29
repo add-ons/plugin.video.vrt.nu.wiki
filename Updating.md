@@ -31,5 +31,6 @@ You can do this from the GitHub project page using the **Clone or download** but
 See [Testing](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Testing) on how to create a ZIP file from a specific branch to modify, improve and test.
 
 ## Related information
+- [VRT NU addon releases](https://github.com/pietje666/plugin.video.vrt.nu/releases)
 - [Kodi repo-plugins requests](https://github.com/xbmc/repo-plugins/pulls)
 - [Kodi add-on repository](https://mirrors.kodi.tv/addons/)
