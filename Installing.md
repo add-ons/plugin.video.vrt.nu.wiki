@@ -11,3 +11,6 @@ or the [Kodi plugin page](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0) 
 using the **Install via Zip** option.
 
 Information about [[Updating]] or [[Testing]] the addon is available in this Wiki.
+
+## Related information
+- [Official Kodi add-on page](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)
