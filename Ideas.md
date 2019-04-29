@@ -40,6 +40,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Reload TV guide page after watching episode from TV guide (so it updates with newer episodes)
+- Include [Kodi White Studio Icons](https://kodi.tv/addon/image-collections/studio-icons-white) as dependency
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
