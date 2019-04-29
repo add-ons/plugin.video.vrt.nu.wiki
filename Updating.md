@@ -8,7 +8,7 @@ By default your Kodi setup will update its repositories **once every day (every 
 ### Get your updates faster
 You can manually trigger a repository update to get your updates faster. Simply go to the following menu:
 
-**Settings** » **Add-ons** » **Install from repository** » **Kodi Add-on repository**
+> **Settings** » **Add-ons** » **Install from repository** » **Kodi Add-on repository**
 
 Either right-click on **Kodi Add-on repository** and select **Check for updates** in the context-menu.
 Or click to the left to select **Check for updates**.
@@ -19,7 +19,7 @@ This will update the repository that holds the VRT.NU addon and it will cause th
 ### Installing other releases
 If the latest release is not yet available in the Kodi Addon repository, you can download a newer released ZIP file from our [GitHub releases page](https://github.com/pietje666/plugin.video.vrt.nu/releases), transfer it to your Kodi system and install it manually:
 
-**Settings** » **Add-ons** » **Install from zip file**
+> **Settings** » **Add-ons** » **Install from zip file**
 
 then select the ZIP file you just downloaded.
 
