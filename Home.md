@@ -7,7 +7,7 @@
 # VRT NU Kodi Add-on
 This is the collaborative space for the VRT NU Kodi Add-on.
 
-## Documentation
+## User Documentation
 - [[Autostart]]
 - [[Credentials]]
 - [[DRM]]
