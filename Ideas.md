@@ -8,7 +8,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#80](https://github.com/pietje666/plugin.video.vrt.nu/pull/80)
 - ~Set correct Menu listing/Directory content type (so context menu fits content)~
   [#81](https://github.com/pietje666/plugin.video.vrt.nu/pull/81)
-- Add overlay directory icons for main menu and live menu *(don't work)*
 - ~Show Menu listing/Directory fanart~
   [#82](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
   - ~Use TV show group thumbnail as background and fanart for season listing~
@@ -20,7 +19,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
 - ~Indicate in plot when content is disappearing the next 3 months~
   [#86](https://github.com/pietje666/plugin.video.vrt.nu/pull/82)
-- Add support for NOT_AVAILABLE_YET episodes *(greyed out)*
 - ~When Live TV channel is added to favourites, use text-logo (instead of screenshot)~
   [#84](https://github.com/pietje666/plugin.video.vrt.nu/pull/84)
 - ~Go back to using VRT channel logos for live streams~
@@ -39,7 +37,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Or add fanart to parent folder if possible
   - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
-- Reload TV guide page after watching episode from TV guide (so it updates with newer episodes)
+- ~Reload TV guide page after watching episode from TV guide (so it updates with newer episodes)~
 - Include [Kodi White Studio Icons](https://kodi.tv/addon/image-collections/studio-icons-white) as dependency
 
 ## New menu items
@@ -78,3 +76,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add addon-specific proxy support or disable global proxy settings
 - Could addons be added to the settings list of startup window?
   (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827))
+
+## Kodi Plugin API shortcomings
+- Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
+- Impossible to set the menu list sort order default (ascending/descending)
+- Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
+- Fanart does not work on ".." (Parent directory) while visually that looks better
+- Add overlay directory icons for main menu and live menu *(don't work)*
