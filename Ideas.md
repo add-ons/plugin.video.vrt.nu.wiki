@@ -72,6 +72,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
+  [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
 - Integrate with IMDB or TVDB data to augment existing metadata
 - Add addon-specific proxy support or disable global proxy settings
 - Could addons be added to the settings list of startup window?
