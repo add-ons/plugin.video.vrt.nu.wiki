@@ -57,8 +57,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Journaal stream
 - Add Sporza live stream (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222))
 - Add Ketnet Junior live stream
-- Add MNM live stream
-- Add Studio Brussel live stream
+- ~Add Studio Brussel and MNM live stream~
+  [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
 
 ## Features
 - **Move away completely from web scraping!**
