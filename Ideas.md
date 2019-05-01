@@ -50,15 +50,15 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
 ## Live channels
+- ~Add Studio Brussel and MNM live stream~
+  [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
 - See [live channels](https://services.vrt.be/videoplayer/r/live.json)
   - What is the purpose of the *geo* streams? Redundancy or geo-blocking ? (live-aka.vrtcdn.be vs live-b.lwc.vrtcdn.be)
   - Should we have a toggle for this or fallback mechanism ?
-- Add Nieuws stream
-- Add Journaal stream
-- Add Sporza live stream (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222))
-- Add Ketnet Junior live stream
-- ~Add Studio Brussel and MNM live stream~
-  [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
+  - Add Nieuws and Journaal streams *(Do not work, maybe replace with last Journaal and Weer?)*
+  - Add Sporza live stream *(No longer works, maybe only when sport events like WK, EK or Olympics?)*
+    - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
+  - Add Ketnet Junior live stream *(Never existed)*
 
 ## Features
 - ~Do not rely on web scraping only~
