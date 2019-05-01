@@ -1,7 +1,7 @@
 # VRT NU API documentation
 *The original discussion leading up to this is available in [PR #57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57).*
 
-The VRT is using an ElasticSearch instance. The public API seems limited, like shown here: https://www.vrt.be/etc/clientlibs/components/search.js
+The VRT NU API is using an ElasticSearch instance. The public API seems limited, like shown here: https://www.vrt.be/etc/clientlibs/components/search.js
 
 ## Domains
 The VRT NU API is using the following domains:
@@ -9,12 +9,6 @@ The VRT NU API is using the following domains:
 - vrtnu-api.vrt.be (Reverse proxy for search.vrt.be)
 
 It is probably better to use the **vrtnu-api.vrt.be** for all requests.
-
-## Channel listing
-These are the internal channel codes (e.g. as used for EPG):
-- Eén: O8
-- Canvas: 1H
-- Ketnet: O9
 
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
@@ -89,7 +83,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
   - `facets[brands]=[radio1,stubru]`
   - `facets[brands]=[een]&facets[formattedBroadcastShortDate]=18/02`
 
-## Facets
+### Facets
 - **brands**
   - one of: een, canvas, ketnet, ketnet-jr, vrtnws, radio1, radio2, klara, stubru, mnm
 - **categories**
@@ -105,7 +99,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - **allowedRegion**
   - one of: BE, WORLD
 
-## Requests
+### Requests
 Requests are limited to a maximum size of 150 entries.
 
 ## Screenshot API
@@ -115,6 +109,18 @@ Requests are limited to a maximum size of 150 entries.
 
 ## EPG API
 - EPG information: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
+
+## Services API
+This API is accessible through: https://services.vrt.be/
+
+### VideoPlayer live streams
+- https://services.vrt.be/videoplayer/r/live.json
+
+### Channel listing
+These are the internal channel codes (e.g. as used for EPG):
+- Eén: O8
+- Canvas: 1H
+- Ketnet: O9
 
 ## Various other links
 - Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
