@@ -61,9 +61,12 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
 
 ## Features
-- **Move away completely from web scraping!**
+- ~Do not rely on web scraping only~
   [#57](https://github.com/pietje666/plugin.video.vrt.nu/issues/57)
-  - Only used for live-streams and category-listing
+  - ~For categories listings we implemented a hard-coded list as a fallback~
+    [#161](https://github.com/pietje666/plugin.video.vrt.nu/issues/161)
+  - ~For live stream support we implemented a hard-coded fallback mechanism~
+    [#168](https://github.com/pietje666/plugin.video.vrt.nu/issues/168)
 - Translate to French and German
 - ~Add full proxy support~
   [#87](https://github.com/pietje666/plugin.video.vrt.nu/pull/87)
