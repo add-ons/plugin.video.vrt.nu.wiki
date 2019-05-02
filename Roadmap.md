@@ -22,3 +22,16 @@
     - INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)
     - DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
+
+## Routing support
+Currently I foresee the following entry points:
+- /category
+- /category/&lt;category&gt;
+- /channels
+- /channels/&lt;channel&gt;
+- /play/&lt;url&gt;
+- /program *(a-z listing)*
+- /program/&lt;program&gt; *(episode listing)*
+- /tvguide
+- /tvguide/&lt;date&gt;
+- /tvguide/&lt;date&gt;/&lt;channel&gt
