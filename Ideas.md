@@ -51,14 +51,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
 ## Live channels
-See [live channels](https://services.vrt.be/videoplayer/r/live.json)
 - ~Add Studio Brussel and MNM live stream~
   [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
 - ~Add Sporza live stream *(No longer works, maybe only when sport events like WK, EK or Olympics?)*~
   [#170](https://github.com/pietje666/plugin.video.vrt.nu/issues/170)
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
-- Add Nieuws and Journaal streams *(Do not work, maybe replace with last Journaal, Update and Weer episode ?)*
-- Add Ketnet Junior live stream *(Never existed)*
 
 ## Features
 - ~Do not rely on web scraping only~
