@@ -73,8 +73,9 @@ See [live channels](https://services.vrt.be/videoplayer/r/live.json)
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
-- Add radio channels (wouldn't be a video plugin anymore, maybe have 2 plugins?)
+- ~Add radio channels~
   [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
+  - See **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio)**
 - Integrate with IMDB or TVDB data to augment existing metadata
 - Add addon-specific proxy support or disable global proxy settings
 - Could addons be added to the settings list of startup window?
