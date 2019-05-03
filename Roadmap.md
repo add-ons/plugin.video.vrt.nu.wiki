@@ -6,6 +6,7 @@
 - ~Document proxy caching for schools~
 
 ## Refactor codebase
+Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/milestone/1) for more information.
 - Maybe we can add docstrings to everything first?
 - ~Can we move our code out of *resources/lib* ?~ *(unwanted)*
 - ~Restructure source tree to be used as an addon~
