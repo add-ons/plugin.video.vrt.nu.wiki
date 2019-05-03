@@ -11,7 +11,6 @@ Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/
 - ~Can we move our code out of *resources/lib* ?~ *(unwanted)*
 - ~Restructure source tree to be used as an addon~
   [#102](https://github.com/pietje666/plugin.video.vrt.nu/issues/102)
-- Probably easiest if we sit together to discuss refactoring codebase first?
 - Add more unit tests
   - Test everything (that doesn't require credentials) automatically
   - Test with credentials (either from Kodi, or stored in a private file)
@@ -23,16 +22,3 @@ Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/
     - INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)
     - DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)
 - Would be useful to easily get to the current/last stream played (for debugging purposes)
-
-## Routing support
-Currently I foresee the following entry points:
-- /category
-- /category/&lt;category&gt;
-- /channels
-- /channels/&lt;channel&gt;
-- /play/&lt;url&gt;
-- /program *(a-z listing)*
-- /program/&lt;program&gt; *(episode listing)*
-- /tvguide
-- /tvguide/&lt;date&gt;
-- /tvguide/&lt;date&gt;/&lt;channel&gt
