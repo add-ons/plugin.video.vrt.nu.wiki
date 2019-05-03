@@ -69,8 +69,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add radio channels~
   [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
   - See **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio)**
+- ~Multi-page in **Recent** listing~
+  [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - Translate to French and German
-- Multi-page in **Recent** listing
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
