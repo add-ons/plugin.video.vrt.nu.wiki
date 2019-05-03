@@ -28,6 +28,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Reload TV guide page after watching episode from TV guide (so it updates with newer episodes)~
 - ~Include [Kodi White Studio Icons](https://kodi.tv/addon/image-collections/studio-icons-white) as dependency~
   [#171](https://github.com/pietje666/plugin.video.vrt.nu/issues/171)
+- ~Multi-page in **Recent** listing~
+  [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - Include **TV-Gids** information into the Live stream listing
   - EPG data available from: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
   - It would be nice if the description of the live stream could show:
@@ -69,16 +71,12 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add radio channels~
   [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
   - See **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio)**
-- ~Multi-page in **Recent** listing~
-  [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Integrate with IMDB or TVDB data to augment existing metadata
 - Add addon-specific proxy support or disable global proxy settings
-- Could addons be added to the settings list of startup window?
-  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827))
 
 ## Kodi Plugin API shortcomings
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
@@ -91,4 +89,5 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
 - Current design is old/broken, restarting the script for every menu-call is not very efficient
 - We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
+  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827))
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting strings)
