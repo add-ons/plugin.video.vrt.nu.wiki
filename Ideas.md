@@ -85,3 +85,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
 - Fanart does not work on ".." (Parent directory) while visually that looks better
 - Add overlay directory icons for main menu and live menu *(don't work)*
+- The `setContent` interface is confusing and inadequate
+- Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
+- Current design is old/broken, restarting the script for every menu-call is not very efficient
