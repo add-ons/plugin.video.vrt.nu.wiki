@@ -90,3 +90,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
 - Current design is old/broken, restarting the script for every menu-call is not very efficient
 - We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
+- Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting strings)
