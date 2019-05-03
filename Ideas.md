@@ -88,3 +88,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - The `setContent` interface is confusing and inadequate
 - Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
 - Current design is old/broken, restarting the script for every menu-call is not very efficient
+- We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
