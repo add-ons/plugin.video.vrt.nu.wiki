@@ -76,6 +76,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
 - Add a setting to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
+- Create automated repositories for our plugins
+  [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
