@@ -78,6 +78,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
+- Add support for bandwidth-based stream selection (inputstream.adaptive)
+  [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
+- Add support for Kodi HTTP bandwidth limitation (urllib/urllib3)
+  [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
 - Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
