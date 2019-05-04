@@ -49,7 +49,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add a **Channels** menu item (with all channels/brands, incl Sporza, Ketnet Junior, etc.)~
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
 - Add a **Search** menu item
-- Add a **Last chance watching** or **Soon to disappear** menu item for content that is disappearing soon
+- Add a **Last chance watching**/**Soon to disappear** menu item for content that is disappearing soon
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
