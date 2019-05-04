@@ -71,6 +71,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add radio channels~
   [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
   - See **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio)**
+- Add a setting to select channel limit
+  - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
 - Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
