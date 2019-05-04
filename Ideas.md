@@ -53,13 +53,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **My programs** menu item [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
-
-## Live channels
-- ~Add Studio Brussel and MNM live stream~
-  [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
-- ~Add Sporza live stream *(No longer works, maybe only when sport events like WK, EK or Olympics?)*~
-  [#170](https://github.com/pietje666/plugin.video.vrt.nu/issues/170)
-  - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
+  - Allow the user to follow and unfollow programs using a context-menu
+  - Synchronize the VRT NU follow list with our own cached copy
+  - Add **A-Z**, **Recent** and **Last chance** submenu item
 
 ## Features
 - ~Do not rely on web scraping only~
@@ -73,6 +69,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add radio channels~
   [#162](https://github.com/pietje666/plugin.video.vrt.nu/pull/162)
   - See **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio)**
+- ~Add Studio Brussel and MNM live stream~
+  [#166](https://github.com/pietje666/plugin.video.vrt.nu/issues/166)
+- ~Add Sporza live stream *(No longer works, maybe only when sport events like WK, EK or Olympics?)*~
+  [#170](https://github.com/pietje666/plugin.video.vrt.nu/issues/170)
+  - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
 - Add a setting to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
 - Translate to French and German
