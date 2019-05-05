@@ -4,7 +4,7 @@
 - [[DRM]]
 - [[Geo-locked]]
 - [[Installing]]
-- [[Proxy caching]]
+- [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
 
