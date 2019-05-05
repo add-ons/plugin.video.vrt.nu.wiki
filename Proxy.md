@@ -3,12 +3,12 @@
 ## Configuring your proxy
 This Kodi addon supports the global proxy configuration settings of Kodi. You can configure your proxy in Kodi in:
 
-> **Settings** > **System** > **Internet** > **Proxy**
+> **Settings** > **System** > **Internet access** > **Use a proxy server**
 
 Normally a proxy is not required to use this addon, however some organizations only allow Internet access using a proxy server.
 
 
-## Using a SOCKS proxy
+### Using a SOCKS proxy
 If your organization is using a SOCKS proxy, you need to install the **script.module.pysocks** Kodi library.
 On Windows you also need the **script.module.win_inet_pton** Kodi library for this to work.
 
