@@ -15,7 +15,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[DRM]]
 - [[Geo-locked]]
 - [[Installing]]
-- [[Proxy caching]]
+- [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
 
