@@ -89,11 +89,15 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
 - Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
+  [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
+- Add a **Debug** log level option
+  [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
+- Add a **Debug** option to install or go to the **inputstream.adaptive** settings
+  [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190
+- Add a **Debug** option to install Widevine
+- Add a **Debug** option to clear tokens
 - Add a **Parental** option to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
-- Add a **Troubleshooting** log level option
-- Add a **Troubleshooting** option to install or go to the **inputstream.adaptive** settings
-- Add a **Troubleshooting** option to install Widevine
 
 ## Kodi Plugin API shortcomings
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
