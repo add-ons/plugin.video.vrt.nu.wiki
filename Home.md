@@ -11,6 +11,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 
 ## User Documentation
 - [[Autostart]]
+- [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
 - [[Geo-locked]]
