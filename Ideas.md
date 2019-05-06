@@ -86,13 +86,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add addon-specific proxy support or disable global proxy settings
 
 ## Settings
-- ~Add a setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
+- ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
-- Add a clear tokens option to settings (helps for troubleshooting)
-- Add a setting to select channel limit
+- Add a **Radio** setting option to install or go to **plugin.audio.vrt.radio**
+- Add a **Parental** setting to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
-- Add a setting option to install or go to the **inputstream.adaptive** settings
-- Add a setting option to install or go to **plugin.audio.vrt.radio**
+- Add a **Troubleshooting** clear tokens option to settings (helps for troubleshooting)
+- Add a **Troubleshooting** setting option to install or go to the **inputstream.adaptive** settings
 
 ## Kodi Plugin API shortcomings
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
