@@ -1,4 +1,5 @@
 # Proxy support
+*Included in v1.7.0*
 
 ## Configuring your proxy
 This Kodi addon supports the global proxy configuration settings of Kodi. You can configure your proxy in Kodi in:
