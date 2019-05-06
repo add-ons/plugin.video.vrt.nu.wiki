@@ -76,21 +76,23 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
 - ~Add support for bandwidth-based stream selection (inputstream.adaptive)~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
-- Add support for Kodi HTTP bandwidth limitation (urllib/urllib3)
-  [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
-- Add a setting to select channel limit
-  - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
-- Add a setting to influence the stream bandwidth (inputstream.adaptive) for this plugin
-- Add a setting option to go to the inputstream.adaptive settings
-- Add a setting option to install or go to **plugin.audio.vrt.radio**
 - Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Integrate with IMDB or TVDB data to augment existing metadata
 - Add addon-specific proxy support or disable global proxy settings
+
+## Settings
+- ~Add a setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
+  [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
+- Add a clear tokens option to settings (helps for troubleshooting)
+- Add a setting to select channel limit
+  - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
+- Add a setting option to install or go to the **inputstream.adaptive** settings
+- Add a setting option to install or go to **plugin.audio.vrt.radio**
 
 ## Kodi Plugin API shortcomings
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
