@@ -74,7 +74,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add Sporza live stream *(No longer works, maybe only when sport events like WK, EK or Olympics?)*~
   [#170](https://github.com/pietje666/plugin.video.vrt.nu/issues/170)
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
-- Add support for bandwidth-based stream selection (inputstream.adaptive)
+- ~Add support for bandwidth-based stream selection (inputstream.adaptive)~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
 - Add support for Kodi HTTP bandwidth limitation (urllib/urllib3)
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
