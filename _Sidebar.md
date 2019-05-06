@@ -6,6 +6,7 @@
 - [[Geo-locked]]
 - [[Installing]]
 - [[Proxy]]
+- [[Related plugins]]
 - [[Troubleshooting]]
 - [[Updating]]
 
@@ -15,9 +16,6 @@
 - [[Test plan]]
 - [[Testing]]
 - [[VRT NU API]]
-
-**Other plugins**
-- [[Flemish TV]]
 
 **About**<br/>
 [Facebook](https://www.facebook.com/kodivrtnu/),
