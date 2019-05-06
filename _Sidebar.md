@@ -6,7 +6,7 @@
 - [[Geo-locked]]
 - [[Installing]]
 - [[Proxy]]
-- [[Related plugins]]
+- [[Related]]
 - [[Troubleshooting]]
 - [[Updating]]
 
