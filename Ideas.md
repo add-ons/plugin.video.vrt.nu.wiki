@@ -93,7 +93,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Debug** log level option
   [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
 - Add a **Debug** option to install or go to the **inputstream.adaptive** settings
-  [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190
+  [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
 - Add a **Debug** option to install Widevine
 - Add a **Debug** option to clear tokens
 - Add a **Parental** option to select channel limit
