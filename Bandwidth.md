@@ -8,7 +8,7 @@ If you only want to limit the bandwidth for the VRT NU stream, you can do this i
 
 
 ## Setting a lower bandwidth for Kodi
-In some cases you prefer to limit the bandwidth for Kodi globally, this is possible from the Kodi settings:
+In some cases you may prefer to limit the bandwidth for Kodi globally, this is possible from the Kodi settings:
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
