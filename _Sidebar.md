@@ -1,5 +1,6 @@
 **User Documentation**
 - [[Autostart]]
+- [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
 - [[Geo-locked]]
