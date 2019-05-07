@@ -7,4 +7,4 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ## Radio
 - [[VRT Radio|https://github.com/dagwieers/plugin.audio.vrt.radio/wiki]] -- *Access all VRT Radio stations*
-- [[Radio|https://kodi.tv/addon/plugins-audio-add-ons/radio]] -- *Access all radio stations: local, national and global*
+- [[Radio|https://kodi.tv/addon/music-add-ons-plugins/radio]] -- *Access all radio stations: local, national and global*
