@@ -17,3 +17,5 @@ Ensure that InputStream Adaptive is ignoring your display's resolution:
 If you have [[bandwidth]] limitation enabled in Kodi, this will affect proper playback of HD quality streams.
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
+
+720p HD quality requires about 3584 kbps bandwidth for streaming.
