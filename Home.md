@@ -18,7 +18,6 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[HD quality]]
 - [[Installing]]
 - [[Proxy]]
-- [[Related]]
 - [[Troubleshooting]]
 - [[Updating]]
 - **[[Flemish TV]]**
