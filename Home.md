@@ -20,6 +20,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[Proxy]]
 - [[Related]]
 - [[Troubleshooting]]
+
 - [[Updating]]
 
 ## Development
