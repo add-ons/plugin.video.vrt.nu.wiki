@@ -17,3 +17,4 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [VTM GO](https://vtm.be/vtmgo/)
 - [Vlaamseparlement.tv](https://vlaamsparlement.tv/)
 - [BVN](https://www.bvn.tv/)
+- Stievie Premium (Stievie Free is possible using Retrospect)
