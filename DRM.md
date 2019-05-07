@@ -18,7 +18,7 @@ Also ensure that InputStream Adaptive is ignoring your display's resolution:
 
 > **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
 
-And you do not artificially limit your bandwidth usage
+And you do not artificially limit your [[bandwidth]] usage
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
