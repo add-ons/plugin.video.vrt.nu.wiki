@@ -9,18 +9,8 @@ The VRT NU addon uses the **script.module.inputstreamhelper** plugin which is au
 
 From time to time this plugin will check and update the existing Widevine library when needed.
 
-## Enable 720p HD-quality live streams
-To enable the 720p live streams using DRM, please enable them in the addon settings page:
-
-> **Settings - VRT NU** » **DRM** » **Use DRM for 720p HD-quality livestreams**
-
-Also ensure that InputStream Adaptive is ignoring your display's resolution:
-
-> **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
-
-And you do not artificially limit your [[bandwidth]] usage
-
-> **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
+## Enable 720p HD quality live TV streams
+Look at [[HD quality]] for the instructions to enable 720p HD quality.
 
 ## Related information
 - [The script.module.inputstreamhelper project](https://github.com/emilsvennesson/script.module.inputstreamhelper)
