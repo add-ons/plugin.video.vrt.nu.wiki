@@ -8,6 +8,6 @@ Ensure that DRM is enabled:
 > **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
 
 # Configure InputStream Adaptive
-Ensure that InputStream Adaptive is ignore your display's resolution:
+Ensure that InputStream Adaptive is ignoring your display's resolution:
 
 > **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
