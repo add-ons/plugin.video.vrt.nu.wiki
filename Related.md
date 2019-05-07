@@ -2,7 +2,7 @@
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ## TV
-- [[Retrospect|https://www.rieter.net/content/]] -- *Provides access to Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
+- [[Retrospect|https://www.rieter.net/content/]] -- *Provides access to Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie Free*
 - [[Yelo|https://kodi.tv/addon/plugins-video-add-ons/yelo]] -- *Provides access to Flemish and international channels (Live TV only)*
 
 ## Radio
