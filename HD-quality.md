@@ -13,6 +13,8 @@ Ensure that InputStream Adaptive is ignoring your display's resolution:
 
 > **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
 
+*(Due to a bug in InputStream Adaptive, you may also need to set **Max. Resolution general decoder** to **1080p** or **Max**)*
+
 ## Disable any artificial bandwidth limitations
 If you have [[bandwidth]] limitation enabled in Kodi, this will affect proper playback of HD quality streams.
 
