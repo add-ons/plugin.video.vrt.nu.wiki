@@ -2,7 +2,7 @@
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ## TV
-- [[VRT NU|https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0]] -- *Provides access to all VRT channels + StuBru and MNM live radio*
+- **[[VRT NU|https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0]]** -- *Provides access to all VRT channels + StuBru and MNM live radio*
 - [[Retrospect|https://www.rieter.net/content/]] -- *Provides access to Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie Free*
 - [[Yelo|https://kodi.tv/addon/plugins-video-add-ons/yelo]] -- *Provides access to Flemish and international channels (Live TV only)*
 
