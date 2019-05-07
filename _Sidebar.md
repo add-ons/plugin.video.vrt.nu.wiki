@@ -4,6 +4,7 @@
 - [[Credentials]]
 - [[DRM]]
 - [[Geo-locked]]
+- [[HD quality]]
 - [[Installing]]
 - [[Proxy]]
 - [[Related]]
