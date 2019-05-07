@@ -5,6 +5,7 @@ One exception are the Live TV streams, they are available in HD quality (max 720
 
 # Enable DRM support
 Ensure that DRM is enabled:
+
 > **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
 
 # Configure InputStream Adaptive
