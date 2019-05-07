@@ -1,5 +1,6 @@
 # HD quality
 Unfortunately most content hosted by VRT NU only provides SD quality (max 540p).
+
 One exception are the Live streams, they can be viewed in HD quality (max 720p).
 
 # Enable DRM support
