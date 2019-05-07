@@ -14,5 +14,9 @@ To enable the 720p live streams using DRM, please enable them in the addon setti
 
 > **Settings - VRT NU** » **DRM** » **Use DRM for 720p HD-quality livestreams**
 
+Also ensure that InputStream Adaptive is ignoring your display's resolution:
+
+> **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
+
 ## Related information
 - [The script.module.inputstreamhelper project](https://github.com/emilsvennesson/script.module.inputstreamhelper)
