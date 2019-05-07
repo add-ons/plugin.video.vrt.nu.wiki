@@ -1,4 +1,4 @@
-# Related plugins
+# Related plugins offering Flemish TV and Radio on Kodi
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ## TV
