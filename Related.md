@@ -19,3 +19,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [Vlaamseparlement.tv](https://vlaamsparlement.tv/)
 - [BVN](https://www.bvn.tv/)
 - Stievie Premium (Stievie Free is possible using Retrospect)
+- Regional channels (ATV, AVS, Focus TV, TVO, Ring-TV, ROB.tv, RTV, BRUZZ, TVL, WTV)
+
+## Related information
+- [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
