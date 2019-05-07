@@ -9,8 +9,7 @@
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
-
-**[[Flemish TV]]**
+- **[[Flemish TV]]**
 
 **Development**
 - [[Ideas]]
