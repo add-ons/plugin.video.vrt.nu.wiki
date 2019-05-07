@@ -7,9 +7,10 @@
 - [[HD quality]]
 - [[Installing]]
 - [[Proxy]]
-- [[Related]]
 - [[Troubleshooting]]
 - [[Updating]]
+
+**[[Flemish TV]]**
 
 **Development**
 - [[Ideas]]
