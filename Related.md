@@ -8,3 +8,12 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 ## Radio
 - [[VRT Radio|https://github.com/dagwieers/plugin.audio.vrt.radio/wiki]] -- *Provides access to all VRT Radio stations*
 - [[Radio|https://kodi.tv/addon/music-add-ons-plugins/radio]] -- *Provides access to local, national and international radio stations*
+
+## Events
+- [[FOSDEM Videos|https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos]]
+
+## Currently missing
+- Live TV for Vier, Vijf and Zes channels (unless using Yelo for Telenet users)
+- [VTM GO](https://vtm.be/vtmgo/)
+- [Vlaamseparlement.tv](https://vlaamsparlement.tv/)
+- [BVN](https://www.bvn.tv/)
