@@ -13,7 +13,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [[FOSDEM Videos|https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos]]
 
 ## Currently missing
-- Live TV for Vier, Vijf and Zes channels (unless using Yelo for Telenet users)
+- Live TV for [Vier](https://vier.be/), [Vijf](https://vijf.be/) and [Zes](https://zes.be/) channels (unless using Yelo for Telenet users)
 - [VTM GO](https://vtm.be/vtmgo/)
 - [Vlaamseparlement.tv](https://vlaamsparlement.tv/)
 - [BVN](https://www.bvn.tv/)
