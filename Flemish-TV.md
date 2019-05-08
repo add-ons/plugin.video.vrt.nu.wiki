@@ -83,7 +83,14 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **MENT**
 
 ### Radio
-**TBD**
+- JoeFM
+- Nostalgie Vlaanderen
+- Radio Contact
+- Top Radio
+- Zen FM
+- Radio Maria
+- Hit FM
+- URGent
 
 ## Related information
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
