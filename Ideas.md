@@ -116,3 +116,5 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
 - Various metadata-options are missing for TV (video) or Radio (music) channels, and custom metadata would be nice
   - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
+- Kodi does not have a solution for localized day-of-the-week or month strings
+  - JEOS (Just Enough OS) solutions, like LibreELEC, do not offer full localization so this needs to come from Kodi
