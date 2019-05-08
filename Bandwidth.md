@@ -20,11 +20,12 @@ The below list was made by testing out some values on existing VRT streams, your
 
 |**Bandwidth limit** |**Format** |**Quality** |**Remark**                                      |
 |:-------------------|----------:|:-----------|------------------------------------------------|
+|256 kbps            |234p       |416 x 234   |                                                |
 |512 kbps            |270p       |480 x 270   |                                                |
 |1024 kbps           |360p       |640 x 360   |                                                |
 |1536 kbps           |432p       |768 x 432   |                                                |
-|2560 kbps           |540p       |960 x 540   |*Maximum for most VRT NU streams*               |
-|3584 kbps           |720p       |1280 x 720  |*Only for Live TV streams, see [[HD quality]]*  |
+|2048 kbps           |540p       |960 x 540   |*Maximum for most VRT NU streams*               |
+|3072 kbps           |720p       |1280 x 720  |*Only for Live TV streams, see [[HD quality]]*  |
 |5120 kbps           |1080p      |1920 x 1080 |*VRT NU does not provide 1080p HD streams*      |
 
 (Feel free to report improvements to the above table)
