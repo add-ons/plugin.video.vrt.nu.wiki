@@ -16,7 +16,7 @@ You can limit the bandwidth for Kodi globally, this is done from the Kodi settin
 When you limit the bandwidth you will be affecting the quality of the stream.
 How bandwidth affects quality depends on the used stream format (codec and encoding options).
 
-The below list was made by testing out some values on existing VRT streams, your mileage may vary.
+The below list was made by looking at a stream's manifest, your mileage may vary.
 
 |**Bandwidth limit** |**Format** |**Quality** |**Remark**                                      |
 |:-------------------|----------:|:-----------|------------------------------------------------|
@@ -27,5 +27,3 @@ The below list was made by testing out some values on existing VRT streams, your
 |2048 kbps           |540p       |960 x 540   |*Maximum for most VRT NU streams*               |
 |3072 kbps           |720p       |1280 x 720  |*Only for Live TV streams, see [[HD quality]]*  |
 |5120 kbps           |1080p      |1920 x 1080 |*VRT NU does not provide 1080p HD streams*      |
-
-(Feel free to report improvements to the above table)
