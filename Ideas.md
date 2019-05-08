@@ -112,3 +112,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
   (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827))
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting strings)
+- There is no way to enforce bandwidth-limitation from an addon (Setting network.bandwidth on a ListItem)
+  - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
+- Various metadata-options are missing for TV (video) or Radio (music) channels, and custom metadata would be nice
+  - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
