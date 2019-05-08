@@ -23,7 +23,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[ATV](https://www.atv.be/)**: https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8
   - **[AVS](https://www.avs.be/)**
   - **[BRUZZ](https://www.bruzz.be/)**: https://hls-origin01-bruzz.cdn02.rambla.be/adliveorigin-bruzz/_definst_/AZwy8w.smil/chunklist_b3000000.m3u8
-  - **[Focus TV](https://focustv.be/)**: https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8
+  - **[Focus TV](https://www.focus-wtv.be/)**: https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8
   - **[RingTV](https://www.ringtv.be/)**
   - **[ROB.tv](https://www.robtv.be/)**: https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8
   - **[RTV](https://www.rtv.be/)**
