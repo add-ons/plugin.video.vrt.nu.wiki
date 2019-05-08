@@ -89,3 +89,4 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
 - [Wikipedia: Radio in the FLemish Community](https://en.wikipedia.org/wiki/Radio_in_the_Flemish_Community)
 - [Belgian radio stations streaming live on the internet](http://www.listenlive.eu/belgium.html)
+- [Radio België](http://www.radio-belgie.be/)
