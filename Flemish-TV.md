@@ -20,17 +20,17 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [BVN](https://www.bvn.tv/): https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd
 - Stievie Premium (Stievie Free is possible using Retrospect)
 - Regional channels
-  - **[ATV](https://www.atv.be/)**: https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8
+  - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
   - **[AVS](https://www.avs.be/)**
-  - **[BRUZZ](https://www.bruzz.be/)**: https://hls-origin01-bruzz.cdn02.rambla.be/adliveorigin-bruzz/_definst_/AZwy8w.smil/chunklist_b3000000.m3u8
-  - **[Focus TV](https://www.focus-wtv.be/)**: https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8
+  - **[BRUZZ](https://www.bruzz.be/)**: [livestream](https://hls-origin01-bruzz.cdn02.rambla.be/adliveorigin-bruzz/_definst_/AZwy8w.smil/chunklist_b3000000.m3u8)
+  - **[Focus TV](https://www.focus-wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8)
   - **[RingTV](https://www.ringtv.be/)**
-  - **[ROB.tv](https://www.robtv.be/)**: https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8
+  - **[ROB.tv](https://www.robtv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8)
   - **[RTV](https://www.rtv.be/)**
-  - **[TVL](https://www.tvl.be/)**: https://player-api.new.livestream.com/accounts/27755193/events/8452383/live.m3u8
+  - **[TVL](https://www.tvl.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452383/live.m3u8)
   - **[TVO](https://www.tvoost.be/)**: https://www.tvoost.be/
-  - **[WTV](https://www.wtv.be/)**: https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8
-- Evenaar: https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8
+  - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
+- Evenaar: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
 
 ## Related information
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
