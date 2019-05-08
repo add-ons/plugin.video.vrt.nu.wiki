@@ -17,7 +17,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
-|Channels     | VRT.NU |Retrospect Channel|Retrospect Stievie FREE|Retrospect VRT NU)Yelo|
+|Channels     | VRT.NU |Retrospect Channel|Retrospect Stievie FREE|Retrospect VRT NU|Yelo|
 |:------------|:------:|:------:|:-----:|:-----:|:-----:|
 |Eén          | L + V  | L + V  |       | L + V | L     |
 |Canvas       | L + V  |        |       | L + V | L     |
