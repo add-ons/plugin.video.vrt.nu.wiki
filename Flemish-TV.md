@@ -7,11 +7,39 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [[Yelo|https://kodi.tv/addon/plugins-video-add-ons/yelo]] -- *Provides access to Flemish and international channels (Live TV only)*
 
 ### Radio
-- **[[VRT Radio|https://github.com/dagwieers/plugin.audio.vrt.radio/wiki]]** -- *Provides access to all VRT Radio stations*
+- **[[VRT Radio|https://github.com/dagwieers/plugin.audio.vrt.radio/wiki]]** -- *Provides access to all VRT Radio stations* 
 - [[Radio|https://kodi.tv/addon/music-add-ons-plugins/radio]] -- *Provides access to local, national and international radio stations*
 
 ### Events
 - [[FOSDEM Videos|https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos]]
+
+## Support matrix
+
+### TV
+
+|Channels  | VRT.NU | Retrospect | Retrospect    | Yelo |
+|          |        |  channel   | Stievie FREE  |      |
+|:---------|:------:|:----------:|:-------------:|:----:|
+|Eén       | L + V  | L + V      |               | L    |
+|Canvas    | L + V  | L + V      |               | L    |
+|Sporza    | L + V  | L + V      |               |      |
+|Ketnet    | L + V  | L + V      |               | L    |
+|VTM       |        | L + V      | L + V         | L    |
+|Q2        |        | L + V      | L + V         | L    |
+|VTM Nieuws|        | V          |               |      |
+|CAZ       |        |            | L + V         | L    |
+|Vitaya    |        |            | L + V         | L    |
+|KADET     |        |            | L + V         | L    |
+|KZOOM     |        |            | L + V         | L    |
+|Vier      |        | V          |               | L    |
+|Vijf      |        | V          |               | L    |
+|Zes       |        | V          |               | L    |
+
+
+
+**L**: Live TV
+**V**: VOD (Video-On-Demand)
+
 
 ## Currently missing
 - SBS Belgium:
