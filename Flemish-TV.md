@@ -46,7 +46,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |MENT         |        |        |       |       |       |
 |njam!        |        |        |       |       | L     |
 |PlattelandsTv|        |        |       |       | L     |
-|vlaamsparmlement.tv | |        |       |       | L     |
+|vlaamsparlement.tv |  |        |       |       | L     |
 
 [  **L**: Live TV  |  **V**: VOD (Video-On-Demand)  ]
 
