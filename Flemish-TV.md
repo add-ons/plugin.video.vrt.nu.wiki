@@ -20,13 +20,14 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Channels     | VRT.NU |Retrospect (channel)|Retrospect (Stievie FREE)|Yelo|
 |:------------|:------:|:----------:|:-------------:|:----:|
 |Eén          | L + V  | L + V      |               | L    |
-|Canvas       | L + V  | L + V      |               | L    |
+|Canvas       | L + V  |            |               | L    |
 |Sporza       | L + V  | L + V      |               |      |
 |Ketnet       | L + V  | L + V      |               | L    |
+|Ketnet Junior| L + V  | V          |               |      |
 |Radio 1      | V      |            |               |      |
 |Klara        | V      |            |               |      |
-|StuBru       | L + V  | L          |               |      |
-|MNM          | L + V  | L          |               |      |
+|StuBru       | L + V  | L + V      |               |      |
+|MNM          | L + V  | L + V      |               |      |
 |VTM          |        | L + V      | L + V         | L    |
 |Q2           |        | L + V      | L + V         | L    |
 |VTM Nieuws   |        | V          |               |      |
@@ -37,7 +38,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Q-music      |        |            | L + V         | L    |
 |Vier         |        | V          |               | L    |
 |Vijf         |        | V          |               | L    |
-|Zes          |        | V          |               | L    |
+|Zes          |        |            |               | L    |
 |Discovery VL |        |            |               | L    |
 |Disney VL    |        |            |               | L    |
 |DOBBIT TV    |        |            |               | L    |
