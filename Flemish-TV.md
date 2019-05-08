@@ -43,7 +43,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Disney VL    |        |        |       |       | L     |
 |DOBBIT TV    |        |        |       |       | L     |
 |KanaalZ      |        |        |       |       | L     |
-|MENT         |        |        |       |       |       |
+|MENT         |        |        |       |       | L     |
 |njam!        |        |        |       |       | L     |
 |PlattelandsTv|        |        |       |       | L     |
 |vlaamsparlement.tv |  |        |       |       | L     |
