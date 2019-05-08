@@ -30,7 +30,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[TVO](https://www.tvoost.be/)**: https://www.tvoost.be/
   - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**: [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
-- **[Evenaar](https://evenaar.tv/): [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
+- **[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
 
 ## Related information
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
