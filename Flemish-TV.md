@@ -52,6 +52,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 
 ## Currently missing
+### TV
 - SBS Belgium:
   - **[Vier](https://vier.be/)**: no livestream
   - **[Vijf](https://vijf.be/)**: no livestream
@@ -81,5 +82,10 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[njam!](https://www.njam.tv)**
 - **MENT**
 
+### Radio
+**TBD**
+
 ## Related information
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
+- [Wikipedia: Radio in the FLemish Community](https://en.wikipedia.org/wiki/Radio_in_the_Flemish_Community)
+- [Belgian radio stations streaming live on the internet](http://www.listenlive.eu/belgium.html)
