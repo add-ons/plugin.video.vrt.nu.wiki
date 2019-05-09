@@ -12,7 +12,9 @@ Ensure that [[DRM]] is enabled as the stream may require DRM support.
 Ensure that InputStream Adaptive is not limiting your bandwidth or stream quality:
 
 > **Settings - InputStream Adaptive** » **General** » **Max. Bandwidth (Bit/s)**
+
 > **Settings - InputStream Adaptive** » **General** » **Max. Resolution general decoder**
+
 > **Settings - InputStream Adaptive** » **General** » **Max. Resolution secure decoder**
 
 *(Due to [a bug](https://github.com/peak3d/inputstream.adaptive/issues/237) in InputStream Adaptive, you may also need to set **Max. Resolution general decoder** to **1080p** or **Max** to make it work)*
