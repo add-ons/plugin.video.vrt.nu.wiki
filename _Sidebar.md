@@ -6,7 +6,7 @@
 - [[Geo-locked]]
 - [[HD quality]]
 - [[Installing]]
-- [[Kodi settings]
+- [[Kodi settings]]
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
