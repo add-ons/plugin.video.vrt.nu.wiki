@@ -1,4 +1,5 @@
 # How to enable DRM playback on VRT NU addon
+*Included in v1.5.0*
 
 **This ought to work out-of-the-box on Kodi v17 (Krypton) and Kodi v18 (Leia).**
 
