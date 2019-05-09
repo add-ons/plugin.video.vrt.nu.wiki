@@ -3,11 +3,6 @@ Unfortunately most content hosted by VRT NU is only provided in SD quality (max 
 
 One exception are the Live TV streams, they are available in HD quality (max 720p).
 
-## Enable DRM support
-Ensure that [[DRM]] is enabled as the stream may require DRM support.
-
-> **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
-
 ## Configure InputStream Adaptive
 Ensure that InputStream Adaptive is not limiting your bandwidth or stream quality:
 
@@ -28,4 +23,9 @@ If you have any [[bandwidth]] limits enabled in Kodi, this will affect proper pl
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
-720p HD quality requires about 3584 kbps bandwidth for streaming.
+*720p HD quality requires about 3584 kbps bandwidth for streaming.*
+
+## Enable DRM support
+Ensure that [[DRM]] is enabled as the stream may require DRM support.
+
+> **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
