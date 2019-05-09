@@ -1,22 +1,28 @@
 # How to enable 720p HD quality
 Unfortunately most content hosted by VRT NU is only provided in SD quality (max 540p).
 
-One exception are the Live TV streams, they are available in HD quality (max 720p) but requires DRM support to be enabled in our addon.
+One exception are the Live TV streams, they are available in HD quality (max 720p).
 
 ## Enable DRM support
-Ensure that [[DRM]] is enabled:
+Ensure that [[DRM]] is enabled as the stream may require DRM support.
 
 > **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
 
 ## Configure InputStream Adaptive
-Ensure that InputStream Adaptive is ignoring your display's resolution:
+Ensure that InputStream Adaptive is not limiting your bandwidth or stream quality:
 
-> **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
+> **Settings - InputStream Adaptive** » **General** » **Max. Bandwidth (Bit/s)**
+> **Settings - InputStream Adaptive** » **General** » **Max. Resolution general decoder**
+> **Settings - InputStream Adaptive** » **General** » **Max. Resolution secure decoder**
 
 *(Due to [a bug](https://github.com/peak3d/inputstream.adaptive/issues/237) in InputStream Adaptive, you may also need to set **Max. Resolution general decoder** to **1080p** or **Max** to make it work)*
 
+Also ensure that it is ignoring your display's resolution if it would be lower:
+
+> **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
+
 ## Disable any artificial bandwidth limitations
-If you have [[bandwidth]] limitation enabled in Kodi, this will affect proper playback of HD quality streams.
+If you have any [[bandwidth]] limits enabled in Kodi, this will affect proper playback of HD quality streams.
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
