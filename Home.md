@@ -17,6 +17,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[Geo-locked]]
 - [[HD quality]]
 - [[Installing]]
+- [[Kodi settings]]
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
