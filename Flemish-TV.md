@@ -17,6 +17,13 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
+|**Legend**|                      |
+|:--------:|:--------------------:|
+|**L**     |Live TV               |
+|**V**     |VOD (Video-On-Demand) |
+|*VRT NU*  |Live TV + VOD         |
+|*Stievie* |Live TV + VOD         |
+
 |Channels     | VRT.NU |Retrospect channel|Retrospect platform|Yelo|
 |:------------|:------:|:------:|:----------------:|:-----:|
 |Eén          | L + V  | L + V  | *VRT NU*         | L     |
@@ -47,9 +54,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |njam!        |        |        |                  | L     |
 |PlattelandsTv|        |        |                  | L     |
 |vlaamsparlement.tv |  |        |                  | L     |
-
-[  **L**: Live TV  |  **V**: VOD (Video-On-Demand)  |  *VRT NU*: Live TV + VOD  |  *Stievie*: Live TV + VOD ]
-
 
 ## Currently missing
 ### TV
