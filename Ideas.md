@@ -91,6 +91,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
 - ~Add support for bandwidth-based stream selection (inputstream.adaptive)~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
+- ~Add Ketnet Junior live stream~
+  [#208](https://github.com/pietje666/plugin.video.vrt.nu/issues/208)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Translate to French and German
