@@ -29,7 +29,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Eén          | L + V  | L + V  | *VRT NU*         | L     |
 |Canvas       | L + V  |        | *VRT NU*         | L     |
 |Sporza       | L + V  |        | *VRT NU*         |       |
-|Ketnet       | L + V  |        | *VRT NU*         | L     |
+|Ketnet       | L + V  | L+V    | *VRT NU*         | L     |
 |Ketnet Junior| L + V  |        | *VRT NU*         |       |
 |Radio 1      | V      |        |                  |       |
 |Klara        | V      |        |                  |       |
