@@ -26,8 +26,8 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Ketnet Junior| L + V  |        |       | V     |       |
 |Radio 1      | V      |        |       |       |       |
 |Klara        | V      |        |       |       |       |
-|StuBru       | L + V  | L + V  |       | L + V |       |
-|MNM          | L + V  | L + V  |       | L + V |       |
+|StuBru       | L + V  |        |       | L + V |       |
+|MNM          | L + V  |        |       | L + V |       |
 |VTM          |        | L + V  |       |       | L     |
 |Q2           |        | L + V  |       |       | L     |
 |VTM Nieuws   |        | V      |       |       |       |
