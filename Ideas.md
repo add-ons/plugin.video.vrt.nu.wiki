@@ -38,9 +38,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     - What show is running next
     - What show(s) are running next *(greyed out)*
 - Skip to (or select) first item in the menu (not the parent folder item *..*)
-  - Menus look better without parent folder items at the moment
-  - Or add fanart to parent folder if possible
-  - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
+  - Documented in [[Kodi settings]], parent folder items cannot have fanart at this time
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
