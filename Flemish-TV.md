@@ -17,12 +17,12 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
-|**Legend**|                      |
-|:---------|:---------------------|
-|**L**     |Live TV               |
-|**V**     |VOD (Video-On-Demand) |
-|*VRT NU*  |Live TV + VOD         |
-|*Stievie* |Live TV + VOD         |
+|**Legend**    |                      |
+|:-------------|:---------------------|
+|**L**         |Live TV               |
+|**V**         |VOD (Video-On-Demand) |
+|*VRT NU*      |Live TV + VOD         |
+|*Stievie Free*|Live TV + VOD         |
 
 |Channels     | VRT.NU |Retrospect channel|Retrospect platform|Yelo|
 |:------------|:------:|:------:|:----------------:|:-----:|
