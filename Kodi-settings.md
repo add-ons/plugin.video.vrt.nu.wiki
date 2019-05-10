@@ -25,7 +25,7 @@ The addon shows more useful information (like channel flags and aired-date) to m
 
 In Kodi one can enable "All items" entries and the VRT NU addon adheres to this setting.
 
-> Settings » Interface » Videos » Show "All items" entries
+> **Settings** » **Interface** » **Videos** » **Show "All items" entries**
 
 If this is enabled you get an **All seasons** item in the season overview.
 
