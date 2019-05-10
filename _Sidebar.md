@@ -7,6 +7,7 @@
 - [[HD quality]]
 - [[Installing]]
 - [[Kodi settings]]
+- [[Parental control]]
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
