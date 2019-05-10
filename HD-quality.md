@@ -1,7 +1,14 @@
 # How to enable 720p HD quality
 Unfortunately most content hosted by VRT NU is only provided in SD quality (max 540p).
-
 One exception are the Live TV streams, they are available in HD quality (max 720p).
+
+
+## Hardware support
+720p HD quality streaming is more demanding to your hardware, both to CPU as well as network bandwidth usage.
+If you experience stuttering or frame skips try using a lower bitstream (see [[Bandwidth]]).
+
+*People have reported different experiences on Raspberry Pi, depending on Kodi platform, device model and network connection (fixed cable, or WIFI). Also the Raspberry Pi self-regulates based on power consumption and temperature, so a good power adapter and cooling is important. Your mileage may vary.*
+
 
 ## Configure InputStream Adaptive
 Ensure that InputStream Adaptive is not limiting your bandwidth or stream quality:
@@ -18,12 +25,14 @@ Also ensure that it is ignoring your display's resolution if it would be lower:
 
 > **Settings - InputStream Adaptive** » **General** » **Ignore Display Resolution**
 
+
 ## Disable any artificial bandwidth limitations
 If you have any [[bandwidth]] limits enabled in Kodi, this will affect proper playback of HD quality streams.
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
 *720p HD quality requires about 3584 kbps bandwidth for streaming.*
+
 
 ## Enable DRM support
 Ensure that [[DRM]] is enabled as the stream may require DRM support.
