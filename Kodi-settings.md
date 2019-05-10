@@ -27,7 +27,7 @@ In Kodi one can enable "All items" entries and the VRT NU addon adheres to this 
 
 > **Settings** » **Interface** » **Videos** » **Show "All items" entries**
 
-If this is enabled you get an **All seasons** item in the season overview.
+If this is enabled you get an **All seasons** item in the season overview for easier browsing.
 
 
 ## Network-related
