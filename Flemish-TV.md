@@ -17,36 +17,36 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
-|Channels     | VRT.NU |Retrospect Channel|Retrospect Stievie FREE|Retrospect VRT NU|Yelo|
-|:------------|:------:|:------:|:-----:|:-----:|:-----:|
-|Eén          | L + V  | L + V  |       | L + V | L     |
-|Canvas       | L + V  |        |       | L + V | L     |
-|Sporza       | L + V  |        |       | L + V |       |
-|Ketnet       | L + V  |        |       | L + V | L     |
-|Ketnet Junior| L + V  |        |       | V     |       |
-|Radio 1      | V      |        |       |       |       |
-|Klara        | V      |        |       |       |       |
-|StuBru       | L + V  |        |       | L + V |       |
-|MNM          | L + V  |        |       | L + V |       |
-|VTM          |        | L + V  |       |       | L     |
-|Q2           |        | L + V  |       |       | L     |
-|VTM Nieuws   |        | V      |       |       |       |
-|CAZ          |        |        | L + V |       | L     |
-|Vitaya       |        |        | L + V |       | L     |
-|VTM KIDS Jr  |        |        | L + V |       | L     |
-|VTM KIDS     |        |        | L + V |       | L     |
-|Q-music      |        |        | L + V |       | L     |
-|Vier         |        | V      |       |       | L     |
-|Vijf         |        | V      |       |       | L     |
-|Zes          |        |        |       |       | L     |
-|Discovery VL |        |        |       |       | L     |
-|Disney VL    |        |        |       |       | L     |
-|DOBBIT TV    |        |        |       |       | L     |
-|KanaalZ      |        |        |       |       | L     |
-|MENT         |        |        |       |       | L     |
-|njam!        |        |        |       |       | L     |
-|PlattelandsTv|        |        |       |       | L     |
-|vlaamsparlement.tv |  |        |       |       | L     |
+|Channels     | VRT.NU |Retrospect channel|Retrospect platform|Yelo|
+|:------------|:------:|:------:|:----------------:|:-----:|
+|Eén          | L + V  | L + V  | L + V *(VRT NU)* | L     |
+|Canvas       | L + V  |        | L + V *(VRT NU)* | L     |
+|Sporza       | L + V  |        | L + V *(VRT NU)* |       |
+|Ketnet       | L + V  |        | L + V *(VRT NU)* | L     |
+|Ketnet Junior| L + V  |        | V *(VRT NU)*     |       |
+|Radio 1      | V      |        |                  |       |
+|Klara        | V      |        |                  |       |
+|StuBru       | L + V  |        | L + V *(VRT NU)* |       |
+|MNM          | L + V  |        | L + V *(VRT NU)* |       |
+|VTM          |        | L + V  |                  | L     |
+|Q2           |        | L + V  |                  | L     |
+|VTM Nieuws   |        | V      |                  |       |
+|CAZ          |        |        | L + V (Stievie)  | L     |
+|Vitaya       |        |        | L + V (Stievie)  | L     |
+|VTM KIDS Jr  |        |        | L + V (Stievie)  | L     |
+|VTM KIDS     |        |        | L + V (Stievie)  | L     |
+|Q-music      |        |        | L + V (Stievie)  | L     |
+|Vier         |        | V      |                  | L     |
+|Vijf         |        | V      |                  | L     |
+|Zes          |        |        |                  | L     |
+|Discovery VL |        |        |                  | L     |
+|Disney VL    |        |        |                  | L     |
+|DOBBIT TV    |        |        |                  | L     |
+|KanaalZ      |        |        |                  | L     |
+|MENT         |        |        |                  | L     |
+|njam!        |        |        |                  | L     |
+|PlattelandsTv|        |        |                  | L     |
+|vlaamsparlement.tv |  |        |                  | L     |
 
 [  **L**: Live TV  |  **V**: VOD (Video-On-Demand)  ]
 
