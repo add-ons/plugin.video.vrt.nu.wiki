@@ -23,7 +23,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Canvas       | L + V  |        |       | L + V | L     |
 |Sporza       | L + V  |        |       | L + V |       |
 |Ketnet       | L + V  |        |       | L + V | L     |
-|Ketnet Junior| V      |        |       | V     |       |
+|Ketnet Junior| L + V  |        |       | V     |       |
 |Radio 1      | V      |        |       |       |       |
 |Klara        | V      |        |       |       |       |
 |StuBru       | L + V  | L + V  |       | L + V |       |
