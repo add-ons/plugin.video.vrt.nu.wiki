@@ -48,7 +48,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#142](https://github.com/pietje666/plugin.video.vrt.nu/issues/142)
 - ~Add a **Channels** menu item (with all channels/brands, incl Sporza, Ketnet Junior, etc.)~
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
-- Add a **Search** menu item
+- ~Add a **Search** menu item~
+  [#206](https://github.com/pietje666/plugin.video.vrt.nu/issues/206)
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **My programs** menu item [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
   - Allow the user to follow and unfollow programs using a context-menu
