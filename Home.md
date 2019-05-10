@@ -18,6 +18,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[HD quality]]
 - [[Installing]]
 - [[Kodi settings]]
+- [[Parental control]]
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
