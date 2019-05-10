@@ -42,6 +42,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Or add fanart to parent folder if possible
   - One can disable parent folders in **Settings** » **Media** » **General** » **Show parent folder items**
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
+- Add Live TV channels directly to TV menu using an IPTV PVR addon
+  [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
+  - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
@@ -96,8 +99,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Translate to French and German
-- Add Live TV and Radio channels directly to TV menu using **PVR IPTV Simple Client**
-  - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
