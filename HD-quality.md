@@ -7,6 +7,8 @@ One exception are the Live TV streams, they are available in HD quality (max 720
 720p HD quality streaming is more demanding to your hardware, both on CPU as well as network bandwidth.
 If you experience stuttering or frame skips try using a lower bitstream (see [[Bandwidth]]).
 
+Live streams may also take longer to buffer, influencing the user experience.
+
 *People have reported different experiences on Raspberry Pi, depending on Kodi platform, device model and network connection (fixed cable, or WIFI). Also the Raspberry Pi self-regulates based on power consumption and temperature, so a good power adapter and cooling is important. Your mileage may vary.*
 
 
