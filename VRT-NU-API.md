@@ -115,6 +115,16 @@ This API is accessible through: https://services.vrt.be/
 
 ### VideoPlayer live streams
 - https://services.vrt.be/videoplayer/r/live.json
+  - Payload:
+```json
+{
+    isFavorite: true,
+    programUrl: "/vrtnu/a-z/baptiste/",
+    title: "Baptiste",
+    whatsonId: "696683115527",
+    adobeCloudId: "8f5c5681-5caa-46a8-8d6b-a194a0c46e6b"
+}
+```
 
 ### Channel listing
 These are the internal channel codes (e.g. as used for EPG):
