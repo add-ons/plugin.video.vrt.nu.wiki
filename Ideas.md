@@ -37,8 +37,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     - What show is running now *(bold)*
     - What show is running next
     - What show(s) are running next *(greyed out)*
-- Skip to (or select) first item in the menu (not the parent folder item *..*)
-  - Documented in [[Kodi settings]], parent folder items cannot have fanart at this time
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
@@ -54,7 +52,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **My programs** menu item [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
   - Allow the user to follow and unfollow programs using a context-menu
   - Synchronize the VRT NU follow list with our own cached copy
-  - Add **A-Z**, **Recent** and **Last chance** submenu item
+  - Add **A-Z**, **Recent**, **Last chance** and **TV guide** submenu item
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
@@ -70,7 +68,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
 - Add a **Debug** option to install Widevine
 - Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
-- Add a **Parental** option to select channel limit
+- Add a **Parental** tab to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
   - Not a priority as already possible, see [[Parental control]]
 
@@ -103,6 +101,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Integrate with IMDB or TVDB data to augment existing metadata
 - Add addon-specific proxy support or disable global proxy settings
+
+## Wishlist
+- Skip to (or select) first item in the menu (not the parent folder item *..*)
+  - Documented in [[Kodi settings]], parent folder items cannot have fanart at this time
 
 ## Kodi Plugin API shortcomings
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
