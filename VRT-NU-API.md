@@ -118,11 +118,11 @@ This API is accessible through: https://services.vrt.be/
   - Payload:
 ```json
 {
-    isFavorite: true,
-    programUrl: "/vrtnu/a-z/baptiste/",
-    title: "Baptiste",
-    whatsonId: "696683115527",
-    adobeCloudId: "8f5c5681-5caa-46a8-8d6b-a194a0c46e6b"
+    "isFavorite": true,
+    "programUrl": "/vrtnu/a-z/baptiste/",
+    "title": "Baptiste",
+    "whatsonId": "696683115527",
+    "adobeCloudId": "8f5c5681-5caa-46a8-8d6b-a194a0c46e6b"
 }
 ```
 
