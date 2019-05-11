@@ -123,6 +123,7 @@ These are the internal channel codes (e.g. as used for EPG):
 - Ketnet: O9
 
 ## Favorites API
+- https://video-user-data.vrt.be/favorites
 - https://video-user-data.vrt.be/favorites/vrtnuazbaptiste
   - Payload:
 ```json
