@@ -122,6 +122,9 @@ These are the internal channel codes (e.g. as used for EPG):
 - Canvas: 1H
 - Ketnet: O9
 
+## Favourites API
+- https://video-user-data.vrt.be/favorites/vrtnuazbaptiste
+
 ## Various other links
 - Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
 - Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
