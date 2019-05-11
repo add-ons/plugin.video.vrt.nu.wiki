@@ -122,7 +122,7 @@ These are the internal channel codes (e.g. as used for EPG):
 - Canvas: 1H
 - Ketnet: O9
 
-## Favourites API
+## Favorites API
 - https://video-user-data.vrt.be/favorites/vrtnuazbaptiste
 
 ## Various other links
