@@ -115,6 +115,15 @@ This API is accessible through: https://services.vrt.be/
 
 ### VideoPlayer live streams
 - https://services.vrt.be/videoplayer/r/live.json
+
+### Channel listing
+These are the internal channel codes (e.g. as used for EPG):
+- Eén: O8
+- Canvas: 1H
+- Ketnet: O9
+
+## Favorites API
+- https://video-user-data.vrt.be/favorites/vrtnuazbaptiste
   - Payload:
 ```json
 {
@@ -125,15 +134,6 @@ This API is accessible through: https://services.vrt.be/
     "adobeCloudId": "8f5c5681-5caa-46a8-8d6b-a194a0c46e6b"
 }
 ```
-
-### Channel listing
-These are the internal channel codes (e.g. as used for EPG):
-- Eén: O8
-- Canvas: 1H
-- Ketnet: O9
-
-## Favorites API
-- https://video-user-data.vrt.be/favorites/vrtnuazbaptiste
 
 ## Various other links
 - Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
