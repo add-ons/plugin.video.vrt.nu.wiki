@@ -49,6 +49,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
 - ~Add a **Search** menu item~
   [#206](https://github.com/pietje666/plugin.video.vrt.nu/issues/206)
+  - Show TV show listing, and if you click through, show the programs that matched the search query
+  - Sort by score
+  - Store previous search queries
 - Add a **My programs** menu item [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
   - Allow the user to follow and unfollow programs using a context-menu
   - Synchronize the VRT NU follow list with our own cached copy
