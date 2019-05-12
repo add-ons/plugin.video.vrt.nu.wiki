@@ -41,6 +41,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
+- Highlight followed programs in normal listings
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
@@ -52,10 +53,12 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Show TV show listing, and if you click through, show the programs that matched the search query
   - Sort by score
   - Store previous search queries
-- Add a **My programs** menu item [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
-  - Allow the user to follow and unfollow programs using a context-menu
-  - Synchronize the VRT NU follow list with our own cached copy
-  - Add **A-Z**, **Recent**, **Last chance** and **TV guide** submenu item
+- ~Add a **My programs** menu item~
+  [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
+  [#213](https://github.com/pietje666/plugin.video.vrt.nu/issues/213)
+  - ~Allow the user to follow and unfollow programs using a context-menu~
+  - ~Synchronize the VRT NU follow list with our own cached copy~
+  - Add ~**A-Z**, **Recent**,~ **Last chance** and **TV guide** submenu item
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
@@ -74,6 +77,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Parental** tab to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
   - Not a priority as already possible, see [[Parental control]]
+- Add option to disable "My programs"
+- Add option to configure cache TTL (Favorites, AZ-listing, Categories)
 
 ## Features
 - ~Do not rely on web scraping only~
@@ -96,6 +101,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
 - ~Add Ketnet Junior live stream~
   [#208](https://github.com/pietje666/plugin.video.vrt.nu/issues/208)
+- Cache AZ-listing and Category-listing intelligently (like Favorites)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Translate to French and German
