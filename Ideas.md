@@ -79,6 +79,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Not a priority as already possible, see [[Parental control]]
 - Add option to disable "My programs"
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
+- Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
 
 ## Features
 - ~Do not rely on web scraping only~
@@ -104,12 +105,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Cache AZ-listing and Category-listing intelligently (like Favorites)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
-- Translate to French and German
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Integrate with IMDB or TVDB data to augment existing metadata
-- Add addon-specific proxy support or disable global proxy settings
 
 ## Wishlist
 - Skip to (or select) first item in the menu (not the parent folder item *..*)
