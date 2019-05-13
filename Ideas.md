@@ -42,6 +42,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
 - Highlight followed programs in normal listings
+- Create permanent links for 'yesterday', 'today' and 'tomorrow' in the tvguide listing
+  - This makes it possible to save it to favourites
+  - And will ensure the cursor stays on Today even if the TV guide is updated
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
