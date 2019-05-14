@@ -137,6 +137,8 @@ These are the internal channel codes (e.g. as used for EPG):
 ```
 
 ## Various other links
+- Production release information: https://tms.vrt.be/launch.js
+- Search API information: https://www.vrt.be/etc/clientlibs/components/search.js
 - Ad config: https://services.vrt.be/videoplayer/r/ad_config.json
 - Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
 
