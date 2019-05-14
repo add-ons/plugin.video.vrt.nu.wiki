@@ -41,7 +41,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
-- Highlight followed programs in normal listings
 - Create permanent links for 'yesterday', 'today' and 'tomorrow' in the tvguide listing
   - This makes it possible to save it to favourites
   - And will ensure the cursor stays on Today even if the TV guide is updated
@@ -63,6 +62,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - ~Allow the user to follow and unfollow programs using a context-menu~
   - ~Synchronize the VRT NU follow list with our own cached copy~
   - Add ~**A-Z**, **Recent**,~ **Last chance** and **TV guide** submenu item
+  - Highlight followed programs in normal A-Z and Recent listings
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
