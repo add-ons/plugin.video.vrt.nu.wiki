@@ -81,7 +81,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Parental** tab to select channel limit
   - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
   - Not a priority as already possible, see [[Parental control]]
-- Add option to disable "My programs"
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
 - Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
 
