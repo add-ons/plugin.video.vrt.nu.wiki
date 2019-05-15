@@ -1,15 +1,15 @@
 # Translations index
 
 - Menu 30000-30399
-  - 000-099: Main menu
-  - 100-119: My programs
-  - 120-139: A-Z listing
-  - 140-159: Categories 
-  - 160-179: Channels
-  - 180-199: Live TV
-  - 200-219: Most recent
-  - 220-239: TV guide
-  - 224-259: Search
+  - 000-039: Main menu
+  - 040-079: My programs
+  - 080-119: A-Z listing
+  - 120-159: Categories 
+  - 160-199: Channels
+  - 200-239: Live TV
+  - 240-279: Most recent
+  - 280-319: TV guide
+  - 320-359: Search
 - Application 30600-30799
 - Settings 30800-30899
   - 800-819: Interface
