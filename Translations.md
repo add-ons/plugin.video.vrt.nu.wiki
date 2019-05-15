@@ -15,4 +15,5 @@
   - 820-839: Credentials
   - 840-859: Video
   - 860-879: Debug
-- Error messages 30900-30999
+- Free 30900-30949
+- Error messages 30950-30999
