@@ -38,12 +38,10 @@ The Suggest API gives access to short program info, e.g. https://search.vrt.be/s
 The Suggest API only accepts GET requests and returns JSON information using content-type *application/json*.
 
 ### A-Z listing
-- Example A-Z listing: https://search.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
-- Used A-Z listing: https://vrtnu-api.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
+- Example A-Z listing: https://vrtnu-api.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
 
 ### Category listing
-- List all items for **docu**: https://search.vrt.be/suggest?facets[categories]=docu
-- Program list by category: https://vrtnu-api.vrt.be/suggest?facets[categories]=humor
+- List all items for **docu**: https://vrtnu-api.vrt.be/suggest?facets[categories]=docu
 
 ### Episode listing
 - Detect multiple seasons by facets/buckets in episode list: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
