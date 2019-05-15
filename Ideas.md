@@ -41,13 +41,12 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
-- Create permanent links for 'yesterday', 'today' and 'tomorrow' in the tvguide listing
-  - This makes it possible to save it to favourites
-  - And will ensure the cursor stays on Today even if the TV guide is updated
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
   [#142](https://github.com/pietje666/plugin.video.vrt.nu/issues/142)
+  - ~Create permanent links for 'yesterday', 'today' and 'tomorrow' in the tvguide listing~
+    [#233](https://github.com/pietje666/plugin.video.vrt.nu/pull/233)
 - ~Add a **Channels** menu item (with all channels/brands, incl Sporza, Ketnet Junior, etc.)~
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
 - ~Add a **Search** menu item~
