@@ -10,8 +10,9 @@
   - 350-399: Most recent
   - 400-449: TV guide
   - 450-499: Search
-- Settings 30800-30999
-  - 800-824: Interface
-  - 850-899: Credentials
-  - 900-949: Video
-  - 950-999: Debug
+- Settings 30800-30899
+  - 800-819: Interface
+  - 820-839: Credentials
+  - 840-859: Video
+  - 860-879: Debug
+- Error messages 30900-30999
