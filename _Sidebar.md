@@ -18,6 +18,7 @@
 - [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
+- [[Translations]]
 - [[VRT NU API]]
 
 **About**<br/>
