@@ -31,12 +31,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Multi-page in **Recent** listing~
   [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - Include **TV-Gids** information into the Live stream listing
-  - EPG data available from: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
-  - It would be nice if the description of the live stream could show:
-    - What show was running before (what you missed) *(greyed out)*
-    - What show is running now *(bold)*
-    - What show is running next
-    - What show(s) are running next *(greyed out)*
+  - What show was running before (what you missed) *(greyed out)*
+  - What show is running now *(bold)*
+  - What show is running next
+  - What show(s) are running next *(greyed out)*
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
