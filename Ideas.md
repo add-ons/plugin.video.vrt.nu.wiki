@@ -79,9 +79,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
 - Add a **Debug** option to install Widevine
 - Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
-- Add a **Parental** tab to select channel limit
-  - So you can limit the channels to ketnet-jr, or ketnet if you have a Kids profile in Kodi
-  - Not a priority as already possible, see [[Parental control]]
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
 - Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
 
