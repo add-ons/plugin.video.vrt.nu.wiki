@@ -56,6 +56,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Sort by score
   - Store previous search queries
   - ~Highlight keywords (see &highlight=true) and support &lt;em&gt;~
+    [#229](https://github.com/pietje666/plugin.video.vrt.nu/issues/229)
 - ~Add a **My programs** menu item~
   [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
   [#213](https://github.com/pietje666/plugin.video.vrt.nu/issues/213)
@@ -63,7 +64,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - ~Synchronize the VRT NU follow list with our own cached copy~
   - Add ~**A-Z**, **Recent**,~ **Last chance** and **TV guide** submenu item
   - Highlight followed programs in normal A-Z and Recent listings
-    [#229](https://github.com/pietje666/plugin.video.vrt.nu/issues/229)
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 - Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
