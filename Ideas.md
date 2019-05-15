@@ -134,3 +134,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
 - Kodi does not have a solution for localized day-of-the-week or month strings
   - JEOS (Just Enough OS) solutions, like LibreELEC, do not offer full localization so this needs to come from Kodi
+    [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
