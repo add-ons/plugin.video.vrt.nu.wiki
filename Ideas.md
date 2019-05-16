@@ -74,6 +74,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add a **Debug** option to install Widevine
 - Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
+  [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
 - Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
 
 ## Features
@@ -98,6 +99,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add Ketnet Junior live stream~
   [#208](https://github.com/pietje666/plugin.video.vrt.nu/issues/208)
 - Cache AZ-listing and Category-listing intelligently (like Favorites)
+  [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
