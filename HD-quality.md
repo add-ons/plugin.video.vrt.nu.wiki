@@ -41,4 +41,4 @@ Ensure that [[DRM]] is enabled when the stream requires DRM support.
 
 > **Settings - VRT NU** » **Video** » **Use DRM for 720p HD-quality livestreams**
 
-*Since v2.0.0 DRM is no longer required for 720p on live streams, however it is possible that DRM is enabled temporarily or definitively in the future again.*
+*Starting from v1.10.0, DRM is no longer required for 720p on live streams, however it is possible that DRM is required temporarily or definitively in the future again.*
