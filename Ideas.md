@@ -76,6 +76,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
 - Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
+  [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
 
 ## Features
 - ~Do not rely on web scraping only~
