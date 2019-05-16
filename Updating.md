@@ -27,6 +27,13 @@ then select the ZIP file you just downloaded.
 By far the easiest way to test the latest and greatest code is by downloading the master branch ZIP archive.
 You can do this from the GitHub project page using the **Clone or download** button and clicking [Download ZIP](https://github.com/pietje666/plugin.video.vrt.nu/archive/master.zip).
 
+Then transfer the ZIP file to your Kodi system and install it manually:
+
+> **Settings** » **Add-ons** » **Install from zip file**
+
+then select the ZIP file you just downloaded.
+
+
 ### Running another feature branch or Pull-Request
 See [Testing](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Testing) on how to create a ZIP file from a specific branch to modify, improve and test.
 
