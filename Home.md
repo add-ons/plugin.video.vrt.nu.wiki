@@ -30,4 +30,5 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
+- [[Translations]]
 - [[VRT NU API]]
