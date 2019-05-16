@@ -30,11 +30,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#171](https://github.com/pietje666/plugin.video.vrt.nu/issues/171)
 - ~Multi-page in **Recent** listing~
   [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
-- Include **TV-Gids** information into the Live stream listing
-  - What show was running before (what you missed) *(greyed out)*
-  - What show is running now *(bold)*
-  - What show is running next
-  - What show(s) are running next *(greyed out)*
+- ~Include **TV-Gids** information into the Live stream listing~
+  [#234](https://github.com/pietje666/plugin.video.vrt.nu/pull/234)
 - Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
