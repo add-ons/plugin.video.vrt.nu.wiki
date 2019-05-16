@@ -32,7 +32,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - ~Include **TV-Gids** information into the Live stream listing~
   [#234](https://github.com/pietje666/plugin.video.vrt.nu/pull/234)
-- Add *Now on live TV* to the **Most recent** listing if the program is being broadcasted
 - Add Live TV channels directly to TV menu using an IPTV PVR addon
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
@@ -46,7 +45,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
 - ~Add a **Search** menu item~
   [#206](https://github.com/pietje666/plugin.video.vrt.nu/issues/206)
-  - Show TV show listing, and if you click through, show the programs that matched the search query
   - Sort by score
   - Store previous search queries
   - ~Highlight keywords (see &highlight=true) and support &lt;em&gt;~
@@ -60,7 +58,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Highlight followed programs in normal A-Z and Recent listings
 - Add a **Last chance watching**/**Soon to disappear** menu item
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
-- Add a **Recommended for you** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
 ## Settings
 - ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
