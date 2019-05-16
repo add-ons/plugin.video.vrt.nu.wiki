@@ -1,5 +1,6 @@
 # Bandwidth limitation
 *Included in v1.10.0*
+
 By default the VRT NU addon does not limit the bandwidth (Internet usage) and will favour the best quality stream available. However in some cases you may want to limit the bandwidth usage for a lower quality stream.
 
 
