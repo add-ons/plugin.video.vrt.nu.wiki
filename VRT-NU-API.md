@@ -34,6 +34,8 @@ This opens up the possibility list items that will disappear soon. We can have t
 
 The order will list programs based on broadcast date by default (newest first), or ascending (oldest first). If you list more than one date, it will sort first by date of removal, and then by broadcast date (which is highly inconvenient for us).
 
+- Date format: https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-date-format.html
+
 ### Everything
 - https://search.vrt.be/search?q=/.*n/
 
