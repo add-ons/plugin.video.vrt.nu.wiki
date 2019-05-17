@@ -28,6 +28,12 @@ The Search API only accepts GET requests and returns JSON information using cont
 ### Last chance
 - List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2019-05-17
 
+This opens up the possibility list items that will disappear soon. We can have the same list filtered by programName for the "My programs" section. We can also list multiple dates:
+
+- List multiple days: https://search.vrt.be/search?size=150&facets[assetOffTime]=[2019-05-18,2019-05-19]&order=asc
+
+The order will list programs based on broadcast date by default (newest first), or ascending (oldest first). If you list more than one date, it will sort first by date of removal, and then by broadcast date (which is highly inconvenient for us).
+
 ### Everything
 - https://search.vrt.be/search?q=/.*n/
 
