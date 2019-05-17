@@ -25,6 +25,9 @@ The Search API only accepts GET requests and returns JSON information using cont
 ### Recent listing
 - List 50 most recent episodes from ketnet: https://vrtnu-api.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
+### Last chance
+- List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2019-05-17
+
 ### Everything
 - https://search.vrt.be/search?q=/.*n/
 
