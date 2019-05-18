@@ -110,3 +110,30 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Integrate with IMDB or TVDB data to augment existing metadata
+
+## Documentation
+- ~Document how to automatically start VRT NU addon when Kodi starts
+  (see [#38](https://github.com/pietje666/plugin.video.vrt.nu/issues/38))~
+- Document how to troubleshoot issues (enabling debug logging etc.)
+- ~Document how to get Widevine working for 720p live streams~
+- ~Document proxy caching for schools~
+
+## Refactor codebase
+Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/milestone/1) for more information.
+- Add docstrings to everything first?
+- ~Can we move our code out of *resources/lib* ?~ *(unwanted)*
+- ~Restructure source tree to be used as an addon~
+  [#102](https://github.com/pietje666/plugin.video.vrt.nu/issues/102)
+- ~Add more unit tests~ 
+  [#217](https://github.com/pietje666/plugin.video.vrt.nu/issues/217)
+  - ~Test everything (that doesn't require credentials) automatically~
+  - ~Test with credentials (either from Kodi, or stored in a private file)~ *See ./userdata*
+- Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate
+  [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
+- Improve logging messages
+  [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
+  - ~Currently some log messages as NOTICE don't make any sense to end-users (should be using INFO or DEBUG)~
+  - ~Make an overview of what needs to be logged as ERROR, NOTICE, INFO or DEBUG~
+    - ~Specific valuable information to end-users as NOTICE (e.g. all accessed URLs and their usage!)~
+    - ~INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)~
+    - ~DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)~
