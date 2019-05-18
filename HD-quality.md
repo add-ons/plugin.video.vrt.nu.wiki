@@ -9,7 +9,7 @@ If you experience stuttering or frame skips try using a lower bitstream (see [[B
 
 Live streams may also take longer to buffer, influencing the user experience.
 
-*People have reported different experiences on Raspberry Pi, depending on Kodi platform, device model and network connection (fixed cable, or WIFI). Also the Raspberry Pi self-regulates based on power consumption and temperature, so a good power adapter and cooling is important. Your mileage may vary.*
+*People have reported different experiences on Raspberry Pi, depending on Raspberry Pi model, Kodi platform and network connection (fixed cable or WIFI). Also the Raspberry Pi self-regulates based on power consumption and temperature, so a good power adapter and cooling is important. In general 720p HD quality should work fine, but your mileage may vary.*
 
 
 ## Configure InputStream Adaptive
