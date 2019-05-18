@@ -70,9 +70,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add a **Troubleshooting** log level option~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
 - Add a **Troubleshooting** option to install Widevine
-- Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
-- Add option to configure cache TTL (Favorites, AZ-listing, Categories)
+- Add a **Troubleshooting** option to disable **inputstream.adaptive**
+- Add a **Troubleshooting** option to configure cache TTL (Favorites, AZ-listing, Categories)
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
+- Add a **VRT Radio** option to install or go to **plugin.audio.vrt.radio**
+  - We can do the same in the VRT Radio addon settings
 - Add brand/channel selection for Recent items (currently Ketnet and Ketnet Junior are filtered out)
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
 
