@@ -16,7 +16,6 @@
 **Development**
 - [[Ideas]]
 - [[Kodi]]
-- [[Roadmap]]
 - [[Test plan]]
 - [[Testing]]
 - [[Translations]]
