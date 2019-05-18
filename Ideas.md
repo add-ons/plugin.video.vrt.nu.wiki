@@ -63,13 +63,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 ## Settings
 - ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
   [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
-- ~Add a **Debug** option to install or go to the **inputstream.adaptive** settings~
+- ~Add a **Troubleshooting** option to install or go to the **inputstream.adaptive** settings~
   [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
-- ~Add a **Debug** option to clear tokens~
+- ~Add a **Troubleshooting** option to clear tokens~
   [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
-- ~Add a **Debug** log level option~
+- ~Add a **Troubleshooting** log level option~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
-- Add a **Debug** option to install Widevine
+- Add a **Troubleshooting** option to install Widevine
 - Add a **Radio** option to install or go to **plugin.audio.vrt.radio**
 - Add option to configure cache TTL (Favorites, AZ-listing, Categories)
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
