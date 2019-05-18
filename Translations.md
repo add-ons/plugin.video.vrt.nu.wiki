@@ -15,6 +15,6 @@
   - 800-819: Interface
   - 820-839: Credentials
   - 840-859: Video
-  - 860-879: Debug
+  - 860-879: Troubleshooting
 - Free 30900-30949
 - Error messages 30950-30999
