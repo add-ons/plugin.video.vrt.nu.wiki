@@ -54,10 +54,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#213](https://github.com/pietje666/plugin.video.vrt.nu/issues/213)
   - ~Allow the user to follow and unfollow programs using a context-menu~
   - ~Synchronize the VRT NU follow list with our own cached copy~
-  - Add ~**A-Z**, **Recent**~ and **Last chance** submenu item
-  - Highlight followed programs in normal A-Z and Recent listings
-- Add a **Last chance watching**/**Soon to disappear** menu item
+  - ~Add **A-Z**, **Recent** and **Last chance** submenu item~
+- ~Add a **Last chance watching**/**Soon to disappear** menu item~
   [#252](https://github.com/pietje666/plugin.video.vrt.nu/issues/252)
+  [#253](https://github.com/pietje666/plugin.video.vrt.nu/pull/253)
   - Use https://search.vrt.be/search?size=150&facets[assetOffTime]=2019-05-17
 - Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
 
