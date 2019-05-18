@@ -132,3 +132,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
 - It would be nice if translation would work using **msgid** instead of **msgctxt**
   - Doing it like that would make our source code more readable as it would not be littered with numbers
+- Make help-entries work in addon Settings pages, like for Kodi Settings page
