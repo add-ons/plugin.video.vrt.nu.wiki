@@ -1,22 +1,20 @@
 Before release we want to be sure everything is working as expected.
 
-## Test scraping
-- Test using one play item (e.g. a movie)
-- Test using multiple videos (e.g. het journaal)
-- Test using multiple seasons (e.g. thuis)
+## Test environments
+- Kodi 17
+- Kodi 18
+
+## Manual testing
+- Test without credentials
+- Test after removing all tokens
 - Test A-Z listing and playback
 - Test Categories and playback
 - Test Live streams
 
 ## Unit tests
-Almost everything can be tested automatically.
-
-### Without credentials
-These tests can be run automatically by Travis CI.
+Almost everything can be tested automatically. And Travis CI currently already tests a lot.
 
 ### With credentials
-These tests can only be run from a private system.
-It requires your credentials to be stored somewhere and then used by unit tests.
-
-### Test when removing existing tokens
-To ensure tokens are recreated correctly, tests should be performed with and without tokens.
+Some tests requires credentials. Two solutions:
+- Copy over the addon userdata directory content to test/userdata/
+- Add a file test/credentials.json with your username and password
