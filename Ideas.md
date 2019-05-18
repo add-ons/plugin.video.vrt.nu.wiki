@@ -69,9 +69,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#190](https://github.com/pietje666/plugin.video.vrt.nu/issues/190)
 - ~Add a **Troubleshooting** log level option~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
-~- Add a **Troubleshooting** option to disable **inputstream.adaptive**~
+- ~Add a **Troubleshooting** option to disable **inputstream.adaptive**~
   [#255](https://github.com/pietje666/plugin.video.vrt.nu/issues/255)
-- Add a **Troubleshooting** option to install Widevine
+- ~Add a **Troubleshooting** option to install Widevine~
+  [#256](https://github.com/pietje666/plugin.video.vrt.nu/issues/256)
 - Add a **Troubleshooting** option to configure cache TTL (Favorites, AZ-listing, Categories)
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
 - Add a **VRT Radio** option to install or go to **plugin.audio.vrt.radio**
