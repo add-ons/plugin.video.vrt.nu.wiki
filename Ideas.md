@@ -75,6 +75,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#256](https://github.com/pietje666/plugin.video.vrt.nu/issues/256)
 - Add a **Troubleshooting** option to configure cache TTL (Favorites, AZ-listing, Categories)
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
+- Add an **Info** option with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
 - Add a **VRT Radio** option to install or go to **plugin.audio.vrt.radio**
   - We can do the same in the VRT Radio addon settings
 - Add **Interface** option to select brands/channels for Recent/Offline items
