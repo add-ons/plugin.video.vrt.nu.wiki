@@ -3,7 +3,7 @@
 ## Easy install
 The VRT NU Kodi addon ships in the default **Kodi Add-ons repository**.
 
-In Kodi, simply **Search add-ons** for `VRT`, and install the add-on.
+In Kodi, simply **Search add-ons** for `VRT`, and install the VRT NU add-on.
 
 > **Settings** » **Add-ons** » **Search** » **VRT**
 
