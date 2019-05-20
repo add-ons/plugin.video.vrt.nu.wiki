@@ -73,8 +73,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#255](https://github.com/pietje666/plugin.video.vrt.nu/issues/255)
 - ~Add a **Troubleshooting** option to install Widevine~
   [#256](https://github.com/pietje666/plugin.video.vrt.nu/issues/256)
-- Add a **Troubleshooting** option to configure cache TTL (Favorites, AZ-listing, Categories)
+- ~Add an **Interface** option to influence HTTP caching (Favorites, AZ-listing, Categories)~
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
+  [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
 - Add a **VRT Radio** option to install or go to **plugin.audio.vrt.radio**
   - We can do the same in the VRT Radio addon settings
