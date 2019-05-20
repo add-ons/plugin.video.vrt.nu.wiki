@@ -82,6 +82,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add **Interface** option to select brands/channels for Recent/Offline items
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
   - Currently Ketnet and Ketnet Junior are filtered out
+- Add **Interface** option to disable fanart/thumbnails
 
 ## Features
 - ~Do not rely on web scraping only~
