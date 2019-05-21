@@ -8,7 +8,7 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
 ### General
 - Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
-  [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
+  See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
 - We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
   (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Autostart]])
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
