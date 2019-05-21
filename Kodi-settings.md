@@ -21,7 +21,7 @@ The addon shows more useful information (like channel flags and aired-date) to m
 
 
 ### Show "All items" entry / `videolibrary.showallitems`
-*Included in v2.0.0*
+*Included in v1.10.0*
 
 In Kodi one can enable "All items" entries and the VRT NU addon adheres to this setting.
 
@@ -39,6 +39,6 @@ If you have a proxy server configured in Kodi, the VRT NU addon will be using th
 
 
 ### Internet connection bandwidth limitation / `network.bandwidth`
-*Included in v2.0.0*
+*Included in v1.10.0*
 
 If you have a network bandwidth limit configured in Kodi, the VRT NU addon will select a stream that adheres to your bandwidth requirements. Read more on the [[Bandwidth]] page.
