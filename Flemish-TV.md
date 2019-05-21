@@ -32,6 +32,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Ketnet       | L + V  | L+V    | *VRT NU*         | L     |
 |Ketnet Junior| L + V  |        | *VRT NU*         |       |
 |Radio 1      | V      |        |                  |       |
+| Radio 2     | V      |        |                  |       |
 |Klara        | V      |        |                  |       |
 |StuBru       | L + V  |        | *VRT NU*         |       |
 |MNM          | L + V  |        | *VRT NU*         |       |
