@@ -27,7 +27,6 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
 - Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
 - Fanart does not work on ".." (Parent directory) while visually that looks better
   - Would be nice if it would be possible to set a default fanart, thumbnail or icon for the container which is inherited
-- Add overlay directory icons for main menu and live menu *(don't work)*
 - The `setContent` interface is confusing and inadequate
 - There is no way to enforce bandwidth-limitation from an addon (e.g. Setting network.bandwidth on a ListItem)
   - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
