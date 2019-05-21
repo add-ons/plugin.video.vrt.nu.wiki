@@ -6,29 +6,31 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
 
 ## Kodi Plugin API shortcomings
 ### General
-- Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
 - Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
 - We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
-  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827))
-- Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting strings)
+  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Autostart]])
+- Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
 - Current addon design is old/broken, restarting the script for every menu-call is not very efficient
+  - uselanguageinvoker is mostly a hack
 - Various metadata-options are missing for TV (video) or Radio (music) channels, and custom metadata would be nice
   - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
 - Kodi does not have a solution for localized day-of-the-week or month strings
   - JEOS (Just Enough OS) solutions, like LibreELEC, do not offer full localization so this needs to come from Kodi
     [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
+- Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
 
 ### Addon API
 - Impossible to set the menu list sort order default (ascending/descending)
+  - There is a JSONRPC call to influence this, but we would like to change the default and leave it up to the user
 - Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
 - Fanart does not work on ".." (Parent directory) while visually that looks better
-  - Would be nice if it would be possible to set a default fanart for the container
+  - Would be nice if it would be possible to set a default fanart, thumbnail or icon for the container which is inherited
 - Add overlay directory icons for main menu and live menu *(don't work)*
 - The `setContent` interface is confusing and inadequate
-- There is no way to enforce bandwidth-limitation from an addon (Setting network.bandwidth on a ListItem)
+- There is no way to enforce bandwidth-limitation from an addon (e.g. Setting network.bandwidth on a ListItem)
   - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
-- It would be nice if translation would work using **msgid** instead of **msgctxt**
+- It would be nice if translation would work using **msgid** (string) instead of **msgctxt** (number)
   - Doing it like that would make our source code more readable as it would not be littered with numbers
 - Make help-entries work in addon Settings pages, like for Kodi Settings page
