@@ -33,4 +33,4 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
   - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
 - It would be nice if translation would work using **msgid** (string) instead of **msgctxt** (number)
   - Doing it like that would make our source code more readable as it would not be littered with numbers
-- Make help-entries work in addon Settings pages, like for Kodi Settings page
+- Make help-entries work in addon Settings pages, like how it works for Kodi Settings page
