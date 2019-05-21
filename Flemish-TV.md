@@ -3,7 +3,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 - **[[VRT NU|https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0]]** -- *Provides access to all VRT channels + StuBru and MNM live radio TV*
-- [[Retrospect|https://www.rieter.net/content/]] -- *Provides access to Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie Free*
+- [[Retrospect|https://www.rieter.net/content/]] -- *Provides access to Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie FREE*
 - [[Yelo|https://kodi.tv/addon/plugins-video-add-ons/yelo]] -- *Provides access to Flemish and international channels (Live TV only)*
 
 ### Radio
@@ -22,7 +22,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |**L**         |Live TV               |
 |**V**         |VOD (Video-On-Demand) |
 |*VRT NU*      |Live TV + VOD         |
-|*Stievie Free*|Live TV + VOD         |
+|*Stievie FREE*|Live TV + VOD         |
 
 |Channels           | VRT.NU |Retrospect        |Yelo   |
 |:------------------|:------:|:----------------:|:-----:|
@@ -67,7 +67,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - *Live streams possible via Yelo for Telenet users*
 - **[VTM GO](https://vtm.be/vtmgo/)**: no livestream
 - **[Vlaamseparlement.tv](https://vlaamsparlement.tv/)**: no livestream
-- Stievie Premium (Stievie Free is possible using Retrospect)
+- Stievie Premium (Stievie FREE is possible using Retrospect)
 - Regional channels
   - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
   - **[AVS](https://www.avs.be/)**: no livestream
