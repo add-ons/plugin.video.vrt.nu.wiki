@@ -33,3 +33,5 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
 - It would be nice if translation would work using **msgid** (string) instead of **msgctxt** (number)
   - Doing it like that would make our source code more readable as it would not be littered with numbers
 - Make help-entries work in addon Settings pages, like how it works for Kodi Settings page
+  - This already works when using the XML-based settings (included in Leia and newer)
+    (See https://github.com/xbmc/xbmc/blob/master/system/settings/linux.xml)
