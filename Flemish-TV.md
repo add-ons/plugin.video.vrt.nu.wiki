@@ -63,8 +63,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |PlattelandsTv      |        |                  |                  | L     |
 |vlaamsparlement.tv |        |                  |                  | L     |
 
-VTM één Vier Canvas Q2 Vijf Vitaya TLC CAZ Zes Discovery Channel National Geographics National Geographic Wild Eurosport Ketnet VTM Kids Jr VTM Kids QMusic
-
 ## Currently missing
 ### TV
 - SBS Belgium:
