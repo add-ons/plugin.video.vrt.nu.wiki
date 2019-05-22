@@ -114,6 +114,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
 - Add additional content from VRT website
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
+  - This would require scraping things again...
+  - Retrospect has this in Eén and Ketnet channels, although some content simply fails to work
 - Integrate with IMDB or TVDB data to augment existing metadata
 
 ## Documentation
