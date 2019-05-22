@@ -136,7 +136,8 @@ Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/
 - ~Add more unit tests~ 
   [#217](https://github.com/pietje666/plugin.video.vrt.nu/issues/217)
   - ~Test everything (that doesn't require credentials) automatically~
-  - ~Test with credentials (either from Kodi, or stored in a private file)~ *See ./userdata*
+  - ~Test with credentials (either from Kodi, or stored in a private file)~
+    - *See ./test/userdata/credentials.json*
 - Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate
   [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
 - Improve logging messages
