@@ -9,7 +9,7 @@ Unfortunately, even if the VRT NU addon is the most reliable piece of software o
   - No ? Collect the existing information, and any relevant context information wrt. what you were doing.
 
 - Do you have a custom setup ?
-  -  Think of anything that may be out of the ordinary in your case. Using a proxy ? Unreliable network ?
+  -  Think of anything that may be out of the ordinary in your case. Using a proxy? Unreliable network? Older Kodi? Weared-out SD card?
 
 - Is your issue already reported ?
   - Check the Github issues for any existing open or closed issue that seems related. Maybe the cause is already known.
@@ -28,3 +28,11 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Geo-related** -- *Some content can not be viewed outside Belgium or Europe*
 - **Credential-related** -- *Your credentials may not allow playback from outside, or require additional steps*
 - **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
+
+## Trobuleshooting menu in Settings
+The addon has a few options to troubleshoot any issues at hand.
+- **Clear VRT tokens** -- *Clear any stored credentials from disk to force new tokens*
+- **Refresh favorites** -- *Get the latest favorites from VRT*
+- **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
+- **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
+- **Log level** -- *Put this to **Debug** in order to get the most detailed information*
