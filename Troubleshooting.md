@@ -22,11 +22,11 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Token-related** -- *Different content uses a different mechanism for authorization*
 - **Network-related** -- Your network or DNS may have configuration or reliability issues*
 - **Bandwidth-related** -- *Your bandwidth or bandwidth-limitations may affect proper playback*
-- **Subscription-related** -- *Popularity of content may cause oversubscription issues of VRT NU infrastructure*
+- **Subscription-related** -- *Popularity may cause oversubscription issues of VRT NU infrastructure*
 - **API-related** -- *Changes to the VRTNU API may affect proper playback*
 - **Cache-related** -- *In order to speed up the interface, certain requests are being cached*
 - **Geo-related** -- *Some content can not be viewed outside Belgium or Europe*
-- **Credential-related** -- *Your credentials may not allow playback from outside, or require additional steps*
+- **Credential-related** -- *Your credentials may not allow playback, or require additional steps*
 - **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
 
 ## Troubleshooting menu in Addon Settings
