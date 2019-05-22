@@ -1,4 +1,4 @@
-# How to troubleshoot issues
+# How to troubleshoot addon issues
 If you encounter any issues with the plugin, we would like to know. But it helps if you can provide us with as much detailed information as possible.
 
 ## Context matters
