@@ -121,9 +121,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 ## Documentation
 - ~Document how to automatically start VRT NU addon when Kodi starts
   (see [#38](https://github.com/pietje666/plugin.video.vrt.nu/issues/38))~
-- Document how to troubleshoot issues (enabling debug logging etc.)
+- ~Document how to [[troubleshoot]] issues~
 - ~Document how to get Widevine working for 720p live streams~
-- ~Document proxy caching for schools~
+- ~Document [[proxy]] caching for schools~
 - Document stream selection
   (see [#255 comment](https://github.com/pietje666/plugin.video.vrt.nu/pull/255#discussion_r285391595))
 
