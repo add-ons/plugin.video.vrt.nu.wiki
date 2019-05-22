@@ -1,0 +1,30 @@
+# How to troubleshoot issues
+If you encounter any issues with the plugin, we would like to know. But it helps if you can provide us with as much detailed information as possible.
+
+## Context matters
+Unfortunately, even if the VRT NU addon is the most reliable piece of software on this planet, it is not working in isolation. We depend on a working Internet connection, a reliable VRT NU infrastructure and a consistent Kodi setup.
+
+- Is the issue reproducible ?
+  - Yes ? Great, it means you can collect much more detailed information.
+  - No ? Collect the existing information, and any relevant context information wrt. what you were doing.
+
+- Do you have a custom setup ?
+  -  Think of anything that may be out of the ordinary in your case. Using a proxy ? Unreliable network ?
+
+- Is your issue already reported ?
+  - Check the Github issues for any existing open or closed issue that seems related. Maybe the cause is already known.
+
+## Playback issues
+Issues with video playback could be related to various mechanisms in the VRT NU addon.
+
+- **DRM-related** -- *Some content is copy-protected, and influences playback*
+- **Stream-related** -- *Depending on context, a different stream is selected for playback*
+- **Token-related** -- *Different content uses a different mechanism for authorization*
+- **Network-related** -- Your network or DNS may have configuration or reliability issues*
+- **Bandwidth-related** -- *Your bandwidth or bandwidth-limitations may affect proper playback*
+- **Subscription-related** -- *Popularity of content may cause oversubscription issues of VRT NU infrastructure*
+- **API-related** -- *Changes to the VRTNU API may affect proper playback*
+- **Cache-related** -- *In order to speed up the interface, certain requests are being cached*
+- **Geo-related** -- *Some content can not be viewed outside Belgium or Europe*
+- **Credential-related** -- *Your credentials may not allow playback from outside, or require additional steps*
+- **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
