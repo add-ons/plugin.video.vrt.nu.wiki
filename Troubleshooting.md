@@ -29,7 +29,7 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Credential-related** -- *Your credentials may not allow playback from outside, or require additional steps*
 - **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
 
-## Trobuleshooting menu in Settings
+## Troubleshooting menu in Addon Settings
 The addon has a few options to troubleshoot any issues at hand.
 - **Clear VRT tokens** -- *Clear any stored credentials from disk to force new tokens*
 - **Refresh favorites** -- *Get the latest favorites from VRT*
