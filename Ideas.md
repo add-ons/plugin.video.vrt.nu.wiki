@@ -129,8 +129,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 
 ## Refactor codebase
 Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/milestone/1) for more information.
-- Add docstrings to everything first?
-- ~Can we move our code out of *resources/lib* ?~ *(unwanted)*
 - ~Restructure source tree to be used as an addon~
   [#102](https://github.com/pietje666/plugin.video.vrt.nu/issues/102)
 - ~Add more unit tests~ 
@@ -138,12 +136,13 @@ Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/
   - ~Test everything (that doesn't require credentials) automatically~
   - ~Test with credentials (either from Kodi, or stored in a private file)~
     - *See ./test/userdata/credentials.json*
+- ~Improve logging messages~
+  [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
+- Restructure codebase
+  - Get rid of the directory structure
+  - Move some classes together in a single module
+  - Better separate generic functions and class methods
+  - Only import the stuff we are actually using from modules.
+  - Add docstrings to all functions/classes
 - Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate
   [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
-- Improve logging messages
-  [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
-  - ~Currently some log messages as NOTICE don't make any sense to end-users (should be using INFO or DEBUG)~
-  - ~Make an overview of what needs to be logged as ERROR, NOTICE, INFO or DEBUG~
-    - ~Specific valuable information to end-users as NOTICE (e.g. all accessed URLs and their usage!)~
-    - ~INFO should be everything that could be useful but would be too much information (e.g. Proxy info, DRM, ?)~
-    - ~DEBUG is everything requires an understanding of the code (e.g. token cache, etc.)~
