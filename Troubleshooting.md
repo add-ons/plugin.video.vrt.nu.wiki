@@ -36,3 +36,9 @@ The addon has a few options to troubleshoot any issues at hand.
 - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
 - **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
 - **Log level** -- *Put this to **Debug** in order to get the most detailed information*
+
+## Kodi Settings
+You can also get more context to what Kodi is doing by enabling **Debug logging**, go to:
+
+> **Settings** » **System** » **Logging** » **Enable debug logging**
+
