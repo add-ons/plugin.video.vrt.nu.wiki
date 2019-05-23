@@ -139,8 +139,10 @@ Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/
 - ~Improve logging messages~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
 - Restructure codebase
-  - Get rid of the directory structure
-  - Move some classes together in a single module
+  - ~Get rid of the directory structure~
+    [#269](https://github.com/pietje666/plugin.video.vrt.nu/issues/269)
+  - ~Move some classes together in a single module~
+    [#269](https://github.com/pietje666/plugin.video.vrt.nu/issues/269)
   - Better separate generic functions and class methods
   - Only import the stuff we are actually using from modules.
   - Add docstrings to all functions/classes
