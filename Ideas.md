@@ -128,7 +128,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   (see [#255 comment](https://github.com/pietje666/plugin.video.vrt.nu/pull/255#discussion_r285391595))
 
 ## Refactor codebase
-Look at [the v2.0.0 milestone](https://github.com/pietje666/plugin.video.vrt.nu/milestone/1) for more information.
 - ~Restructure source tree to be used as an addon~
   [#102](https://github.com/pietje666/plugin.video.vrt.nu/issues/102)
 - ~Add more unit tests~ 
