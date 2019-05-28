@@ -82,8 +82,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
   [#265](https://github.com/pietje666/plugin.video.vrt.nu/issues/265)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
-- Add a **VRT Radio** option to install or go to **plugin.audio.vrt.radio**
-  - We can do the same in the VRT Radio addon settings
 
 ## Features
 - ~Do not rely on web scraping only~
@@ -109,13 +107,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Cache AZ-listing and Category-listing intelligently (like Favorites)~
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
   [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
+- ~Add additional content from VRT website~ *Unwanted*
+  [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
-- Add additional content from VRT website
-  [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
-  - This would require scraping things again...
-  - Retrospect has this in Eén and Ketnet channels, although some content simply fails to work
 - Integrate with IMDB or TVDB data to augment existing metadata
 
 ## Documentation
