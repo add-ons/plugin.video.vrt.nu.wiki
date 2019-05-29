@@ -1,7 +1,7 @@
 # Bandwidth limitation
 *Included in v1.10.0*
 
-By default the VRT NU addon does not limit the bandwidth (Internet usage) and will favour the best quality stream available. However in some cases you may want to limit the bandwidth usage for a lower quality stream.
+By default the VRT NU add-on does not limit the bandwidth (Internet usage) and will favour the best quality stream available. However in some cases you may want to limit the bandwidth usage for a lower quality stream.
 
 
 ## Setting a lower bandwidth for Kodi
@@ -9,11 +9,11 @@ You can limit the bandwidth for Kodi globally, this is done from the Kodi settin
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
-*Beware that not all addons adhere to this global Kodi setting, however the VRT NU addon does.*
+*Beware that not all add-ons adhere to this global Kodi setting, however the VRT NU add-on does.*
 
 
 ## Setting a lower bandwidth for the add-on
-If you only want to limit the bandwidth for the VRT NU stream, you can do this in the Addon settings:
+If you only want to limit the bandwidth for the VRT NU stream, you can do this in the Add-on settings:
 
 > **Settings - VRT NU** » **Playback** » **Maximum bandwidth (kbps)**
 
