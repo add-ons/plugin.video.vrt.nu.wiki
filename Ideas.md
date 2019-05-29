@@ -32,7 +32,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - ~Include **TV-Gids** information into the Live stream listing~
   [#234](https://github.com/pietje666/plugin.video.vrt.nu/pull/234)
-- Add Live TV channels directly to TV menu using an IPTV PVR addon
+- Add Live TV channels directly to TV menu using an IPTV PVR add-on
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
 
@@ -111,11 +111,11 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
-- Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch addon](https://github.com/goggle/plugin.video.srfplaytv))
+- Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
 - Integrate with IMDB or TVDB data to augment existing metadata
 
 ## Documentation
-- ~Document how to automatically start VRT NU addon when Kodi starts
+- ~Document how to automatically start VRT NU add-on when Kodi starts
   (see [#38](https://github.com/pietje666/plugin.video.vrt.nu/issues/38))~
 - ~Document how to [[troubleshoot]] issues~
 - ~Document how to get Widevine working for 720p live streams~
@@ -124,7 +124,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   (see [#255 comment](https://github.com/pietje666/plugin.video.vrt.nu/pull/255#discussion_r285391595))
 
 ## Refactor codebase
-- ~Restructure source tree to be used as an addon~
+- ~Restructure source tree to be used as an add-on~
   [#102](https://github.com/pietje666/plugin.video.vrt.nu/issues/102)
 - ~Add more unit tests~ 
   [#217](https://github.com/pietje666/plugin.video.vrt.nu/issues/217)
