@@ -1,18 +1,18 @@
 # Kodi development
-Our vision on improving this project is that we want to fix/improve upstream to create a better addon.
+Our vision on improving this project is that we want to fix/improve upstream to create a better add-on.
 In this light we have contributed to other projects, like **inputstream.adaptive** and **skin.estuary**.
 
-But we are also bound to limitations in Kodi or Kodi's addon interface that we would like to see improved.
+But we are also bound to limitations in Kodi or Kodi's add-on interface that we would like to see improved.
 
 ## Kodi Plugin API shortcomings
 ### General
 - Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
   See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
-- We would like to register addon-calls to the autostart selection menu so users can boot into addon-functionality
+- We would like to register add-on calls to the autostart selection menu so users can boot into add-on functionality
   (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Autostart]])
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
-- Current addon design is old/broken, restarting the script for every menu-call is not very efficient
+- Current add-on design is old/broken, restarting the script for every menu-call is not very efficient
   - uselanguageinvoker is mostly a hack
 - Various metadata-options are missing for TV (video) or Radio (music) channels, and custom metadata would be nice
   - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
@@ -21,17 +21,17 @@ But we are also bound to limitations in Kodi or Kodi's addon interface that we w
     [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
 
-### Addon API
+### Add-on API
 - Impossible to set the menu list sort order default (ascending/descending)
   - There is a JSONRPC call to influence this, but we would like to change the default and leave it up to the user
 - Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
 - Fanart does not work on ".." (Parent directory) while visually that looks better
   - Would be nice if it would be possible to set a default fanart, thumbnail or icon for the container which is inherited
 - The `setContent` interface is confusing and inadequate
-- There is no way to enforce bandwidth-limitation from an addon (e.g. Setting network.bandwidth on a ListItem)
+- There is no way to enforce bandwidth-limitation from an add-on (e.g. Setting network.bandwidth on a ListItem)
   - This only works for InputStream Adaptive (inputstream.adaptive.max_bandwidth)
 - It would be nice if translation would work using **msgid** (string) instead of **msgctxt** (number)
   - Doing it like that would make our source code more readable as it would not be littered with numbers
-- Make help-entries work in addon Settings pages, like how it works for Kodi Settings page
+- Make help-entries work in add-on Settings pages, like how it works for Kodi Settings page
   - This already works when using the XML-based settings (included in Leia and newer)
     (See https://github.com/xbmc/xbmc/blob/master/system/settings/linux.xml)
