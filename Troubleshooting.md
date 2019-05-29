@@ -1,8 +1,8 @@
-# How to troubleshoot addon issues
+# How to troubleshoot add-on issues
 If you encounter any issues with the plugin, we would like to know. But it helps if you can provide us with as much detailed information as possible.
 
 ## Context matters
-Unfortunately, even if the VRT NU addon is the most reliable piece of software on this planet, it is not working in isolation. We depend on a working Internet connection, a reliable VRT NU infrastructure and a consistent Kodi setup.
+Unfortunately, even if the VRT NU add-on is the most reliable piece of software on this planet, it is not working in isolation. We depend on a working Internet connection, a reliable VRT NU infrastructure and a consistent Kodi setup.
 
 - Is the issue reproducible ?
   - Yes ? Great, it means you can collect much more detailed information.
@@ -15,7 +15,7 @@ Unfortunately, even if the VRT NU addon is the most reliable piece of software o
   - Check the Github issues for any existing open or closed issue that seems related. Maybe the cause is already known.
 
 ## Playback issues
-Issues with video playback could be related to various mechanisms in the VRT NU addon.
+Issues with video playback could be related to various mechanisms in the VRT NU add-on.
 
 - **DRM-related** -- *Some content is copy-protected, and influences playback*
 - **Stream-related** -- *Depending on context, a different stream is selected for playback*
@@ -29,8 +29,8 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Credential-related** -- *Your credentials may not allow playback, or require additional steps*
 - **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
 
-## Troubleshooting menu in Addon Settings
-The addon has a few options to troubleshoot any issues at hand.
+## Troubleshooting menu in Add-on Settings
+The add-on has a few options to troubleshoot any issues at hand.
 - **Clear VRT tokens** -- *Clear any stored credentials from disk to force new tokens*
 - **Refresh favorites** -- *Get the latest favorites from VRT*
 - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
