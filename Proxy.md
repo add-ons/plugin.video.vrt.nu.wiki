@@ -2,11 +2,11 @@
 *Included in v1.7.0*
 
 ## Configuring your proxy
-This Kodi addon supports the global proxy configuration settings of Kodi. You can configure your proxy in Kodi in:
+This Kodi add-on supports the global proxy configuration settings of Kodi. You can configure your proxy in Kodi in:
 
 > **Settings** » **System** » **Internet access** » **Use a proxy server**
 
-Normally a proxy is not required to use this addon, however some organizations only allow Internet access using a proxy server.
+Normally a proxy is not required to use this add-on, however some organizations only allow Internet access using a proxy server.
 
 
 ### Using a SOCKS proxy
