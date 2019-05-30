@@ -71,7 +71,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[Zes](https://zes.be/)**: no livestream
   - *Live streams possible via Yelo for Telenet users*
 - **[VTM GO](https://vtm.be/vtmgo/)**: no livestream
-- **[Vlaamseparlement.tv](https://vlaamsparlement.tv/)**: no livestream
+- **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Stievie Premium (Stievie FREE is possible using Retrospect)
 - Regional channels
   - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
