@@ -42,3 +42,21 @@ If you have a proxy server configured in Kodi, the VRT NU add-on will be using t
 *Included in v1.10.0*
 
 If you have a network bandwidth limit configured in Kodi, the VRT NU add-on will select a stream that adheres to your bandwidth requirements. Read more on the [[Bandwidth]] page.
+
+## Regional
+
+### Language
+
+The VRT NU add-on supports Dutch and English as interface languages. You can change the interface language in the Kodi settings menu:
+> **Settings** » **Interface** » **Regional** » **Language**
+
+*This setting affects all add-ons.*
+
+### Date and time
+
+Please ensure that you set the correct date and time on your Kodi device or operating system to enjoy a flawless experience with the VRT NU add-on.
+
+In Kodi you have to set the correct timezone for your country:
+> **Settings** » **Interface** » **Regional** » **Timezone country**
+
+*This setting affects all add-ons.*
