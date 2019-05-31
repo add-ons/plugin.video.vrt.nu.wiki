@@ -45,8 +45,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#178](https://github.com/pietje666/plugin.video.vrt.nu/issues/178)
 - ~Add a **Search** menu item~
   [#206](https://github.com/pietje666/plugin.video.vrt.nu/issues/206)
-  - Sort by score
-  - Store previous search queries
   - ~Highlight keywords (see &highlight=true) and support &lt;em&gt;~
     [#229](https://github.com/pietje666/plugin.video.vrt.nu/issues/229)
 - ~Add a **My programs** menu item~
