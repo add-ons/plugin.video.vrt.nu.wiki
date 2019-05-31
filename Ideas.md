@@ -82,6 +82,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
   [#265](https://github.com/pietje666/plugin.video.vrt.nu/issues/265)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
+- Add an option to follow categories
+  - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
+- Add an option to have the movies in the main menu
+  - The idea is that you can follow programs, but you can't follow movies
 
 ## Features
 - ~Do not rely on web scraping only~
