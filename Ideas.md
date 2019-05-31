@@ -113,6 +113,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
 - ~Add additional content from VRT website~ *Unwanted*
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
+- Sort search results by score
+  - Kodi does not allow this at the moment
+- Store previous search queries
+  - This would allow to also bookmark search queries !
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
