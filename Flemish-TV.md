@@ -1,4 +1,14 @@
-## Kodi plugins offering Flemish TV and Radio
+## How to get free TV and Radio in Flanders ?
+There are a few options to do this:
+- You can install Kodi on your:
+  - PC or laptop (Windows, macOS or Linux)
+  - Tablet (Android)
+  - Smartphone (Android)
+  - Set-top box (AppleTV, AndroidTV)
+- You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with [LibreELEC](https://libreelec.wiki/libreelec_usb-sd_creator) or [OSMC](https://osmc.tv/download/) and connect the device to your TV
+
+
+## Free Kodi plugins offering Flemish TV and Radio
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
