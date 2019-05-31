@@ -80,8 +80,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
   [#265](https://github.com/pietje666/plugin.video.vrt.nu/issues/265)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
-- Add an option to follow categories
-  - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
 - Add an option to have the movies in the main menu
   - The idea is that you can follow programs, but you can't follow movies
 
@@ -115,6 +113,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Kodi does not allow this at the moment
 - Store previous search queries
   - This would allow to also bookmark search queries !
+- Allow to 'follow' categories
+  - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
