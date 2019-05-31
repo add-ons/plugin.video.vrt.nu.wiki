@@ -1,7 +1,7 @@
 ## How to get free TV and Radio in Flanders ?
 There are a few options to do this:
 - You can install Kodi on your:
-  - PC or laptop (Windows, macOS or Linux)
+  - PC or Laptop (Windows, macOS or Linux)
   - Tablet (Android)
   - Smartphone (Android)
   - Set-top box (AppleTV, AndroidTV)
