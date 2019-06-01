@@ -105,6 +105,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[njam!](https://www.njam.tv)**: no livestream
 - **[MENT](https://menttv.be/)**: no livestream
 - **[XITE](https://xite.be/)**: [livestream](https://xite.be/live)
+- **[Q-Music TV](https://qmusic.be/)**: [livestream](https://youtu.be/02TvtXuCwt4)
 
 ### Radio
 - JoeFM
