@@ -78,10 +78,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 ## Currently missing
 ### TV
 - SBS Belgium:
-  - **[Vier](https://vier.be/)**: no livestream
-  - **[Vijf](https://vijf.be/)**: no livestream
-  - **[Zes](https://zes.be/)**: no livestream
-  - *Live streams possible via Yelo for Telenet users*
+  - **[Vier](https://vier.be/)**,
+    **[Vijf](https://vijf.be/)**,
+    **[Zes](https://zes.be/)**: *Live streams possible via Yelo for Telenet users*
 - **[VTM GO](https://vtm.be/vtmgo/)**
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
