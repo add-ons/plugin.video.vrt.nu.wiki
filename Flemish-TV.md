@@ -27,13 +27,14 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
-|**Legend**       |                      |
-|:----------------|:---------------------|
-|**L**            |Live TV               |
-|**V**            |VOD (Video-On-Demand) |
-|*VRT NU*         |Live TV + VOD         |
-|*Stievie FREE*   |Live TV + VOD         |
-|*Stievie PREMIUM*|Live TV + VOD         |
+|**Legend**       |**Description**       |**Quality**            |
+|:----------------|:---------------------|-----------------------|
+|**L**            |Live TV               |                       |
+|**V**            |VOD (Video-On-Demand) |                       |
+|*VRT NU*         |Live TV + VOD         |720p (Live), 540p (VOD)|
+|*Stievie FREE*   |Live TV + VOD         |540p                   |
+|*Stievie PREMIUM*|Live TV + VOD         |540p                   |
+|*Yelo*           |Live TV               |360p                   |
 
 |Channels           | VRT.NU |Retrospect        |Retrospect Stievie|Yelo   |
 |:------------------|:------:|:----------------:|:----------------:|:-----:|
