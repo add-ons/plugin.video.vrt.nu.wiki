@@ -93,7 +93,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[ROB.tv](https://www.robtv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8)
   - **[RTV](https://www.rtv.be/)**: no livestream
   - **[TVL](https://www.tvl.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452383/live.m3u8)
-  - **[TVO](https://www.tvoost.be/)**: https://www.tvoost.be/
+  - **[TVO](https://www.tvoost.be/)**: [livestream](https://www.tvoost.be/live)
   - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**: [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
 - **Discovery Vlaanderen**
