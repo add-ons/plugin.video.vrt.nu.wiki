@@ -98,7 +98,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[BVN](https://www.bvn.tv/)**: [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
 - **Discovery Vlaanderen**
 - **Disney Vlaanderen**
-- **DOBBIT TV**
+- **[DOBBIT TV](http://dobbit.be/)**
 - **[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
 - **FOX**
 - **[KanaalZ](https://kanaalz.knack.be/)**: no livestream
