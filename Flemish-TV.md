@@ -34,7 +34,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |*VRT NU*         |Live TV + VOD         |720p (Live), 540p (VOD)|
 |*Stievie FREE*   |Live TV + VOD         |540p                   |
 |*Stievie PREMIUM*|Live TV + VOD         |540p                   |
-|*Yelo*           |Live TV               |360p                   |
+|*Yelo*           |Live TV               |720p or 540p           |
 
 |Channels           | VRT.NU |Retrospect        |Retrospect Stievie|Yelo   |
 |:------------------|:------:|:----------------:|:----------------:|:-----:|
@@ -66,6 +66,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |National Geographic|        |                  |*Stievie PREMIUM* |       |
 |Nat. Geo. WILD     |        |                  |*Stievie PREMIUM* |       |
 |Eurosport          |        |                  |*Stievie PREMIUM* |       |
+|XITE               |        |                  |                  | L     |
 |Disney VL          |        |                  |                  | L     |
 |DOBBIT TV          |        |                  |                  | L     |
 |KanaalZ            |        |                  |                  | L     |
