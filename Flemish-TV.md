@@ -95,7 +95,8 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[TVO](https://www.tvoost.be/)**: [livestream](https://www.tvoost.be/live)
   - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**: [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
-- **Discovery Vlaanderen**
+- **[Discovery Vlaanderen](https://dplay.nl/)**
+- **[TLC](https://dplay.nl/)**
 - **Disney Vlaanderen**
 - **[DOBBIT TV](http://dobbit.be/)**: no livestream
 - **[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
