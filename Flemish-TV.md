@@ -82,7 +82,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[Vijf](https://vijf.be/)**: no livestream
   - **[Zes](https://zes.be/)**: no livestream
   - *Live streams possible via Yelo for Telenet users*
-- **[VTM GO](https://vtm.be/vtmgo/)**: no livestream
+- **[VTM GO](https://vtm.be/vtmgo/)**
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
   - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
@@ -102,8 +102,8 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
 - **FOX**
 - **[KanaalZ](https://kanaalz.knack.be/)**: no livestream
-- **[njam!](https://www.njam.tv)**
-- **MENT**
+- **[njam!](https://www.njam.tv)**: no livestream
+- **[MENT](https://menttv.be/)**: 
 - **[XITE](https://xite.be/)**: [livestream](https://xite.be/live)
 
 ### Radio
@@ -115,6 +115,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - Radio Maria
 - Hit FM
 - URGent
+- MENT Slimme Radio
 
 ## Related information
 - [Wikipedia: Lijst van televisiekanalen in België](https://nl.wikipedia.org/wiki/Lijst_van_televisiekanalen_in_België)
