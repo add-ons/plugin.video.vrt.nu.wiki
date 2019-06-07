@@ -35,3 +35,8 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - Make help-entries work in add-on Settings pages, like how it works for Kodi Settings page
   - This already works when using the XML-based settings (included in Leia and newer)
     (See https://github.com/xbmc/xbmc/blob/master/system/settings/linux.xml)
+
+### Documentation
+- A lot of the documentation is incomplete
+  - e.g. xbmcaddon getSettings() does not specify what happens if a setting is nonexisting (hint: it returns an empty string)
+- The documentation ought to be hosted in a repository so it's easy to fix and update
