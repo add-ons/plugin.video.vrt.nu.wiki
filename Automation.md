@@ -34,3 +34,24 @@ Possible actions include:
 
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
+
+# Automating Kodi
+
+## Playing the latest episode of a tvshow
+We implemented a function that plays the latest episode of a tvshow or program.
+You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
+
+For instance with curl:
+```
+curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/?action=playlatestepisode&tvshow=het-journaal" }}, "id" : "1"}'
+```
+
+You can call this method with every tvshow on VRT NU. You can find tvshow names in the VRT NU URLs.
+For instance:
+- De Columbus: https://www.vrt.be/vrtnu/a-z/de-columbus/2/de-columbus-s2a6/
+
+The tv show name is the part right after `/a-z/`, in this case `de-columbus`
+
+## Related information
+- [The Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
+- [Example using Home Automation](https://github.com/pietje666/plugin.video.vrt.nu/issues/293#issuecomment-500122864)
