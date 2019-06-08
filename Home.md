@@ -11,7 +11,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 *If you are looking for VRT radio support, please look at: **[plugin.audio.vrt.radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki)***
 
 ## User Documentation
-- [[Autostart]]
+- [[Automation]]
 - [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
