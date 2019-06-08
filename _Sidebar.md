@@ -1,5 +1,5 @@
 **User Documentation**
-- [[Autostart]]
+- [[Automation]]
 - [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
