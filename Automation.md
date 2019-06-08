@@ -22,25 +22,33 @@ xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
 ```
 
 Possible actions include:
-- For the **My programs** listing, use `action=favorites`
-  - For the **My A-Z** listing, use `action=listingaztvshows&use_favorites=true`
-  - For the **My recently added** listing, use `action=listingrecent&use_favorites=true`
-  - For the **My soon offline** listing, use `action=listingoffline&use_favorites=true`
-- For the **A-Z** listing, use `action=listingaztvshows`
-  - For a **specific episode listing**, use: `action=listingepisodes&video_url=<path>`
-  - For a **all episode listings**, use: `action=listingallepisodes&video_url=<path>`
-- For the **Categories** listing, use: `action=listingcategories`
-  - For a **specific TV show listing**, use: `action=listingcategorytvshows&category=<category>`
-- For the **Channels** listing, use: `action=listingchannels`
-  - For the **Channels** listing, use: `action=listingchannels&channel=<channel>`
-- For the **Live TV** listing, use: `action=listinglive`
-- For the **Recently added** listing, use `action=listingrecent`
-- For the **Soon offline** listing, use `action=listingoffline`
-- For the **TV guide** listing, use `listingtvguide`
-- For the **Search** interface, use `search`
-  - For the **Search results** listing, use `search&query=<keywords>`
-- To play a video, use: `action=play&video_url=<video>&video_id=<id>&publication_id=<id>`
-- To play the latest episode of a program, use: `action=playlatestepisode&tvshow=<tvshow>`
+
+|**Interface**           |**Action**                                                         |
+|:-----------------------|:------------------------------------------------------------------|
+|MAIN MENU               |*&lt;no action&gt;*                                                |
+|**My programs**         |`action=favorites`                                                 |
+|My A-Z                  |`action=listingaztvshows&use_favorites=true`                       |
+|My recently added       |`action=listingrecent&use_favorites=true`                          |
+|My soon offline         |`action=listingoffline&use_favorites=true`                         |
+|**A-Z**                 |`action=listingaztvshows`                                          |
+|Episode listing         |`action=listingepisodes&video_url=<path>`                          |
+|All episode listings    |`action=listingallepisodes&video_url=<path>`                       |
+|**Categories**          |`action=listingcategories`                                         |
+|Category tv-show listing|`action=listingcategorytvshows&category=<category>`                |
+|**Channels**            |`action=listingchannels`                                           |
+|Channel tv-show listing |`action=listingchannels&channel=<channel>`                         |
+|**Live TV**             |`action=listinglive`                                               |
+|**Recently added**      |`action=listingrecent`                                             |
+|**Soon offline**        |`action=listingoffline`                                            |
+|**TV guide**            |`action=listingtvguide`                                            |
+|TV guide channel menu   |`action=listingtvguide&date=YYYY-MM-DD`                            |
+|TV guide listing        |`action=listingtvguide&date=YYYY-MM-DD&channel=<channel>`          |
+|Today's TV guide        |`action=listingtvguide&date=today`                                 |
+|Tomorrow's TV guide     |`action=listingtvguide&date=tomorrow`                              |
+|**Search**              |`action=search`                                                    |
+|Search results          |`action=search&query=<keywords>`                                   |
+|Play a video            |`action=play&video_url=<video>&video_id=<id>&publication_id=<id>`  |
+|Play the latest episode |`action=playlatestepisode&tvshow=<tvshow>`                         |
 
 
 ## Playing the latest episode of a tv show
