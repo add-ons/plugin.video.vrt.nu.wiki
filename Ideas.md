@@ -120,6 +120,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
 - Integrate with IMDB or TVDB data to augment existing metadata
 - List 'Soon offline' for yesterday, 2 days ago, etc...
+- Add a 'Refresh' context menu item to refresh without using cache
 
 ## Documentation
 - ~Document how to automatically start VRT NU add-on when Kodi starts
