@@ -112,6 +112,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Sort search results by score
   - Kodi does not allow this at the moment
 - Store previous search queries
+  [#301](https://github.com/pietje666/plugin.video.vrt.nu/issues/301)
   - This would allow to also bookmark search queries !
 - Allow to 'follow' categories
   - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
@@ -121,6 +122,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Integrate with IMDB or TVDB data to augment existing metadata
 - List 'Soon offline' for yesterday, 2 days ago, etc...
 - Add a 'Refresh' context menu item to refresh without using cache
+  [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
+- Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
+  [#303](https://github.com/pietje666/plugin.video.vrt.nu/issues/303)
 
 ## Documentation
 - ~Document how to automatically start VRT NU add-on when Kodi starts
