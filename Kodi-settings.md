@@ -10,7 +10,7 @@ If you have a remote with a proper **Back** button, there is no need to have *Pa
 
 *This setting affects all add-ons.*
 
-### Show "All items" entry / *(videolibrary.showallitems)*
+### Show "All items" entry *(videolibrary.showallitems)*
 *Included in v1.10.0*
 
 In Kodi one can enable "All items" entries and the VRT NU add-on adheres to this setting.
