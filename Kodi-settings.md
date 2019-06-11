@@ -4,7 +4,7 @@ Various Kodi settings affect how the VRT NU add-on behaves.
 ## Interface improvements (**recommended**)
 
 
-### Show parent folder items / `filelists.showparentdiritems`
+### Show parent folder items / *filelists.showparentdiritems*
 If you have a remote with a proper **Back** button, there is no need to have *Parent folder items* (those **..** entries) in your menu listings and the add-on looks much better if every screen has fanart and thumbnails. So we suggest you disable this default setting:
 
 > **Settings** » **Media** » **General** » **Show parent folder items**
@@ -12,7 +12,7 @@ If you have a remote with a proper **Back** button, there is no need to have *Pa
 *This setting affects all add-ons.*
 
 
-### Show media flags (Estuary skin) / `hide_mediaflags`
+### Show media flags (Estuary skin) / *hide_mediaflags*
 The add-on shows more useful information (like channel flags and aired-date) to media listings if you enable this Estuary skin setting:
 
 > **Settings** » **Interface** » **Skin** » **Configure skin...** » **General** » **Show media flags**
@@ -20,7 +20,7 @@ The add-on shows more useful information (like channel flags and aired-date) to 
 *This setting affects all add-ons.*
 
 
-### Show "All items" entry / `videolibrary.showallitems`
+### Show "All items" entry / *videolibrary.showallitems*
 *Included in v1.10.0*
 
 In Kodi one can enable "All items" entries and the VRT NU add-on adheres to this setting.
@@ -32,27 +32,27 @@ If this is enabled you get an **All seasons** item in the season overview for ea
 
 ## Network-related
 
-### Use proxy server / `network.usehttpproxy`
+### Use proxy server / *network.usehttpproxy*
 *Included in v1.7.0*
 
 If you have a proxy server configured in Kodi, the VRT NU add-on will be using this proxy. Read more on the [[Proxy]] page.
 
 
-### Internet connection bandwidth limitation / `network.bandwidth`
+### Internet connection bandwidth limitation / *network.bandwidth*
 *Included in v1.10.0*
 
 If you have a network bandwidth limit configured in Kodi, the VRT NU add-on will select a stream that adheres to your bandwidth requirements. Read more on the [[Bandwidth]] page.
 
 ## Regional
 
-### Language
+### Language / *locale.language*
 
 The VRT NU add-on supports Dutch and English as interface languages. You can change the interface language in the Kodi settings menu:
 > **Settings** » **Interface** » **Regional** » **Language**
 
 *This setting affects all add-ons.*
 
-### Date and time
+### Date and time / *locale.timezone*
 
 Please ensure that you set the correct date and time on your Kodi device or operating system to enjoy a flawless experience with the VRT NU add-on.
 
