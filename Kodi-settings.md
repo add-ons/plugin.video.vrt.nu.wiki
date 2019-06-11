@@ -1,7 +1,7 @@
 # Kodi settings that influence VRT NU
 Various Kodi settings affect how the VRT NU add-on behaves.
 
-## Interface improvements (**recommended**)
+## Interface improvements
 
 ### Show parent folder items *(filelists.showparentdiritems)*
 If you have a remote with a proper **Back** button, there is no need to have *Parent folder items* (those **..** entries) in your menu listings and the add-on looks much better if every screen has fanart and thumbnails. So we suggest you disable this default setting:
