@@ -150,9 +150,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     [#269](https://github.com/pietje666/plugin.video.vrt.nu/issues/269)
   - ~Move some classes together in a single module~
     [#269](https://github.com/pietje666/plugin.video.vrt.nu/issues/269)
-  - Better separate generic functions and class methods
-  - Only import the stuff we are actually using from modules.
   - ~Add docstrings to all functions/classes~
     [#297](https://github.com/pietje666/plugin.video.vrt.nu/pull/297)
+  - Better separate generic functions and class methods
+  - Only import the stuff we are actually using from modules.
 - Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate
   [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
