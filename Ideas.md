@@ -125,6 +125,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
 - Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
   [#303](https://github.com/pietje666/plugin.video.vrt.nu/issues/303)
+- Add support for programTags, i.e. **Nieuw** or **Volledige reeks**
+  [305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
 
 ## Documentation
 - ~Document how to automatically start VRT NU add-on when Kodi starts
