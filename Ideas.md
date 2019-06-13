@@ -56,7 +56,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add a **Last chance watching**/**Soon to disappear** menu item~
   [#252](https://github.com/pietje666/plugin.video.vrt.nu/issues/252)
   [#253](https://github.com/pietje666/plugin.video.vrt.nu/pull/253)
-- Add a **Popular content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
+- Add **Featured content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
+  [305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
+  - Use programTags, i.e. **Nieuw** or **Volledige reeks**
+
 
 ## Settings
 - ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
@@ -125,8 +128,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
 - Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
   [#303](https://github.com/pietje666/plugin.video.vrt.nu/issues/303)
-- Add support for programTags, i.e. **Nieuw** or **Volledige reeks**
-  [305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
 
 ## Documentation
 - ~Document how to automatically start VRT NU add-on when Kodi starts
