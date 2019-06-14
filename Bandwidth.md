@@ -24,12 +24,12 @@ How bandwidth affects quality depends on the used stream format (codec and encod
 
 The below list was made by looking at a stream's manifest, your mileage may vary.
 
-|**Bandwidth limit** |**Format** |**Quality** |**Remark**                                      |
-|:-------------------|----------:|:-----------|------------------------------------------------|
-|256 kbps            |234p       |416 x 234   |                                                |
-|512 kbps            |270p       |480 x 270   |                                                |
-|1024 kbps           |360p       |640 x 360   |                                                |
-|1536 kbps           |432p       |768 x 432   |                                                |
-|2048 kbps           |540p       |960 x 540   |*Maximum for most VRT NU streams*               |
-|3072 kbps           |720p       |1280 x 720  |*Only for Live TV streams, see [[HD quality]]*  |
-|5120 kbps           |1080p      |1920 x 1080 |*VRT NU does not provide 1080p HD streams*      |
+|**Bandwidth limit** |**Format** |**Quality** |**Remark**                                    |
+|:-------------------|----------:|:-----------|----------------------------------------------|
+|256 kbps            |234p       |416x234   |                                                |
+|512 kbps            |270p       |480x270   |                                                |
+|1024 kbps           |360p       |640x360   |                                                |
+|1536 kbps           |432p       |768x432   |                                                |
+|2048 kbps           |540p       |960x540   |*Maximum for most VRT NU streams*               |
+|3072 kbps           |720p       |1280x720  |*Only for Live TV streams, see [[HD quality]]*  |
+|5120 kbps           |1080p      |1920x1080 |*VRT NU does not provide 1080p HD streams*      |
