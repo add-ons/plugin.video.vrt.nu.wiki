@@ -57,7 +57,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#252](https://github.com/pietje666/plugin.video.vrt.nu/issues/252)
   [#253](https://github.com/pietje666/plugin.video.vrt.nu/pull/253)
 - Add **Featured content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))
-  [305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
+  [#305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
   - Use programTags, i.e. **Nieuw** or **Volledige reeks**
 
 
