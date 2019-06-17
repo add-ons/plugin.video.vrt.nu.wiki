@@ -112,6 +112,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
 - ~Add additional content from VRT website~ *Unwanted*
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
+- ~Add a 'Refresh' context menu item to refresh without using cache~
+  [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
+  [#317](https://github.com/pietje666/plugin.video.vrt.nu/issues/317)
 - Sort search results by score
   - Kodi does not allow this at the moment
 - Store previous search queries
@@ -124,8 +127,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
 - Integrate with IMDB or TVDB data to augment existing metadata
 - List 'Soon offline' for yesterday, 2 days ago, etc...
-- Add a 'Refresh' context menu item to refresh without using cache
-  [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
 - Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
   [#303](https://github.com/pietje666/plugin.video.vrt.nu/issues/303)
 
