@@ -81,9 +81,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add **Interface** option to select brands/channels for Recent/Offline items~
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
   [#265](https://github.com/pietje666/plugin.video.vrt.nu/issues/265)
+- ~Add an option to have the movies in the main or favorites menu~
+  [#325](https://github.com/pietje666/plugin.video.vrt.nu/issues/325)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
-- Add an option to have the movies in the main menu
-  - The idea is that you can follow programs, but you can't follow movies
 
 ## Features
 - ~Do not rely on web scraping only~
