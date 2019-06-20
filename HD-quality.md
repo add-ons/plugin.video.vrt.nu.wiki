@@ -33,6 +33,8 @@ If you have any [[bandwidth]] limits enabled in Kodi, this will affect proper pl
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
+> **Settings - VRT NU** » **Playback** » **Maximum bandwidth (kbps)**
+
 *720p HD quality requires about 3584 kbps bandwidth for streaming.*
 
 
