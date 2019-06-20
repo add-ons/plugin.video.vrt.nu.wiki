@@ -120,6 +120,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#301](https://github.com/pietje666/plugin.video.vrt.nu/issues/301)
   - This would allow to also bookmark search queries !
 - Allow to 'follow' categories
+  [#133](https://github.com/pietje666/plugin.video.vrt.nu/issues/133)
   - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
