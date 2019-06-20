@@ -21,7 +21,7 @@ Ensure that InputStream Adaptive is not limiting your bandwidth or stream qualit
 
 > **Settings - InputStream Adaptive** » **General** » **Max. Resolution secure decoder**
 
-*(Due to [a bug](https://github.com/peak3d/inputstream.adaptive/issues/237) in InputStream Adaptive 2.3.18 and older, you may also need to set **Max. Resolution general decoder** to **1080p** or **Max** to make it work)*
+*(Due to [a bug](https://github.com/peak3d/inputstream.adaptive/issues/237) in InputStream Adaptive 2.3.17.1 and older, you may also need to set **Max. Resolution general decoder** to **1080p** or **Max** to make it work)*
 
 Also ensure that it is ignoring your display's resolution if it would be lower:
 
