@@ -41,6 +41,6 @@ If you have any [[bandwidth]] limits enabled in Kodi, this will affect proper pl
 ## Enable DRM support
 Ensure that [[DRM]] is enabled when the stream requires DRM support.
 
-> **Settings - VRT NU** » **Video** » **Use DRM (needed for protected content)**
+> **Settings - VRT NU** » **Video** » **Use DRM _(needed for protected content)_**
 
 *Starting from v1.10.0, DRM is no longer required for 720p on live streams, however it is possible that DRM is required temporarily or definitively in the future again.*
