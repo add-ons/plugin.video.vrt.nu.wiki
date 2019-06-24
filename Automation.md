@@ -1,5 +1,5 @@
 ## Jumping to the addon browser on startup
-[We added a feature to Kodi](https://github.com/xbmc/xbmc/pull/16297) to allow to automatically start in Kodi's Add-on browser so that you can find the VRT NU addon immediately at your fingertips, or to start directly into the Favourites menu. When this functionality becomes available we cannot say.
+We added [a Kodi feature to go to the Add-on browser or Favourites on startup](https://github.com/xbmc/xbmc/pull/16297) so that you can find the VRT NU addon or VRT NU programs immediately at your fingertips.
 
 ## Starting the add-on automatically on startup
 You can make Kodi perform actions on startup by creating an *autoexec.py* file in your Kodi userdata directory.
