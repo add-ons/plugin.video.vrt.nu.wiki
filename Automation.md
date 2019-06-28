@@ -21,37 +21,51 @@ xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu)')
 You can also go directly inside one of the menus, by specifying an action:
 ```python
 import xbmc
-xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,action=listinglive)')
+xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
 
 Possible actions include:
 
-|**Interface**           |**Action**                                                         |
-|:-----------------------|:------------------------------------------------------------------|
-|MAIN MENU               |*&lt;no action&gt;*                                                |
-|**My programs**         |`action=favorites`                                                 |
-|My A-Z                  |`action=listingaztvshows&use_favorites=true`                       |
-|My recently added       |`action=listingrecent&use_favorites=true`                          |
-|My soon offline         |`action=listingoffline&use_favorites=true`                         |
-|**A-Z**                 |`action=listingaztvshows`                                          |
-|Episode listing         |`action=listingepisodes&video_url=<path>`                          |
-|All episode listings    |`action=listingallepisodes&video_url=<path>`                       |
-|**Categories**          |`action=listingcategories`                                         |
-|Category tv-show listing|`action=listingcategorytvshows&category=<category>`                |
-|**Channels**            |`action=listingchannels`                                           |
-|Channel tv-show listing |`action=listingchannels&channel=<channel>`                         |
-|**Live TV**             |`action=listinglive`                                               |
-|**Recently added**      |`action=listingrecent`                                             |
-|**Soon offline**        |`action=listingoffline`                                            |
-|**TV guide**            |`action=listingtvguide`                                            |
-|TV guide channel menu   |`action=listingtvguide&date=YYYY-MM-DD`                            |
-|TV guide listing        |`action=listingtvguide&date=YYYY-MM-DD&channel=<channel>`          |
-|Today's TV guide        |`action=listingtvguide&date=today`                                 |
-|Tomorrow's TV guide     |`action=listingtvguide&date=tomorrow`                              |
-|**Search**              |`action=search`                                                    |
-|Search results          |`action=search&query=<keywords>`                                   |
-|Play a video            |`action=play&video_url=<video>&video_id=<id>&publication_id=<id>`  |
-|Play the latest episode |`action=playlatestepisode&tvshow=<tvshow>`                         |
+*Included in v2.0.0*
+
+|**Interface**              |**Action**                              |
+|:--------------------------|:---------------------------------------|
+|**Main menu**              |*&lt;no action&gt;*                     |
+|**My programs**            |`/favorites`                            |
+|My A-Z                     |`/favorites/programs`                   |
+|My recently added          |`/favorites/recent`                     |
+|My soon offline            |`/favorites/offline`                    |
+|My documentaries           |`/favorites/docu`                       |
+|**A-Z**                    |`/programs`                             |
+|Episodes/Seasons listing   |`/programs/<program>`                   |
+|Season listing             |`/programs/<program>/<season>`          |
+|All seasons listings       |`/programs/<program>/allseasons`        |
+|**Categories**             |`/categories`                           |
+|Category tv-show listing   |`/categories/<category>`                |
+|**Channels**               |`/channels`                             |
+|Channel tv-show listing    |`/channels/<channel>`                   |
+|**Live TV**                |`/livetv`                               |
+|**Recently added**         |`/recent/<page>`                        |
+|**Soon offline**           |`/offline/<page>`                       |
+|**TV guide**               |`/tvguide`                              |
+|TV guide channel menu      |`/tvguide/<date>`                       |
+|TV guide listing           |`/tvguide/<date>/<channel>`             |
+|Today's TV guide           |`/tvguide/today`                        |
+|Tomorrow's Canvas TV guide |`/tvguide/tomorrow/canvas`              |
+|**Search**                 |`/search`                               |
+|Search results             |`/search/query/<keywords>/<page>`       |
+|Clear search history       |`/search/clear`                         |
+|**Play actions**           |
+|Play a video by id         |`/play/id/<video_id>`                   |
+|Play a video by id         |`/play/id/<publication_id>/<video_id>`  |
+|Play a video by URL        |`/play/url/<url>`                       |
+|Play the latest episode    |`/play/lastepisode/<program>`           |
+|**Other actions**          |
+|Delete cache               |`/cache/delete`                         |
+|Delete tokens              |`/tokens/delete`                        |
+|Install Widevine           |`/widevine/install`                     |
+|Follow program             |`/follow/<program>/<title>`             |
+|Unfollow program           |`/unfollow/<program>/<title>`           |
 
 
 ## Playing the latest episode of a tv show
@@ -60,7 +74,7 @@ You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?ti
 
 For instance with curl:
 ```
-curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/?action=playlatestepisode&tvshow=het-journaal" }}, "id" : "1"}'
+curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/lastepisode/het-journaal" }}, "id" : "1"}'
 ```
 
 You can call this method with every tv show on VRT NU. You can find tv show names in the VRT NU URLs.
