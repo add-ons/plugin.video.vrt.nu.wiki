@@ -1,5 +1,7 @@
 # Installing the VRT NU Kodi add-on
 
+*This add-on requires Kodi. You can [install Kodi](https://kodi.tv/download#download) these days on almost every device: smartphones, tablets, laptops (Windows, Linux, Mac or Chromebook), Android smart TVs, game consoles or media-players, like AppleTV or Amazon FireTV.*
+
 ## Easy install
 The VRT NU Kodi add-on ships in the default **Kodi Add-ons repository**.
 
