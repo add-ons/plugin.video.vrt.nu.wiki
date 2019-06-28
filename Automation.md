@@ -53,6 +53,7 @@ Possible actions include:
 |Today's TV guide           |`/tvguide/today`                        |
 |Tomorrow's Canvas TV guide |`/tvguide/tomorrow/canvas`              |
 |**Search**                 |`/search`                               |
+|Enter search keywords      |`/search/query`                         |
 |Search results             |`/search/query/<keywords>/<page>`       |
 |Clear search history       |`/search/clear`                         |
 |**Play actions**           |
