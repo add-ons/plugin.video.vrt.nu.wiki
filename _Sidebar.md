@@ -16,6 +16,7 @@
 **Development**
 - [[Ideas]]
 - [[Kodi]]
+- [[Philosophy]]
 - [[Test plan]]
 - [[Testing]]
 - [[Translations]]
