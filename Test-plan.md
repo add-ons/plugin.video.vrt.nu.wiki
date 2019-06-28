@@ -4,6 +4,9 @@ Before release we want to be sure everything is working as expected.
 - Kodi versions
   - Kodi 17
   - Kodi 18
+- Python versions
+  - Python 2.7
+  - Python 3.7
 - Languages
   - Dutch
   - English
@@ -13,6 +16,10 @@ Before release we want to be sure everything is working as expected.
 - Remotes
   - Kore
   - Yatse
+- Playback
+  - Kodi player
+  - inputstream.adaptive
+  - inputstream.adaptive + Widevine (DRM)
 
 ## Manual testing
 - Test without credentials
