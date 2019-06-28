@@ -1,8 +1,18 @@
 Before release we want to be sure everything is working as expected.
 
-## Test environments
-- Kodi 17
-- Kodi 18
+## Test matrix
+- Kodi versions
+  - Kodi 17
+  - Kodi 18
+- Languages
+  - Dutch
+  - English
+- Platforms
+  - LibreELEC
+  - Windows
+- Remotes
+  - Kore
+  - Yatse
 
 ## Manual testing
 - Test without credentials
@@ -16,5 +26,5 @@ Almost everything can be tested automatically. And Travis CI currently already t
 
 ### With credentials
 Some tests requires credentials. Two solutions:
-- Copy over the add-on userdata directory content to test/userdata/
-- Add a file test/credentials.json with your username and password
+- Copy over the add-on userdata directory content to *test/userdata/*
+- Add a file *test/userdata/credentials.json* with your username and password
