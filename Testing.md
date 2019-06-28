@@ -1,6 +1,6 @@
 # Testing the latest code
 
-It is not that hard to test the latest master branch code for testing or when improving the VRT.NU addon.
+It is not that hard to test the latest master branch code for testing or when improving the VRT.NU add-on.
 
 ## Test the master branch (or any other branch)
 By far the easiest way to test the latest and greatest code is by downloading the master branch ZIP archive.
@@ -22,7 +22,7 @@ First make sure you have the latest copy in your cloned directory.
 ### Make a zip package on Linux
 If you made any changes and you want to test those (on Linux), you can make a zip package by doing:
 
-    $ make zip
+    $ make
 
 This will perform some basic sanity checks of your (modified) code and then creates a new zip package.
 
@@ -52,7 +52,6 @@ An easy way to install a zip file on a remote Kodi system is by running:
 
 This will pop up the "Install from zip file"  window so you can select the right zip package and install it with ease.
 
-## Reloading the VRT NU addon before testing
+## Reloading the VRT NU add-on before testing
 
-In Kodi the best way to reload an addon is by loading another addon first, and then return to the VRT.NU addon.
-This guarantees the addon is started afresh.
+In Kodi the best way to test a new version of the add-on is by loading another add-on first, and then return to the VRT.NU add-on. This guarantees the add-on is started afresh.
