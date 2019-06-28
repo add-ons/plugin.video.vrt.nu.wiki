@@ -35,6 +35,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Live TV channels directly to TV menu using an IPTV PVR add-on
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
+- New artwork to use as standard fanart
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
@@ -83,6 +84,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#265](https://github.com/pietje666/plugin.video.vrt.nu/pull/265)
 - ~Add an option to have the movies in the main or favorites menu~
   [#325](https://github.com/pietje666/plugin.video.vrt.nu/issues/325)
+- Add an item to check the login from the settings below the username and password fields
+  - When you don't know your password, it's quite a hassle to try a few combinations
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
 
 ## Features
