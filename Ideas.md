@@ -49,7 +49,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     [#229](https://github.com/pietje666/plugin.video.vrt.nu/issues/229)
 - ~Add a **My programs** menu item~
   [#181](https://github.com/pietje666/plugin.video.vrt.nu/issues/181)
-  [#213](https://github.com/pietje666/plugin.video.vrt.nu/issues/213)
+  [#213](https://github.com/pietje666/plugin.video.vrt.nu/pull/213)
   - ~Allow the user to follow and unfollow programs using a context-menu~
   - ~Synchronize the VRT NU follow list with our own cached copy~
   - ~Add **A-Z**, **Recent** and **Last chance** submenu item~
@@ -58,7 +58,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#253](https://github.com/pietje666/plugin.video.vrt.nu/pull/253)
 - ~Add **Featured content** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/))~
   [#305](https://github.com/pietje666/plugin.video.vrt.nu/issues/305)
-  [#322](https://github.com/pietje666/plugin.video.vrt.nu/issues/322)
+  [#322](https://github.com/pietje666/plugin.video.vrt.nu/pull/322)
 
 ## Settings
 - ~Add a **Video** setting to influence the stream bandwidth (inputstream.adaptive) for this plugin~
@@ -75,12 +75,12 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#256](https://github.com/pietje666/plugin.video.vrt.nu/issues/256)
 - ~Add an **Interface** option to influence HTTP caching (Favorites, AZ-listing, Categories)~
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
-  [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
+  [#258](https://github.com/pietje666/plugin.video.vrt.nu/pull/258)
 - ~Add **Interface** option to disable fanart/thumbnail~
   [#262](https://github.com/pietje666/plugin.video.vrt.nu/issues/262)
 - ~Add **Interface** option to select brands/channels for Recent/Offline items~
   [#242](https://github.com/pietje666/plugin.video.vrt.nu/issues/242)
-  [#265](https://github.com/pietje666/plugin.video.vrt.nu/issues/265)
+  [#265](https://github.com/pietje666/plugin.video.vrt.nu/pull/265)
 - ~Add an option to have the movies in the main or favorites menu~
   [#325](https://github.com/pietje666/plugin.video.vrt.nu/issues/325)
 - Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
@@ -103,22 +103,22 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#170](https://github.com/pietje666/plugin.video.vrt.nu/issues/170)
   - See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/21#issuecomment-397886222)
 - ~Add support for bandwidth-based stream selection (inputstream.adaptive)~
-  [#172](https://github.com/pietje666/plugin.video.vrt.nu/issues/172)
+  [#172](https://github.com/pietje666/plugin.video.vrt.nu/pull/172)
 - ~Add Ketnet Junior live stream~
-  [#208](https://github.com/pietje666/plugin.video.vrt.nu/issues/208)
+  [#208](https://github.com/pietje666/plugin.video.vrt.nu/pull/208)
 - ~Cache AZ-listing and Category-listing intelligently (like Favorites)~
   [#241](https://github.com/pietje666/plugin.video.vrt.nu/issues/241)
-  [#258](https://github.com/pietje666/plugin.video.vrt.nu/issues/258)
+  [#258](https://github.com/pietje666/plugin.video.vrt.nu/pull/258)
 - ~Add additional content from VRT website~ *Unwanted*
   [#127](https://github.com/pietje666/plugin.video.vrt.nu/issues/127)
 - ~Add a 'Refresh' context menu item to refresh without using cache~
   [#302](https://github.com/pietje666/plugin.video.vrt.nu/issues/302)
-  [#317](https://github.com/pietje666/plugin.video.vrt.nu/issues/317)
+  [#317](https://github.com/pietje666/plugin.video.vrt.nu/pull/317)
+- ~Store previous search queries~
+  [#301](https://github.com/pietje666/plugin.video.vrt.nu/issues/301)
+  [#341](https://github.com/pietje666/plugin.video.vrt.nu/pull/341)
 - Sort search results by score
   - Kodi does not allow this at the moment
-- Store previous search queries
-  [#301](https://github.com/pietje666/plugin.video.vrt.nu/issues/301)
-  - This would allow to also bookmark search queries !
 - Allow to 'follow' categories
   [#133](https://github.com/pietje666/plugin.video.vrt.nu/issues/133)
   - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
@@ -175,4 +175,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - Only import the stuff we are actually using from modules.
 - ~Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate~
   [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
-  [#318](https://github.com/pietje666/plugin.video.vrt.nu/issues/318)
+  [#318](https://github.com/pietje666/plugin.video.vrt.nu/pull/318)
