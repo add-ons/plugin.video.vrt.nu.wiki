@@ -35,3 +35,11 @@ Almost everything can be tested automatically. And Travis CI currently already t
 Some tests requires credentials. Two solutions:
 - Copy over the add-on userdata directory content to *test/userdata/*
 - Add a file *test/userdata/credentials.json* with your username and password
+
+**Example layout credentials.json**
+```json
+{
+    "username": "your-user-name",
+    "password": "your-password"
+}
+```
