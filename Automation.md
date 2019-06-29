@@ -57,10 +57,10 @@ Possible actions include:
 |Search results             |`/search/query/<keywords>/<page>`       |
 |Clear search history       |`/search/clear`                         |
 |**Play actions**           |
-|Play a video by id         |`/play/id/<video_id>`                   |
-|Play a video by id         |`/play/id/<publication_id>/<video_id>`  |
+|Play a video by video_id   |`/play/id/<video_id>`                   |
+|Play a video by pub_id     |`/play/id/<video_id>/<publication_id>`  |
 |Play a video by URL        |`/play/url/<url>`                       |
-|Play the latest episode    |`/play/lastepisode/<program>`           |
+|Play the latest episode    |`/play/latest/<program>`                |
 |**Other actions**          |
 |Delete cache               |`/cache/delete`                         |
 |Delete tokens              |`/tokens/delete`                        |
