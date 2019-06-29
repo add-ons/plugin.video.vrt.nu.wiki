@@ -30,11 +30,11 @@ Possible actions include:
 
 |**Interface**              |**Action**                              |
 |:--------------------------|:---------------------------------------|
-|**Main menu**              |*&lt;no action&gt;*                     |
+|**Main menu**              |`/`                                     |
 |**My programs**            |`/favorites`                            |
 |My A-Z                     |`/favorites/programs`                   |
-|My recently added          |`/favorites/recent`                     |
-|My soon offline            |`/favorites/offline`                    |
+|My recently added          |`/favorites/recent/<page>`              |
+|My soon offline            |`/favorites/offline/<page>`             |
 |My documentaries           |`/favorites/docu`                       |
 |**A-Z**                    |`/programs`                             |
 |Episodes/Seasons listing   |`/programs/<program>`                   |
@@ -45,6 +45,7 @@ Possible actions include:
 |**Channels**               |`/channels`                             |
 |Channel tv-show listing    |`/channels/<channel>`                   |
 |**Live TV**                |`/livetv`                               |
+|Play Canvas live TV        |`/play/id/vualto_canvas_geo`            |
 |**Recently added**         |`/recent/<page>`                        |
 |**Soon offline**           |`/offline/<page>`                       |
 |**TV guide**               |`/tvguide`                              |
