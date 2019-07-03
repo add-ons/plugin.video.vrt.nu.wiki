@@ -76,7 +76,7 @@ You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?ti
 
 For instance with curl:
 ```
-curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/lastepisode/het-journaal" }}, "id" : "1"}'
+curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/latest/het-journaal" }}, "id" : "1"}'
 ```
 
 You can call this method with every tv show on VRT NU. You can find tv show names in the VRT NU URLs.
