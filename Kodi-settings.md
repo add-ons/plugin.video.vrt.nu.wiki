@@ -24,7 +24,7 @@ The add-on shows more useful information (like channel flags and aired-date) to 
 
 > **Settings** » **Interface** » **Skin** » **Configure skin...** » **General** » **Show media flags**
 
-(Due to an issue with the default Estuary skin no channel icons are being displayed, we have a fix that you may want to apply yourself manually to get this functionality: https://github.com/phil65/skin.estuary/pull/258)
+(Due to an issue with the default Estuary skin no channel icons are being displayed, we have a fix that you may want to apply yourself manually to get this functionality: https://github.com/xbmc/xbmc/pull/16298)
 
 *This setting affects all add-ons.*
 
