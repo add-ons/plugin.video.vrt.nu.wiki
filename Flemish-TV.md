@@ -4,7 +4,7 @@ There are a few options to do this:
   - PC or Laptop (Windows, macOS or Linux)
   - Tablet (Android)
   - Smartphone (Android)
-  - Set-top box (AppleTV, AndroidTV)
+  - Set-top box (AppleTV, AndroidTV, FireTV)
 - You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with [LibreELEC](https://libreelec.wiki/libreelec_usb-sd_creator) or [OSMC](https://osmc.tv/download/) and connect the device to your TV
 
 
