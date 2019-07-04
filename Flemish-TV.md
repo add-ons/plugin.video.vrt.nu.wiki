@@ -81,8 +81,8 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Focus TV              |        |                  |                  | L   |     |
 |ROB TV (Brabant)      |        |                  |                  | L   |     |
 |TVL (Limburg)         |        |                  |                  | L   |     |
-|TVO (Oost-Vlaanderen) |        |                  |                  | L   |     |
-|WTV (West-Vlaanderen) |        |                  |                  | L   |     |
+|TVO (Oost-Vla)        |        |                  |                  | L   |     |
+|WTV (West-Vla)        |        |                  |                  | L   |     |
 
 ## Currently missing
 ### TV
