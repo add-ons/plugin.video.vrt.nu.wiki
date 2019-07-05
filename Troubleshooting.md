@@ -5,7 +5,7 @@ If you encounter any issues with the plugin, we would like to know. But it helps
 Unfortunately, even if the VRT NU add-on is the most reliable piece of software on this planet, it is not working in isolation. We depend on a working Internet connection, a reliable VRT NU infrastructure and a consistent Kodi setup.
 
 - Is the issue reproducible ?
-  - Yes ? Great, it means you can collect much more detailed information.
+  - Yes ? Great, it means you can collect much more detailed information. Please increase logging.
   - No ? Collect the existing information, and any relevant context information wrt. what you were doing.
 
 - Do you have a custom setup ?
@@ -19,6 +19,7 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 
 - **DRM-related** -- *Some content is copy-protected, and influences playback*
 - **Stream-related** -- *Depending on context, a different stream is selected for playback*
+- **Subtitle-related** -- *Subtitles could be broken at the source, or incorrectly translated or placed*
 - **Token-related** -- *Different content uses a different mechanism for authorization*
 - **Network-related** -- Your network or DNS may have configuration or reliability issues*
 - **Bandwidth-related** -- *Your bandwidth or bandwidth-limitations may affect proper playback*
@@ -36,6 +37,20 @@ The add-on has a few options to troubleshoot any issues at hand.
 - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
 - **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
 - **Log level** -- *Put this to **Debug** in order to get the most detailed information*
+
+## Log level
+When you encounter problems and you can reproduce them, it may help to increase the log level. For reporting issues we prefer to get Debug-level logging.
+
+> **Add-on settings** » **Troubleshooting** » **Log level**
+
+Below is a list of log levels and what it entails to.
+
+|Log level |Description                                                       |
+|:---------|:-----------------------------------------------------------------|
+|Quiet     |No logging, except errors                                         |
+|Info      |Only logs what is being played                                    |
+|Verbose   |Logs every plugin access and what is being played                 |
+|Debug     |Logs everything (caching, downloads, low level operations, etc.)  |
 
 ## Kodi Settings
 You can also get more context to what Kodi is doing by enabling **Debug logging**, go to:
