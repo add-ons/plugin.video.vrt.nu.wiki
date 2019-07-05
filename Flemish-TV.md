@@ -38,51 +38,59 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |*Hans*           |Live TV               |720p or 540p           |
 |*Yelo*           |Live TV               |720p or 540p           |
 
-|Channels              | VRT.NU |Retrospect        |Retrospect Stievie|Hans |Yelo |
-|:---------------------|:------:|:----------------:|:----------------:|:---:|:---:|
-|Eén                   | L + V  | *VRT NU*         |*Stievie PREMIUM* | L   | L   |
-|Eén (web)             |        | V                |                  |     |     |
-|Canvas                | L + V  | *VRT NU*         |*Stievie PREMIUM* | L   | L   |
-|Ketnet                | L + V  | *VRT NU*         |*Stievie PREMIUM* | L   | L   |
-|Ketnet (web)          |        | V                |                  |     |     |
-|Ketnet Junior         | L + V  | *VRT NU*         |                  | L   |     |
-|Sporza                | L + V  | *VRT NU*         |                  |     |     |
-|Radio 1               | V      |                  |                  | L   |     |
-|Radio 2               | V      |                  |                  |     |     |
-|Klara                 | V      |                  |                  |     |     |
-|StuBru                | L + V  | *VRT NU*         |                  | L   |     |
-|MNM                   | L + V  | *VRT NU*         |                  | L   |     |
-|VTM                   |        | L + V            |*Stievie FREE*    |     | L   |
-|Q2                    |        | L + V            |*Stievie FREE*    |     | L   |
-|VTM Nieuws            |        | V                |                  |     |     |
-|CAZ                   |        |                  |*Stievie FREE*    |     | L   |
-|Vitaya                |        |                  |*Stievie FREE*    |     | L   |
-|VTM KIDS Jr           |        |                  |*Stievie FREE*    |     | L   |
-|VTM KIDS              |        |                  |*Stievie FREE*    |     | L   |
-|Q-music               |        |                  |*Stievie FREE*    |     | L   |
-|Vier                  |        | V                |*Stievie PREMIUM* |     | L   |
-|Vijf                  |        | V                |*Stievie PREMIUM* |     | L   |
-|Zes                   |        |                  |*Stievie PREMIUM* |     | L   |
-|Discovery VL          |        |                  |*Stievie PREMIUM* |     | L   |
-|TLC                   |        |                  |*Stievie PREMIUM* |     |     |
-|National Geographic   |        |                  |*Stievie PREMIUM* |     |     |
-|Nat. Geo. WILD        |        |                  |*Stievie PREMIUM* |     |     |
-|Eurosport             |        |                  |*Stievie PREMIUM* |     |     |
-|XITE                  |        |                  |                  | L   | L   |
-|Disney VL             |        |                  |                  |     | L   |
-|DOBBIT TV             |        |                  |                  |     | L   |
-|KanaalZ               |        |                  |                  |     | L   |
-|MENT                  |        |                  |                  |     | L   |
-|njam!                 |        |                  |                  |     | L   |
-|PlattelandsTv         |        |                  |                  |     | L   |
-|vlaamsparlement.tv    |        |                  |                  |     | L   |
-|ATV (Antwerpen)       |        |                  |                  | L   |     |
-|BRUZZ (Brussel)       |        |                  |                  | L   |     |
-|Focus TV              |        |                  |                  | L   |     |
-|ROB TV (Brabant)      |        |                  |                  | L   |     |
-|TVL (Limburg)         |        |                  |                  | L   |     |
-|TVO (Oost-Vla)        |        |                  |                  | L   |     |
-|WTV (West-Vla)        |        |                  |                  | L   |     |
+#### TV Nationaal
+|Channels              |VRT NU |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:-----:|:---------:|:----------------:|:---:|:---:|
+|Eén                   | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
+|Eén (web)             |       | V         |                  |     |     |
+|Canvas                | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
+|Ketnet                | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
+|Ketnet (web)          |       | V         |                  |     |     |
+|Ketnet Junior         | L + V | *VRT NU*  |                  | L   |     |
+|Sporza                | L + V | *VRT NU*  |                  |     |     |
+|Radio 1               | V     |           |                  | L   |     |
+|Radio 2               | V     |           |                  |     |     |
+|Klara                 | V     |           |                  |     |     |
+|StuBru                | L + V | *VRT NU*  |                  | L   |     |
+|MNM                   | L + V | *VRT NU*  |                  | L   |     |
+|VTM                   |       | L + V     |*FREE*            |     | L   |
+|Q2                    |       | L + V     |*FREE*            |     | L   |
+|VTM Nieuws            |       | V         |                  |     |     |
+|CAZ                   |       |           |*FREE*            |     | L   |
+|Vitaya                |       |           |*FREE*            |     | L   |
+|VTM KIDS Jr           |       |           |*FREE*            |     | L   |
+|VTM KIDS              |       |           |*FREE*            |     | L   |
+|Q-music               |       |           |*FREE*            |     | L   |
+|Vier                  |       | V         |*PREMIUM*         |     | L   |
+|Vijf                  |       | V         |*PREMIUM*         |     | L   |
+|Zes                   |       |           |*PREMIUM*         |     | L   |
+
+#### TV Regionaal
+|Channels              |VRT NU |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:-----:|:---------:|:-------------------:|:---:|:---:|
+|ATV (Antwerpen)       |       |           |                     | L   |     |
+|BRUZZ (Brussel)       |       |           |                     | L   |     |
+|Focus TV              |       |           |                     | L   |     |
+|ROB TV (Brabant)      |       |           |                     | L   |     |
+|TVL (Limburg)         |       |           |                     | L   |     |
+|TVO (Oost-Vla)        |       |           |                     | L   |     |
+|WTV (West-Vla)        |       |           |                     | L   |     |
+#### TV Other
+|Channels              |VRT NU |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:-----:|:---------:|:-------------------:|:---:|:---:|
+|Discovery VL          |       |           |*PREMIUM*            |     | L   |
+|TLC                   |       |           |*PREMIUM*            |     |     |
+|National Geographic   |       |           |*PREMIUM*            |     |     |
+|Nat. Geo. WILD        |       |           |*PREMIUM*            |     |     |
+|Eurosport             |       |           |*PREMIUM*            |     |     |
+|XITE                  |       |           |                     | L   | L   |
+|Disney VL             |       |           |                     |     | L   |
+|DOBBIT TV             |       |           |                     |     | L   |
+|KanaalZ               |       |           |                     |     | L   |
+|MENT                  |       |           |                     |     | L   |
+|njam!                 |       |           |                     |     | L   |
+|PlattelandsTv         |       |           |                     |     | L   |
+|vlaamsparlement.tv    |       |           |                     |     | L   |
 
 ## Currently missing
 ### TV
