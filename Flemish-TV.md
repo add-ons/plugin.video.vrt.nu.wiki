@@ -22,18 +22,18 @@ There are a few options to do this:
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
-- **[[VRT NU|https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0]]** -- *Access all VRT channels + StuBru and MNM live radio TV*
-- [[Retrospect|https://www.rieter.net/content/]] -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
-- [[Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels*
-- [[Yelo|https://kodi.tv/addon/plugins-video-add-ons/yelo]] -- *Access Flemish and international channels to Telenet Digital TV subscribers (Live TV only)*
+- **[VRT NU](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)** -- *Access all VRT channels + StuBru and MNM live radio TV*
+- [Retrospect](https://www.rieter.net/content/) -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
+- [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels*
+- [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *Access Flemish and international channels to Telenet Digital TV subscribers (Live TV only)*
 
 ### Radio
-- **[[VRT Radio|https://github.com/dagwieers/plugin.audio.vrt.radio/wiki]]** -- *Access all VRT radio stations* 
-- [[Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access national and regional radio stations*
-- [[Radio|https://kodi.tv/addon/music-add-ons-plugins/radio]] -- *Access local, national and international radio stations*
+- **[VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki)** -- *Access all VRT radio stations* 
+- [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access national and regional radio stations*
+- [Radio](https://kodi.tv/addon/music-add-ons-plugins/radio) -- *Access local, national and international radio stations*
 
 ### Events
-- [[FOSDEM Videos|https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos]]
+- [FOSDEM Videos](https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos)
 
 ## Support matrix
 
