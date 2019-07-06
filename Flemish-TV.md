@@ -1,12 +1,22 @@
 ## How to get free TV and Radio in Flanders ?
 There are a few options to do this:
 - You can install Kodi on your:
-  - PC or Laptop (Windows, macOS or Linux)
+  - PC or Laptop (Windows, macOS, Linux or ChromeOS)
   - Tablet (Android)
   - Smartphone (Android)
   - Set-top box (AppleTV, AndroidTV, FireTV)
-- You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with [LibreELEC](https://libreelec.wiki/libreelec_usb-sd_creator) or [OSMC](https://osmc.tv/download/) and connect the device to your TV
+- You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with [LibreELEC](https://libreelec.wiki/libreelec_usb-sd_creator) or [OSMC](https://osmc.tv/download/) and connect the device to your TV and use your TV's remote control
+- Buy a Chromecast (40 EUR) and use your smartphone/tablet to cast from the VRT NU app
 
+## Advantages of Kodi and VRT NU Kodi add-on
+- Easy to install on virtually any device
+- An open platform giving access to a multitude of content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)
+- It provides a more superior user experience (turn on TV, use your TV's remote control)
+- Integrates other VRT content, like radio, YouTube content, EPG information
+- Follow the programs you like and don't miss an episode ever again
+- No need to record or set reminders, simply look what is new
+- Binge watch complete series before they have been broadcasted
+- Search for artists, programs or plots by keywords
 
 ## Free Kodi plugins offering Flemish TV and Radio
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
