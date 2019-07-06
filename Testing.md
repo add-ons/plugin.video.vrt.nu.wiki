@@ -62,7 +62,7 @@ Our testing-suite also includes a command-line utility that can run any API call
 
 ### Show main menu
 ```
-[dag@linux plugin.video.vrt.nu]$ ./test/run.py /
+$ ./test/run.py /
 ** Running URI: plugin://plugin.video.vrt.nu/
 Debug: [plugin.video.vrt.nu][routing] Dispatching to 'main_menu', args: {}
 * A-Z -> plugin://plugin.video.vrt.nu/programs
@@ -78,7 +78,7 @@ Debug: [plugin.video.vrt.nu][routing] Dispatching to 'main_menu', args: {}
 
 ### Show program listing
 ```
-[dag@linux plugin.video.vrt.nu]$ ./test/run.py /programs/buck
+$ ./test/run.py /programs/buck
 ** Running URI: plugin://plugin.video.vrt.nu/programs/buck
 Debug: [plugin.video.vrt.nu][routing] Dispatching to 'programs', args: {u'program': u'buck'}
 Notice: [plugin.video.vrt.nu] URL get: https://vrtnu-api.vrt.be/search?i=video&facets[programUrl]=//www.vrt.be/vrtnu/a-z/buck/&size=300
