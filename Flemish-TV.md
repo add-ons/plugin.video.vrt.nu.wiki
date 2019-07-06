@@ -22,7 +22,7 @@ There are a few options to do this:
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
-- **[VRT NU](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)** -- *Access all VRT channels + StuBru and MNM live radio TV*
+- **[VRT NU](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)** -- *Access all VRT channels + Radio 1, StuBru and MNM live radio TV*
 - [Retrospect](https://www.rieter.net/content/) -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *Access Flemish and international channels to Telenet Digital TV subscribers (Live TV only)*
@@ -51,30 +51,30 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 #### TV Nationaal
 |Channels              |VRT NU |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:-----:|:---------:|:----------------:|:---:|:---:|
-|Eén                   | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
-|Eén (web)             |       | V         |                  |     |     |
-|Canvas                | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
-|Ketnet                | L + V | *VRT NU*  |*PREMIUM*         | L   | L   |
-|Ketnet (web)          |       | V         |                  |     |     |
-|Ketnet Junior         | L + V | *VRT NU*  |                  | L   |     |
-|Sporza                | L + V | *VRT NU*  |                  |     |     |
-|Radio 1               | V     |           |                  | L   |     |
-|Radio 2               | V     |           |                  |     |     |
-|Klara                 | V     |           |                  |     |     |
-|StuBru                | L + V | *VRT NU*  |                  | L   |     |
-|MNM                   | L + V | *VRT NU*  |                  | L   |     |
-|VTM                   |       | L + V     |*FREE*            |     | L   |
-|Q2                    |       | L + V     |*FREE*            |     | L   |
-|VTM Nieuws            |       | V         |                  |     |     |
-|CAZ                   |       |           |*FREE*            |     | L   |
-|Vitaya                |       |           |*FREE*            |     | L   |
-|VTM KIDS Jr           |       |           |*FREE*            |     | L   |
-|VTM KIDS              |       |           |*FREE*            |     | L   |
-|Q-music               |       |           |*FREE*            |     | L   |
-|Vier                  |       | V         |*PREMIUM*         |     | L   |
-|Vijf                  |       | V         |*PREMIUM*         |     | L   |
-|Zes                   |       |           |*PREMIUM*         |     | L   |
+|:---------------------|:-----:|:---------:|:-------------------:|:---:|:---:|
+|Eén                   | L + V | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Eén (web)             |       | V         |                     |     |     |
+|Canvas                | L + V | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Ketnet                | L + V | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Ketnet (web)          |       | V         |                     |     |     |
+|Ketnet Junior         | L + V | *VRT NU*  |                     | L   |     |
+|Sporza                | L + V | *VRT NU*  |                     |     |     |
+|Radio 1               | L + V |           |                     | L   |     |
+|Radio 2               | V     |           |                     |     |     |
+|Klara                 | V     |           |                     |     |     |
+|StuBru                | L + V | *VRT NU*  |                     | L   |     |
+|MNM                   | L + V | *VRT NU*  |                     | L   |     |
+|VTM                   |       | L + V     |*FREE*               |     | L   |
+|Q2                    |       | L + V     |*FREE*               |     | L   |
+|VTM Nieuws            |       | V         |                     |     |     |
+|CAZ                   |       |           |*FREE*               |     | L   |
+|Vitaya                |       |           |*FREE*               |     | L   |
+|VTM KIDS Jr           |       |           |*FREE*               |     | L   |
+|VTM KIDS              |       |           |*FREE*               |     | L   |
+|Q-music               |       |           |*FREE*               |     | L   |
+|Vier                  |       | V         |*PREMIUM*            |     | L   |
+|Vijf                  |       | V         |*PREMIUM*            |     | L   |
+|Zes                   |       |           |*PREMIUM*            |     | L   |
 
 #### TV Regionaal
 |Channels              |VRT NU |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
