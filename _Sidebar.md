@@ -11,6 +11,8 @@
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
+
+**More Flemish channels**
 - **[[Flemish TV]]**
 
 **Development**
