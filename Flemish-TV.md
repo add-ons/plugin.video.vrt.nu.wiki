@@ -11,7 +11,7 @@ There are a few options to do this:
 ## Advantages of Kodi and VRT NU Kodi add-on
 - Easy to install on virtually any device
 - An open platform giving access to a multitude of content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)
-- It provides a more superior user experience (turn on TV, use your TV's remote control)
+- It provides a more superior user experience (Video-on-Demand, turn on TV, use TV's remote control)
 - Integrates other VRT content, like radio, YouTube content, EPG information
 - Follow the programs you like and don't miss an episode ever again
 - No need to record or set reminders, simply look what is new
