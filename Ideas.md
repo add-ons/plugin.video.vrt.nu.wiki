@@ -121,6 +121,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Store previous search queries~
   [#301](https://github.com/pietje666/plugin.video.vrt.nu/issues/301)
   [#341](https://github.com/pietje666/plugin.video.vrt.nu/pull/341)
+- ~Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc.~
+  [#364](https://github.com/pietje666/plugin.video.vrt.nu/pull/364)
 - Sort search results by score
   - Kodi does not allow this at the moment
 - Allow to 'follow' categories
@@ -128,22 +130,6 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - So if you would click 'Follow' on the category 'Documentaries' the add-on would automatically add all programs that you did not already follow from this category
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
-- Add official VRT Youtube channels for VRT, VRTNWS, Ketnet, etc. (like the [SRF.ch add-on](https://github.com/goggle/plugin.video.srfplaytv))
-  - VRT: https://www.youtube.com/channel/UCojJNXcer3yKj9Q-RWOFZuw
-  - VRT NU: https://www.youtube.com/channel/UCt3RWMlMKf5jKg5cvqxC_xA
-  - VRT NWS: https://www.youtube.com/channel/UC59gT3bFTFNSqafRcluDIsQ
-  - Terzake: https://www.youtube.com/user/terzaketv
-  - Eén: https://www.youtube.com/user/welkombijeen
-  - Canvas: https://www.youtube.com/user/CanvasTV
-  - Ketnet: https://www.youtube.com/user/KetnetVideo
-  - Ketnet Junior: https://www.youtube.com/channel/UCTxm_H52WlKWBEB_h7PjzFA
-  - Ketnet Musical: https://www.youtube.com/channel/UCB90ZMfqVLgGtp3Z99h4GWg
-  - Sporza: https://www.youtube.com/user/SporzaOfficial
-  - Radio 1: https://www.youtube.com/user/vrtradio1
-  - Radio 2: https://www.youtube.com/user/radio2inbeeld
-  - Klara: https://www.youtube.com/user/klararadio
-  - Studio Brussel: https://www.youtube.com/user/StuBru
-  - MNM: https://www.youtube.com/user/MNMbe
 - Integrate with IMDB or TVDB data to augment existing metadata
 - List 'Soon offline' for yesterday, 2 days ago, etc...
 - Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
