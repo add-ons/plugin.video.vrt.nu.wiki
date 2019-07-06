@@ -90,7 +90,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 #### TV Other
 |Channels              |VRT NU     |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---    --:|:---------:|:-------------------:|:---:|:---:|
+|:---------------------|:---------:|:---------:|:-------------------:|:---:|:---:|
 |Discovery VL          |           |           |*PREMIUM*            |     | L   |
 |TLC                   |           |           |*PREMIUM*            |     |     |
 |National Geographic   |           |           |*PREMIUM*            |     |     |
