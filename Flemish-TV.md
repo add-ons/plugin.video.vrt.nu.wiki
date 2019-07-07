@@ -1,7 +1,7 @@
 ## How to get free TV and Radio in Flanders ?
 <details>
   <summary>There are a few options to do this, click here...</summary>
-  <p><ul>
+  <br/><p><ul>
     <li>You can install Kodi on your:</li>
     <ul>
       <li>PC or Laptop (Windows, macOS, Linux or ChromeOS)</li>
@@ -17,7 +17,7 @@
 ## Advantages of Kodi and VRT NU Kodi add-on
 <details>
   <summary>The VRT NU Kodi add-on has various advantages watching VRT NU, click here...</summary>
-  <p><ul>
+  <br/><p><ul>
     <li>Easy to install on virtually any device</li>
     <li>An open platform giving access to a multitude of content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)</li>
     <li>It provides a more superior user experience (Video-on-Demand, turn on TV, use TV's remote control)</li>
