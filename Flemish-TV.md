@@ -1,7 +1,7 @@
 ## How to get free TV and Radio in Flanders ?
 <details>
   <summary>There are a few options to do this, click here...</summary>
-  <ul>
+  <p><ul>
     <li>You can install Kodi on your:</li>
     <ul>
       <li>PC or Laptop (Windows, macOS, Linux or ChromeOS)</li>
@@ -11,13 +11,13 @@
     </ul>
     <li>You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with [LibreELEC](https://libreelec.wiki/libreelec_usb-sd_creator) or [OSMC](https://osmc.tv/download/) and connect the device to your TV and use your TV's remote control</li>
     <li>Buy a Chromecast (40 EUR) and use your smartphone/tablet to cast from the VRT NU app</li>
-  </ul>
+  </ul></p>
 </details>
 
 ## Advantages of Kodi and VRT NU Kodi add-on
 <details>
   <summary>The VRT NU Kodi add-on has various advantages watching VRT NU, click here...</summary>
-  <ul>
+  <p><ul>
     <li>Easy to install on virtually any device</li>
     <li>An open platform giving access to a multitude of content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)</li>
     <li>It provides a more superior user experience (Video-on-Demand, turn on TV, use TV's remote control)</li>
@@ -26,7 +26,7 @@
     <li>No need to record or set reminders, simply look what is new</li>
     <li>Binge watch complete series before they have been broadcasted</li>
     <li>Search for artists, programs or plots by keywords</li>
-  </ul>
+  </ul></p>
 </details>
 
 ## Free Kodi plugins offering Flemish TV and Radio
