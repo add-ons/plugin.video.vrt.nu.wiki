@@ -129,7 +129,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[TLC](https://dplay.nl/)**
 - **Disney Vlaanderen**
 - **[DOBBIT TV](http://dobbit.be/)**: no livestream
-- **[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)
+- ~**[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)~
 - **FOX**
 - **[KanaalZ](https://kanaalz.knack.be/)**: no livestream
 - **[njam!](https://www.njam.tv)**: no livestream
