@@ -54,7 +54,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |:----------------|:---------------------|-----------------------|
 |**L**            |Live TV               |                       |
 |**V**            |VOD (Video-On-Demand) |                       |
-|**Y**            |YouTube content       |                       |
+|**Y**            |YouTube content       |4K, 1080p, 720p, ...   |
 |*VRT NU*         |Live TV + VOD         |720p (Live), 540p (VOD)|
 |*Stievie FREE*   |Live TV + VOD         |540p                   |
 |*Stievie PREMIUM*|Live TV + VOD         |540p                   |
