@@ -83,8 +83,8 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |VTM Nieuws            |           |       | V         |                     |     |     |
 |CAZ                   |           | L + V |           |*FREE*               |     | L   |
 |Vitaya                |           | L + V |           |*FREE*               |     | L   |
-|VTM KIDS Jr           |           | L + V |           |*FREE*               |     | L   |
 |VTM KIDS              |           | L + V |           |*FREE*               |     | L   |
+|VTM KIDS Jr           |           | L + V |           |*FREE*               |     | L   |
 |Q-music               |           | L + V |           |*FREE*               |     | L   |
 |Vier                  |           |       | V         |*PREMIUM*            |     | L   |
 |Vijf                  |           |       | V         |*PREMIUM*            |     | L   |
