@@ -63,7 +63,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |*Hans*           |Live TV               |720p or 540p           |
 |*Yelo*           |Live TV               |720p or 540p           |
 
-#### TV Nationaal
+#### TV Channels
 |Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
 |:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
 |Eén                   | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
@@ -89,10 +89,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Vier                  |           |       | V         |*PREMIUM*            |     | L   |
 |Vijf                  |           |       | V         |*PREMIUM*            |     | L   |
 |Zes                   |           |       |           |*PREMIUM*            |     | L   |
-
-#### TV Regionaal
-|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
+|                      |           |       |           |                     |     |     |
 |ATV (Antwerpen)       |           |       |           |                     | L   |     |
 |BRUZZ (Brussel)       |           |       |           |                     | L   |     |
 |Focus TV              |           |       |           |                     | L   |     |
@@ -100,10 +97,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |TVL (Limburg)         |           |       |           |                     | L   |     |
 |TVO (Oost-Vla)        |           |       |           |                     | L   |     |
 |WTV (West-Vla)        |           |       |           |                     | L   |     |
-
-#### TV Other
-|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
+|                      |           |       |           |                     |     |     |
 |Discovery VL          |           |       |           |*PREMIUM*            |     | L   |
 |TLC                   |           |       |           |*PREMIUM*            |     |     |
 |National Geographic   |           |       |           |*PREMIUM*            |     |     |
