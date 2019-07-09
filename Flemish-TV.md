@@ -33,8 +33,8 @@
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
-- **[VRT NU](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)** -- *Access all VRT channels + Radio 1, StuBru and MNM live radio TV*
-- **VTM GO** -- *Access all VTM GO content (incl. VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
+- **[VRT NU](https://github.com/pietje666/plugin.video.vrt.nu)** -- *Access VRT NU, including Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru and MNM, Live TV and Video-On-Demand*
+- **[VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go)** -- *Access VTM GO, including VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music, Live TV and Video-On-Demand*
 - [Retrospect](https://www.rieter.net/content/) -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *Access Flemish and international channels to Telenet Digital TV subscribers (Live TV only)*
