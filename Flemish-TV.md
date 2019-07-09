@@ -33,14 +33,14 @@
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
-- **[VRT NU](https://github.com/pietje666/plugin.video.vrt.nu)** -- *includes Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru and MNM*
-- **[VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go)** -- *includes VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
+- [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu) -- *includes Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru and MNM*
+- [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- *includes VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Retrospect](https://www.rieter.net/content/) -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels (Live TV only)*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *Access Flemish and international channels for Telenet Digital TV subscribers (Live TV only)*
 
 ### Radio
-- **[VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki)** -- *Access all VRT radio stations* 
+- [VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki) -- *Access all VRT radio stations* 
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access national and regional radio stations*
 - [Radio](https://kodi.tv/addon/music-add-ons-plugins/radio) -- *Access local, national and international radio stations*
 
