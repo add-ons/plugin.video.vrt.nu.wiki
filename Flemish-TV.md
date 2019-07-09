@@ -78,7 +78,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |MNM                   | L V Y |       | *VRT NU* |                     | L  |    |
 |VTM                   |       | L V Y | L V      |*FREE*               |    | L  |
 |VTM Nieuws            |       | Y     | V        |                     |    |    |
-|VTM Koken             |       | Y     | V        |                     |    |    |
+|VTM Koken             |       | Y     |          |                     |    |    |
 |Q2                    |       | L V Y | L V      |*FREE*               |    | L  |
 |CAZ                   |       | L V   |          |*FREE*               |    | L  |
 |Vitaya                |       | L V Y |          |*FREE*               |    | L  |
