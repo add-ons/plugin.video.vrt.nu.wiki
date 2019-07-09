@@ -34,6 +34,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 - **[VRT NU](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)** -- *Access all VRT channels + Radio 1, StuBru and MNM live radio TV*
+- **VTM GO** -- *Access all VTM GO content (incl. VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Retrospect](https://www.rieter.net/content/) -- *Access Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf and Stievie*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *Access VRT, Evenaar, XITE and regional channels*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *Access Flemish and international channels to Telenet Digital TV subscribers (Live TV only)*
@@ -56,65 +57,66 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |**V**            |VOD (Video-On-Demand) |                       |
 |**Y**            |YouTube content       |4K, 1080p, 720p, ...   |
 |*VRT NU*         |Live TV + VOD         |720p (Live), 540p (VOD)|
+|*VTM GO*         |Live TV + VOD         |1080p, 720p, 540p, ... |
 |*Stievie FREE*   |Live TV + VOD         |540p                   |
 |*Stievie PREMIUM*|Live TV + VOD         |540p                   |
 |*Hans*           |Live TV               |720p or 540p           |
 |*Yelo*           |Live TV               |720p or 540p           |
 
 #### TV Nationaal
-|Channels              |VRT NU     |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:---------:|:-------------------:|:---:|:---:|
-|Eén                   | L + V + Y | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Eén (web)             |           | V         |                     |     |     |
-|Canvas                | L + V + Y | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Ketnet                | L + V + Y | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Ketnet (web)          |           | V         |                     |     |     |
-|Ketnet Junior         | L + V + Y | *VRT NU*  |                     | L   |     |
-|Sporza                | L + V + Y | *VRT NU*  |                     |     |     |
-|Radio 1               | L + V + Y |           |                     | L   |     |
-|Radio 2               | V + Y     |           |                     |     |     |
-|Klara                 | V + Y     |           |                     |     |     |
-|StuBru                | L + V + Y | *VRT NU*  |                     | L   |     |
-|MNM                   | L + V + Y | *VRT NU*  |                     | L   |     |
-|VTM                   |           | L + V     |*FREE*               |     | L   |
-|Q2                    |           | L + V     |*FREE*               |     | L   |
-|VTM Nieuws            |           | V         |                     |     |     |
-|CAZ                   |           |           |*FREE*               |     | L   |
-|Vitaya                |           |           |*FREE*               |     | L   |
-|VTM KIDS Jr           |           |           |*FREE*               |     | L   |
-|VTM KIDS              |           |           |*FREE*               |     | L   |
-|Q-music               |           |           |*FREE*               |     | L   |
-|Vier                  |           | V         |*PREMIUM*            |     | L   |
-|Vijf                  |           | V         |*PREMIUM*            |     | L   |
-|Zes                   |           |           |*PREMIUM*            |     | L   |
+|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
+|Eén                   | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Eén (web)             |           |       | V         |                     |     |     |
+|Canvas                | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Ketnet                | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
+|Ketnet (web)          |           |       | V         |                     |     |     |
+|Ketnet Junior         | L + V + Y |       | *VRT NU*  |                     | L   |     |
+|Sporza                | L + V + Y |       | *VRT NU*  |                     |     |     |
+|Radio 1               | L + V + Y |       |           |                     | L   |     |
+|Radio 2               | V + Y     |       |           |                     |     |     |
+|Klara                 | V + Y     |       |           |                     |     |     |
+|StuBru                | L + V + Y |       | *VRT NU*  |                     | L   |     |
+|MNM                   | L + V + Y |       | *VRT NU*  |                     | L   |     |
+|VTM                   |           | L + V | L + V     |*FREE*               |     | L   |
+|Q2                    |           | L + V | L + V     |*FREE*               |     | L   |
+|VTM Nieuws            |           |       | V         |                     |     |     |
+|CAZ                   |           | L + V |           |*FREE*               |     | L   |
+|Vitaya                |           | L + V |           |*FREE*               |     | L   |
+|VTM KIDS Jr           |           | L + V |           |*FREE*               |     | L   |
+|VTM KIDS              |           | L + V |           |*FREE*               |     | L   |
+|Q-music               |           | L + V |           |*FREE*               |     | L   |
+|Vier                  |           |       | V         |*PREMIUM*            |     | L   |
+|Vijf                  |           |       | V         |*PREMIUM*            |     | L   |
+|Zes                   |           |       |           |*PREMIUM*            |     | L   |
 
 #### TV Regionaal
-|Channels              |VRT NU     |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:---------:|:-------------------:|:---:|:---:|
-|ATV (Antwerpen)       |           |           |                     | L   |     |
-|BRUZZ (Brussel)       |           |           |                     | L   |     |
-|Focus TV              |           |           |                     | L   |     |
-|ROB TV (Brabant)      |           |           |                     | L   |     |
-|TVL (Limburg)         |           |           |                     | L   |     |
-|TVO (Oost-Vla)        |           |           |                     | L   |     |
-|WTV (West-Vla)        |           |           |                     | L   |     |
+|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
+|ATV (Antwerpen)       |           |       |           |                     | L   |     |
+|BRUZZ (Brussel)       |           |       |           |                     | L   |     |
+|Focus TV              |           |       |           |                     | L   |     |
+|ROB TV (Brabant)      |           |       |           |                     | L   |     |
+|TVL (Limburg)         |           |       |           |                     | L   |     |
+|TVO (Oost-Vla)        |           |       |           |                     | L   |     |
+|WTV (West-Vla)        |           |       |           |                     | L   |     |
 
 #### TV Other
-|Channels              |VRT NU     |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:---------:|:-------------------:|:---:|:---:|
-|Discovery VL          |           |           |*PREMIUM*            |     | L   |
-|TLC                   |           |           |*PREMIUM*            |     |     |
-|National Geographic   |           |           |*PREMIUM*            |     |     |
-|Nat. Geo. WILD        |           |           |*PREMIUM*            |     |     |
-|Eurosport             |           |           |*PREMIUM*            |     |     |
-|XITE                  |           |           |                     | L   | L   |
-|Disney VL             |           |           |                     |     | L   |
-|DOBBIT TV             |           |           |                     |     | L   |
-|KanaalZ               |           |           |                     |     | L   |
-|MENT                  |           |           |                     |     | L   |
-|njam!                 |           |           |                     |     | L   |
-|PlattelandsTv         |           |           |                     |     | L   |
-|vlaamsparlement.tv    |           |           |                     |     | L   |
+|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
+|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
+|Discovery VL          |           |       |           |*PREMIUM*            |     | L   |
+|TLC                   |           |       |           |*PREMIUM*            |     |     |
+|National Geographic   |           |       |           |*PREMIUM*            |     |     |
+|Nat. Geo. WILD        |           |       |           |*PREMIUM*            |     |     |
+|Eurosport             |           |       |           |*PREMIUM*            |     |     |
+|XITE                  |           |       |           |                     | L   | L   |
+|Disney VL             |           |       |           |                     |     | L   |
+|DOBBIT TV             |           |       |           |                     |     | L   |
+|KanaalZ               |           |       |           |                     |     | L   |
+|MENT                  |           |       |           |                     |     | L   |
+|njam!                 |           |       |           |                     |     | L   |
+|PlattelandsTv         |           |       |           |                     |     | L   |
+|vlaamsparlement.tv    |           |       |           |                     |     | L   |
 
 ## Currently missing
 ### TV
@@ -122,7 +124,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[Vier](https://vier.be/)**,
     **[Vijf](https://vijf.be/)**,
     **[Zes](https://zes.be/)**: *Live streams possible via Yelo for Telenet users*
-- **[VTM GO](https://vtm.be/vtmgo/)**
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
   - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
