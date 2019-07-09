@@ -64,53 +64,52 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |*Yelo*           |Live TV               |720p or 540p           |
 
 #### TV Channels
-|Channels              |VRT NU     |VTM GO |Retrospect |Retrospect<br>Stievie|Hans |Yelo |
-|:---------------------|:---------:|:-----:|:---------:|:-------------------:|:---:|:---:|
-|Eén                   | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Eén (web)             |           |       | V         |                     |     |     |
-|Canvas                | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Ketnet                | L + V + Y |       | *VRT NU*  |*PREMIUM*            | L   | L   |
-|Ketnet (web)          |           |       | V         |                     |     |     |
-|Ketnet Junior         | L + V + Y |       | *VRT NU*  |                     | L   |     |
-|Sporza                | L + V + Y |       | *VRT NU*  |                     |     |     |
-|Radio 1               | L + V + Y |       |           |                     | L   |     |
-|Radio 2               | V + Y     |       |           |                     |     |     |
-|Klara                 | V + Y     |       |           |                     |     |     |
-|StuBru                | L + V + Y |       | *VRT NU*  |                     | L   |     |
-|MNM                   | L + V + Y |       | *VRT NU*  |                     | L   |     |
-|VTM                   |           | L + V | L + V     |*FREE*               |     | L   |
-|Q2                    |           | L + V | L + V     |*FREE*               |     | L   |
-|VTM Nieuws            |           |       | V         |                     |     |     |
-|CAZ                   |           | L + V |           |*FREE*               |     | L   |
-|Vitaya                |           | L + V |           |*FREE*               |     | L   |
-|VTM KIDS              |           | L + V |           |*FREE*               |     | L   |
-|VTM KIDS Jr           |           | L + V |           |*FREE*               |     | L   |
-|Q-music               |           | L + V |           |*FREE*               |     | L   |
-|Vier                  |           |       | V         |*PREMIUM*            |     | L   |
-|Vijf                  |           |       | V         |*PREMIUM*            |     | L   |
-|Zes                   |           |       |           |*PREMIUM*            |     | L   |
-|                      |           |       |           |                     |     |     |
-|ATV (Antwerpen)       |           |       |           |                     | L   |     |
-|BRUZZ (Brussel)       |           |       |           |                     | L   |     |
-|Focus TV              |           |       |           |                     | L   |     |
-|ROB TV (Brabant)      |           |       |           |                     | L   |     |
-|TVL (Limburg)         |           |       |           |                     | L   |     |
-|TVO (Oost-Vla)        |           |       |           |                     | L   |     |
-|WTV (West-Vla)        |           |       |           |                     | L   |     |
-|                      |           |       |           |                     |     |     |
-|Discovery VL          |           |       |           |*PREMIUM*            |     | L   |
-|TLC                   |           |       |           |*PREMIUM*            |     |     |
-|National Geographic   |           |       |           |*PREMIUM*            |     |     |
-|Nat. Geo. WILD        |           |       |           |*PREMIUM*            |     |     |
-|Eurosport             |           |       |           |*PREMIUM*            |     |     |
-|XITE                  |           |       |           |                     | L   | L   |
-|Disney VL             |           |       |           |                     |     | L   |
-|DOBBIT TV             |           |       |           |                     |     | L   |
-|KanaalZ               |           |       |           |                     |     | L   |
-|MENT                  |           |       |           |                     |     | L   |
-|njam!                 |           |       |           |                     |     | L   |
-|PlattelandsTv         |           |       |           |                     |     | L   |
-|vlaamsparlement.tv    |           |       |           |                     |     | L   |
+|Channels              |VRT NU |VTM GO |Retrospect|Retrospect<br>Stievie|Hans|Yelo|
+|:---------------------|:-----:|:-----:|:--------:|:-------------------:|:--:|:--:|
+|Eén                   | L V Y |       | *VRT NU* |*PREMIUM*            | L  | L  |
+|Canvas                | L V Y |       | *VRT NU* |*PREMIUM*            | L  | L  |
+|Ketnet                | L V Y |       | *VRT NU* |*PREMIUM*            | L  | L  |
+|Ketnet Junior         | L V Y |       | *VRT NU* |                     | L  |    |
+|Sporza                | L V Y |       | *VRT NU* |                     |    |    |
+|Radio 1               | L V Y |       |          |                     | L  |    |
+|Radio 2               | V Y   |       |          |                     |    |    |
+|Klara                 | V Y   |       |          |                     |    |    |
+|StuBru                | L V Y |       | *VRT NU* |                     | L  |    |
+|MNM                   | L V Y |       | *VRT NU* |                     | L  |    |
+|VTM                   |       | L V Y | L V      |*FREE*               |    | L  |
+|VTM Nieuws            |       | Y     | V        |                     |    |    |
+|VTM Koken             |       | Y     | V        |                     |    |    |
+|Q2                    |       | L V Y | L V      |*FREE*               |    | L  |
+|CAZ                   |       | L V   |          |*FREE*               |    | L  |
+|Vitaya                |       | L V Y |          |*FREE*               |    | L  |
+|VTM KIDS              |       | L V Y |          |*FREE*               |    | L  |
+|VTM KIDS Jr           |       | L V   |          |*FREE*               |    | L  |
+|Q-music               |       | L V Y |          |*FREE*               |    | L  |
+|Vier                  |       |       | V        |*PREMIUM*            |    | L  |
+|Vijf                  |       |       | V        |*PREMIUM*            |    | L  |
+|Zes                   |       |       |          |*PREMIUM*            |    | L  |
+|                      |       |       |          |                     |    |    |
+|ATV (Antwerpen)       |       |       |          |                     | L  |    |
+|BRUZZ (Brussel)       |       |       |          |                     | L  |    |
+|Focus TV              |       |       |          |                     | L  |    |
+|ROB TV (Brabant)      |       |       |          |                     | L  |    |
+|TVL (Limburg)         |       |       |          |                     | L  |    |
+|TVO (Oost-Vla)        |       |       |          |                     | L  |    |
+|WTV (West-Vla)        |       |       |          |                     | L  |    |
+|                      |       |       |          |                     |    |    |
+|Discovery VL          |       |       |          |*PREMIUM*            |    | L  |
+|TLC                   |       |       |          |*PREMIUM*            |    |    |
+|National Geographic   |       |       |          |*PREMIUM*            |    |    |
+|Nat. Geo. WILD        |       |       |          |*PREMIUM*            |    |    |
+|Eurosport             |       |       |          |*PREMIUM*            |    |    |
+|XITE                  |       |       |          |                     | L  | L  |
+|Disney VL             |       |       |          |                     |    | L  |
+|DOBBIT TV             |       |       |          |                     |    | L  |
+|KanaalZ               |       |       |          |                     |    | L  |
+|MENT                  |       |       |          |                     |    | L  |
+|njam!                 |       |       |          |                     |    | L  |
+|PlattelandsTv         |       |       |          |                     |    | L  |
+|vlaamsparlement.tv    |       |       |          |                     |    | L  |
 
 ## Currently missing
 ### TV
