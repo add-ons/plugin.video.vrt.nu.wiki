@@ -3,7 +3,7 @@
 - [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
-- [[Geo-locked]]
+- [[Geo-blocked]]
 - [[HD quality]]
 - [[Installing]]
 - [[Kodi settings]]
