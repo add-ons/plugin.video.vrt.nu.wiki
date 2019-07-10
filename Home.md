@@ -15,7 +15,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[Bandwidth]]
 - [[Credentials]]
 - [[DRM]]
-- [[Geo-locked]]
+- [[Geo-blocked]]
 - [[HD quality]]
 - [[Installing]]
 - [[Kodi settings]]
@@ -23,6 +23,8 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 - [[Proxy]]
 - [[Troubleshooting]]
 - [[Updating]]
+
+## More Flemish channels
 - **[[Flemish TV]]**
 
 ## Development
