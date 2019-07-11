@@ -51,17 +51,17 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
 
-|**Legend**                |**Description**       |**Quality**            |
-|:-------------------------|:---------------------|-----------------------|
-|**L**                     |Live TV               |                       |
-|**V**                     |VOD (Video-On-Demand) |                       |
-|**Y**                     |YouTube content       |4K, 1080p, 720p, ...   |
-|**VN**: *VRT NU*          |Live TV + VOD         |720p (Live), 540p (VOD)|
-|**VG**: *VTM GO*          |Live TV + VOD         |1080p, 720p, 540p, ... |
-|**S**: *Stievie FREE*     |Live TV + VOD         |540p                   |
-|**S$**: *Stievie PREMIUM* |Live TV + VOD         |540p                   |
-|*Hans*                    |Live TV               |720p or 540p           |
-|*Yelo*                    |Live TV               |720p or 540p           |
+|**Legend**                 |**Description**       |**Quality**            |
+|:--------------------------|:---------------------|-----------------------|
+|**L**                      |Live TV               |                       |
+|**V**                      |VOD (Video-On-Demand) |                       |
+|**Y**                      |YouTube content       |4K, 1080p, 720p, ...   |
+|*VRT NU* (**VN**)          |Live TV + VOD         |720p (Live), 540p (VOD)|
+|*VTM GO*                   |Live TV + VOD         |1080p, 720p, 540p, ... |
+|*Stievie FREE* (**S**)     |Live TV + VOD         |540p                   |
+|*Stievie PREMIUM* (**S$**) |Live TV + VOD         |540p                   |
+|*Hans*                     |Live TV               |720p or 540p           |
+|*Yelo*                     |Live TV               |720p or 540p           |
 
 #### TV Channels
 |Channels              |VRT NU |VTM GO |Retrospect     |Hans|Yelo|
