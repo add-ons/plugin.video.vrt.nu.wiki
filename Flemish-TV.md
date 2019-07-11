@@ -58,17 +58,17 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |**Y**                      |YouTube content       |4K, 1080p, 720p, ...   |
 |*VRT NU* (**VN**)          |Live TV + VOD         |720p (Live), 540p (VOD)|
 |*VTM GO*                   |Live TV + VOD         |1080p, 720p, 540p, ... |
-|*Stievie FREE* (**S**)     |Live TV + VOD         |540p                   |
-|*Stievie PREMIUM* (**S$**) |Live TV + VOD         |540p                   |
+|*Stievie FREE* (**SF**)    |Live TV + VOD         |540p                   |
+|*Stievie PREMIUM* (**SP**) |Live TV + VOD         |540p                   |
 |*Hans*                     |Live TV               |720p or 540p           |
 |*Yelo*                     |Live TV               |720p or 540p           |
 
 #### TV Channels
 |Channels              |VRT NU |VTM GO |Retrospect     |Hans|Yelo|
 |:---------------------|:-----:|:-----:|:-------------:|:--:|:--:|
-|Eén                   | L V Y |       | **VN** **S$** | L  | L  |
-|Canvas                | L V Y |       | **VN** **S$** | L  | L  |
-|Ketnet                | L V Y |       | **VN** **S$** | L  | L  |
+|Eén                   | L V Y |       | **VN** **SP** | L  | L  |
+|Canvas                | L V Y |       | **VN** **SP** | L  | L  |
+|Ketnet                | L V Y |       | **VN** **SP** | L  | L  |
 |Ketnet Junior         | L V Y |       | **VN**        | L  |    |
 |Sporza                | L V Y |       | **VN**        |    |    |
 |Radio 1               | L V Y |       |               | L  |    |
@@ -85,9 +85,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |VTM KIDS              |       | L V Y | **SF**        |    | L  |
 |VTM KIDS Jr           |       | L V   | **SF**        |    | L  |
 |Q-music               |       | L V Y | **SF**        |    | L  |
-|Vier                  |       |       | V **S$**      |    | L  |
-|Vijf                  |       |       | V **S$**      |    | L  |
-|Zes                   |       |       | **S$**        |    | L  |
+|Vier                  |       |       | V **SP**      |    | L  |
+|Vijf                  |       |       | V **SP**      |    | L  |
+|Zes                   |       |       | **SP**        |    | L  |
 |                      |       |       |               |    |    |
 |ATV (Antwerpen)       |       |       |               | L  |    |
 |BRUZZ (Brussel)       |       |       |               | L  |    |
@@ -97,11 +97,11 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |TVO (Oost-Vlaanderen) |       |       |               | L  |    |
 |WTV (West-Vlaanderen) |       |       |               | L  |    |
 |                      |       |       |               |    |    |
-|Discovery VL          |       |       | **S$**        |    | L  |
-|TLC                   |       |       | **S$**        |    |    |
-|National Geographic   |       |       | **S$**        |    |    |
-|Nat. Geo. WILD        |       |       | **S$**        |    |    |
-|Eurosport             |       |       | **S$**        |    |    |
+|Discovery VL          |       |       | **SP**        |    | L  |
+|TLC                   |       |       | **SP**        |    |    |
+|National Geographic   |       |       | **SP**        |    |    |
+|Nat. Geo. WILD        |       |       | **SP**        |    |    |
+|Eurosport             |       |       | **SP**        |    |    |
 |XITE                  |       |       |               | L  | L  |
 |Disney VL             |       |       |               |    | L  |
 |DOBBIT TV             |       |       |               |    | L  |
