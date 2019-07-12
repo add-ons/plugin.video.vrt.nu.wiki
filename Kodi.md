@@ -20,6 +20,9 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
   - JEOS (Just Enough OS) solutions, like LibreELEC, do not offer full localization so this needs to come from Kodi
     [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
 - Emoji support would be nice for e.g. having a lock sign for Geo-blocked content
+- Changing a view back to *Sort by Default* doesn't take effect
+    [#382](https://github.com/pietje666/plugin.video.vrt.nu/issues/382)
+    [xbmc#16370](https://github.com/xbmc/xbmc/issues/16370)
 
 ### Add-on API
 - Impossible to set the menu list sort order default (ascending/descending)
