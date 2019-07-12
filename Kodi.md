@@ -38,6 +38,9 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - Make help-entries work in add-on Settings pages, like how it works for Kodi Settings page
   - This already works when using the XML-based settings (included in Leia and newer)
     (See https://github.com/xbmc/xbmc/blob/master/system/settings/linux.xml)
+- When ordering TV shows by Name or by Episode it should be showing season+episode, like in local listings
+  [#xbmc/16371](https://github.com/xbmc/xbmc/issues/16371)
+  - It should also include the duration in this listing
 
 ### Documentation
 - A lot of the documentation is incomplete
