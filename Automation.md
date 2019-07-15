@@ -59,6 +59,8 @@ Possible actions include:
 |Play a video by pub_id     |`/play/id/<video_id>/<publication_id>`  |
 |Play a video by URL        |`/play/url/<url>`                       |
 |Play the latest episode    |`/play/latest/<program>`                |
+|Play a video by airdate    |`/play/airdate/<channel>/<start>`       |
+|Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|
 |**Other actions**          |
 |Delete cache               |`/cache/delete`                         |
 |Delete tokens              |`/tokens/delete`                        |
