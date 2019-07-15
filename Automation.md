@@ -30,8 +30,10 @@ Possible actions include:
 |**Main menu**              |`/`                                     |
 |**My programs**            |`/favorites`                            |
 |My A-Z                     |`/favorites/programs`                   |
-|My recently added          |`/favorites/recent/<page>`              |
-|My soon offline            |`/favorites/offline/<page>`             |
+|My recently added          |`/favorites/recent`                     |
+|My recently added (by page)|`/favorites/recent/<page>`              |
+|My soon offline            |`/favorites/offline`                    |
+|My soon offline (by page)  |`/favorites/offline/<page>`             |
 |My documentaries           |`/favorites/docu`                       |
 |**A-Z**                    |`/programs`                             |
 |Episodes/Seasons listing   |`/programs/<program>`                   |
@@ -43,8 +45,10 @@ Possible actions include:
 |Channel tv-show listing    |`/channels/<channel>`                   |
 |**Live TV**                |`/livetv`                               |
 |Play Canvas live TV        |`/play/id/vualto_canvas_geo`            |
-|**Recently added**         |`/recent/<page>`                        |
-|**Soon offline**           |`/offline/<page>`                       |
+|**Recently added**         |`/recent`                               |
+|Recently added (by page)   |`/recent/<page>`                        |
+|**Soon offline**           |`/offline`                              |
+|Soon offline (by page)     |`/offline/<page>`                       |
 |**TV guide**               |`/tvguide`                              |
 |TV guide channel menu      |`/tvguide/<date>`                       |
 |TV guide listing           |`/tvguide/<date>/<channel>`             |
@@ -52,7 +56,8 @@ Possible actions include:
 |Tomorrow's Canvas TV guide |`/tvguide/tomorrow/canvas`              |
 |**Search**                 |`/search`                               |
 |Enter search keywords      |`/search/query`                         |
-|Search results             |`/search/query/<keywords>/<page>`       |
+|Search results             |`/search/query/<keywords>`              |
+|Search results (by page)   |`/search/query/<keywords>/<page>`       |
 |Clear search history       |`/search/clear`                         |
 |**Play actions**           |
 |Play a video by video_id   |`/play/id/<video_id>`                   |
