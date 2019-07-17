@@ -131,7 +131,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Create automated repositories for our plugins
   [#183](https://github.com/pietje666/plugin.video.vrt.nu/issues/183)
 - Integrate with IMDB or TVDB data to augment existing metadata
-- List 'Soon offline' for yesterday, 2 days ago, etc...
+- List 'Soon offline' for tomorrow, in 2 days, etc...
+  [#388](https://github.com/pietje666/plugin.video.vrt.nu/issues/388)
 - Add a VRTNWS Live TV channel (which would loop through recent VRTNWS content)
   [#303](https://github.com/pietje666/plugin.video.vrt.nu/issues/303)
 
