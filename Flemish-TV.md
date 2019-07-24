@@ -87,7 +87,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Q-music               |       | L V Y | **SF**        |    | L  |
 |Vier                  |       |       | V **SP**      |    | L  |
 |Vijf                  |       |       | V **SP**      |    | L  |
-|Zes                   |       |       | **SP**        |    | L  |
+|Zes                   |       |       | V **SP**      |    | L  |
 |                      |       |       |               |    |    |
 |ATV (Antwerpen)       |       |       |               | L  |    |
 |BRUZZ (Brussel)       |       |       |               | L  |    |
