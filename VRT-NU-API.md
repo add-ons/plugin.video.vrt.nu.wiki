@@ -109,8 +109,9 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - **allowedRegion**
   - one of: BE, WORLD
 
-### Requests
-Requests are limited to a maximum size of 150 entries.
+### Restrictions
+- Returned items are limited to a maximum of ~150~300 entries.
+- The maximum allowed length of an API URL is 7687, anything longer will result in an **HTTP 400 Bad Request** error.
 
 ## Screenshot API
 - Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
