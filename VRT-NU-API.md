@@ -93,6 +93,29 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
   - `facets[brands]=[radio1,stubru]`
   - `facets[brands]=[een]&facets[formattedBroadcastShortDate]=18/02`
 
+### highlight
+- **value:** _true_ or _false_
+- Highlight query string in result. We use this for the search implementation in the plugin.
+
+### start
+- **value:** _date_
+- The start date for the results.
+
+### end
+- **value:** _date_
+- The end date for the results.
+
+### type
+- **value:** _types_
+- The type of content.
+
+### tags
+- **value:** _tags_
+- A list of tags.
+
+### available
+- **value:** _true_ or _false_
+
 #### Facets
 - **allowedRegion**
   - one of: BE, WORLD
