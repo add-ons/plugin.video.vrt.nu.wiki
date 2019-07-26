@@ -93,21 +93,27 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
   - `facets[brands]=[radio1,stubru]`
   - `facets[brands]=[een]&facets[formattedBroadcastShortDate]=18/02`
 
-### Facets
-- **brands**
+#### Facets
+- **allowedRegion**
+  - one of: BE, WORLD
+- **assettOffTime**
+- **assetStatus**
+  - one of: AVAILABLE, NOT_AVAILABLE_YET
+- **brands** or **programBrands**
   - one of: een, canvas, ketnet, ketnet-jr, vrtnws, radio1, radio2, klara, stubru, mnm
 - **categories**
   - one of: audiodescriptie, cultuur, docu, entertainment, films, human-interest, humor, koken, lifestyle, met-gebarentaal, muziek, nieuw-en-actua, series, sport, talkshows, voor-kinderen, wetenschap-en-natuur
+- **formattedBroadcastShortDate**
 - **programs**
+- **programName**
+- **programTags**
+  - **programTags.title**
+- **programType**
+- **programUrl**
 - **seasons**
-
-- formattedBroadcastShortDate
-- **assetStatus**
-  - one of: AVAILABLE, NOT_AVAILABLE_YET
+- **seasonTitle**
 - **transcodingStatus**
   - one of: AVAILABLE
-- **allowedRegion**
-  - one of: BE, WORLD
 
 ### Restrictions
 - Returned items are limited to a maximum of ~150~300 entries.
