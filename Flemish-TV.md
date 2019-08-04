@@ -15,18 +15,18 @@
   </ul></p>
 </details>
 
-## Advantages of Kodi and VRT NU Kodi add-on
+## Advantages of Kodi (and VRT NU Kodi add-on)
 <details>
-  <summary>The VRT NU Kodi add-on has various advantages watching VRT NU, click here...</summary>
+  <summary>Using Kodi has various advantages watching VRT NU, click here...</summary>
   <br/><p><ul>
-    <li>Easy to install on virtually any device</li>
-    <li>An open platform giving access to a multitude of content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)</li>
+    <li>Easy to install on virtually any device (PC, laptop, tablet, smart-phone, smart TV, set-top box)</li>
+    <li>An open platform giving access to a multitude of non-VRT content (VTM, Vier/Vijf, Youtube, Netflix, local media, etc.)</li>
     <li>It provides a more superior user experience (Video-on-Demand, turn on TV, use TV's remote control)</li>
     <li>Integrates other VRT content, like radio, YouTube content, EPG information</li>
     <li>Follow the programs you like and don't miss an episode ever again</li>
-    <li>No need to record or set reminders, simply look what is new</li>
-    <li>Binge watch complete series before they have been broadcasted</li>
-    <li>Search for artists, programs or plots by keywords</li>
+    <li>No need to record or set reminders, simply look to what is new</li>
+    <li>Binge watch complete series (even before they have been broadcasted)</li>
+    <li>Search for artist, program or plot by keywords</li>
   </ul></p>
 </details>
 
@@ -112,12 +112,12 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |PlattelandsTv         |       |       |               |    | L  |
 |vlaamsparlement.tv    |       |       |               |    | L  |
 
-## Currently missing
+## Other content
 ### TV
 - SBS Belgium:
   - **[Vier](https://vier.be/)**,
     **[Vijf](https://vijf.be/)**,
-    **[Zes](https://zes.be/)**: *Live streams possible via Yelo for Telenet users*
+    **[Zes](https://zes.be/)**: *Live streams possible via Stievie Premium (Retrospect) or Yelo add-on (Telenet)*
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
   - **[ATV](https://www.atv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
