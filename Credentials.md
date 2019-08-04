@@ -19,4 +19,4 @@ This plugin currently only supports signing in using the first method (user name
 You will receive an email that allows you to set a password. Use that password to enter in the plugin settings when prompted.
 
 ## Related information
-- [[Geo-locked content|Geo-locked]]
+- [[Geo-blocked content|Geo-blocked]]
