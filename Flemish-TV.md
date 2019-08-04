@@ -8,7 +8,7 @@
       <li>Tablet (Android)</li>
       <li>Smartphone (Android)</li>
       <li>Set-top box (AppleTV, AndroidTV, FireTV)</li>
-      <li>Android-based Smart TV</li>
+      <li>Smart TV (Android)</li>
     </ul>
     <li>You can buy a cheap Raspberry Pi (40 EUR), then load the SD card with <a href="https://libreelec.wiki/libreelec_usb-sd_creator">LibreELEC</a> or <a href="https://osmc.tv/download/">OSMC</a>, connect the device to your TV and use your TV's remote control</li>
     <li>Buy a Chromecast (40 EUR) and use your smartphone/tablet to cast from the VRT NU app</li>
