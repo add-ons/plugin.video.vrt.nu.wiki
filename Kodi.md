@@ -10,7 +10,7 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
   See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
 - We would like to register add-on calls to the autostart selection menu so users can boot into add-on functionality
-  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Autostart]])
+  (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Automation]])
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
 - Current add-on design is old/broken, restarting the script for every menu-call is not very efficient
   - uselanguageinvoker is mostly a hack
