@@ -20,6 +20,8 @@ You can also go directly inside one of the menus, by specifying an action:
 import xbmc
 xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
+The different actions are found in the main plugin entry source code:
+https://github.com/pietje666/plugin.video.vrt.nu/blob/master/resources/lib/addon.py
 
 Possible actions include:
 
