@@ -20,12 +20,30 @@ You can also go directly inside one of the menus, by specifying an action:
 import xbmc
 xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
+
+## Playing the latest episode of a tv show
+We implemented a function that plays the latest episode of a tv show or program.
+You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
+
+For instance with curl:
+```
+curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/latest/het-journaal" }}, "id" : "1"}'
+```
+
+You can call this method with every tv show on VRT NU. You can find tv show names in the VRT NU URLs.
+For instance:
+- De Columbus: https://www.vrt.be/vrtnu/a-z/de-columbus/2/de-columbus-s2a6/
+
+The tv show name is the part right after `/a-z/`, in this case `de-columbus`
+
+
+## Plugin API
 The different actions are found in the main plugin entry source code:
 https://github.com/pietje666/plugin.video.vrt.nu/blob/master/resources/lib/addon.py
 
 Possible actions include:
 
-*Included in v2.0.0*
+*This API is included in v2.0.0*
 
 |**Interface**              |**Action**                              |
 |:--------------------------|:---------------------------------------|
@@ -52,10 +70,12 @@ Possible actions include:
 |**Soon offline**           |`/offline`                              |
 |Soon offline (by page)     |`/offline/<page>`                       |
 |**TV guide**               |`/tvguide`                              |
-|TV guide channel menu      |`/tvguide/<date>`                       |
-|TV guide listing           |`/tvguide/<date>/<channel>`             |
-|Today's TV guide           |`/tvguide/today`                        |
-|Tomorrow's Canvas TV guide |`/tvguide/tomorrow/canvas`              |
+|TV guide date menu         |`/tvguide/channel/<channel>`            |
+|TV guide listing           |`/tvguide/channel/<channel>/<date>`     |
+|TV guide channel menu      |`/tvguide/date/<date>`                  |
+|Today's TV guide           |`/tvguide/date/today`                   |
+|TV guide listing           |`/tvguide/date/<date>/<channel>`        |
+|Tomorrow's Canvas TV guide |`/tvguide/date/tomorrow/canvas`         |
 |**Search**                 |`/search`                               |
 |Enter search keywords      |`/search/query`                         |
 |Search results             |`/search/query/<keywords>`              |
@@ -75,21 +95,6 @@ Possible actions include:
 |Follow program             |`/follow/<program>/<title>`             |
 |Unfollow program           |`/unfollow/<program>/<title>`           |
 
-
-## Playing the latest episode of a tv show
-We implemented a function that plays the latest episode of a tv show or program.
-You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
-
-For instance with curl:
-```
-curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/latest/het-journaal" }}, "id" : "1"}'
-```
-
-You can call this method with every tv show on VRT NU. You can find tv show names in the VRT NU URLs.
-For instance:
-- De Columbus: https://www.vrt.be/vrtnu/a-z/de-columbus/2/de-columbus-s2a6/
-
-The tv show name is the part right after `/a-z/`, in this case `de-columbus`
 
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
