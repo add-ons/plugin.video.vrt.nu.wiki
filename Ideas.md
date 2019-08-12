@@ -32,10 +32,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#177](https://github.com/pietje666/plugin.video.vrt.nu/pull/177)
 - ~Include **TV-Gids** information into the Live stream listing~
   [#234](https://github.com/pietje666/plugin.video.vrt.nu/pull/234)
+- ~New artwork to use as standard fanart~
+  [#393](https://github.com/pietje666/plugin.video.vrt.nu/pull/393)
+  [#416](https://github.com/pietje666/plugin.video.vrt.nu/pull/416)
 - Add Live TV channels directly to TV menu using an IPTV PVR add-on
   [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - https://tutorial-iptv-xbmc.blogspot.com/2015/07/how-to-add-ij0rd8n-iptv-list-for-kodi.html
-- New artwork to use as standard fanart
+
 
 ## New menu items
 - ~Add a **TV-Gids** menu item (like on [VRT NU website](https://www.vrt.be/vrtnu/tv-gids/))~
