@@ -27,4 +27,6 @@ Other domains used:
 - api.vuplay.co.uk *(?)*
 - media-services-public.vrt.be
 - remix-cf-vrt.akamaized.net
+- token.vrt.be
+- video-user-data.vrt.be
 - vrtnu-api.vrt.be
