@@ -117,10 +117,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ## Other content
 ### TV
-- SBS Belgium:
-  - **[Vier](https://vier.be/)**,
-    **[Vijf](https://vijf.be/)**,
-    **[Zes](https://zes.be/)**: *Live streams possible via Stievie Premium (Retrospect) or Yelo add-on (Telenet)*
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
   - **[ATV](https://www.atv.be/)**:
