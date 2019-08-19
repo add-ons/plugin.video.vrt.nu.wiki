@@ -138,7 +138,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
   - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**:
   [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
-  ([retrospect#616](https://bitbucket.org/basrieter/xbmc-online-tv/issues/616/suggestion-add-bvn-live-stream))
+  ([retrospect#1203](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1203/add-support-for-bvn-flanders-netherlands))
 - **[Discovery Vlaanderen](https://dplay.nl/)**
 - **[TLC](https://dplay.nl/)**
 - **Disney Vlaanderen**
