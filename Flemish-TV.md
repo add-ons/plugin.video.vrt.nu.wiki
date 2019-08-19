@@ -146,6 +146,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - ~**[Evenaar](https://evenaar.tv/)**: [livestream](https://api.new.livestream.com/accounts/27755193/events/8469152/live.m3u8)~
 - **FOX**
 - **[KanaalZ](https://kanaalz.knack.be/)**: no livestream
+  ([retrospect#1202](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1202/add-support-for-kanaal-z-flanders-business))
 - **[njam!](https://www.njam.tv)**: no livestream
 - **[MENT](https://menttv.be/)**: no livestream
 - **[XITE](https://xite.be/)**: [livestream](https://xite.be/live)
