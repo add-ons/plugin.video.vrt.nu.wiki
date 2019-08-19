@@ -91,9 +91,12 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Zes                   |       |       | V **SP**      |    | L  |
 |                      |       |       |               |    |    |
 |ATV (Antwerpen)       |       |       |               | L  |    |
+|AVS (Gent)            |       |       |               |    |    |
 |BRUZZ (Brussel)       |       |       |               | L  |    |
 |Focus TV              |       |       |               | L  |    |
+|RingTV                |       |       |               |    |    |
 |ROB TV (Brabant)      |       |       |               | L  |    |
+|RTV                   |       |       |               |    |    |
 |TVL (Limburg)         |       |       |               | L  |    |
 |TVO (Oost-Vlaanderen) |       |       |               | L  |    |
 |WTV (West-Vlaanderen) |       |       |               | L  |    |
