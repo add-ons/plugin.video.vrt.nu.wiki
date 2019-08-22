@@ -141,7 +141,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 ### Restrictions
 - Returned items are limited to a maximum of ~150~300 entries.
 - Maximum length of a raw HTTP Request URL is 8192 characters, you get a `HTTP Error 413` if you exceed this restriction. https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-limits.html
-- Maximum items in a facet parameter: 1024 for instance facet[duration]=[1,2,3,...,1024]
+- Maximum items in a facet parameter: 1024 for instance `facet[duration]=[1,2,3,...,1024]`
 - Long API URLs with lots of query paramaters can result in an **HTTP 400 Bad Request** error, this still needs to be investigated
 
 ## Screenshot API
