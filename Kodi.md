@@ -1,6 +1,6 @@
 # Kodi development
 Our vision on improving this project is that we want to fix/improve upstream to create a better add-on.
-In this light we have contributed to other projects, like **inputstreamhelper**, **inputstream.adaptive**, **routing** and **skin.estuary**.
+In this light we have contributed to other projects, like **inputstreamhelper**, **inputstream.adaptive**, **kodi-six**, **routing** and **skin.estuary**.
 
 But we are also bound to limitations in Kodi or Kodi's add-on interface that we would like to see improved.
 
