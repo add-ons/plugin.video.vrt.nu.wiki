@@ -45,8 +45,8 @@ Possible actions include:
 
 *This API is included in v2.0.0*
 
-|**Interface**              |**Action**                              |
-|:--------------------------|:---------------------------------------|
+|**Interface**              |**Action**                              |**Added since**
+|:--------------------------|:---------------------------------------|:--------------
 |**Main menu**              |`/`                                     |
 |**My programs**            |`/favorites`                            |
 |My A-Z                     |`/favorites/programs`                   |
@@ -55,6 +55,7 @@ Possible actions include:
 |My soon offline            |`/favorites/offline`                    |
 |My soon offline (by page)  |`/favorites/offline/<page>`             |
 |My documentaries           |`/favorites/docu`                       |
+|Refresh favorites          |`/favorites/refresh`                    |
 |**A-Z**                    |`/programs`                             |
 |Episodes/Seasons listing   |`/programs/<program>`                   |
 |Season listing             |`/programs/<program>/<season>`          |
@@ -69,32 +70,37 @@ Possible actions include:
 |Recently added (by page)   |`/recent/<page>`                        |
 |**Soon offline**           |`/offline`                              |
 |Soon offline (by page)     |`/offline/<page>`                       |
-|**TV guide**               |`/tvguide`                              |
-|TV guide date menu         |`/tvguide/channel/<channel>`            |
-|TV guide listing           |`/tvguide/channel/<channel>/<date>`     |
-|TV guide channel menu      |`/tvguide/date/<date>`                  |
-|Today's TV guide           |`/tvguide/date/today`                   |
-|TV guide listing           |`/tvguide/date/<date>/<channel>`        |
-|Tomorrow's Canvas TV guide |`/tvguide/date/tomorrow/canvas`         |
+|**Featured content**       |`/featured`                             |
+|Feature content by feature |`/featured/<feature>`                   |
+|**TV guide**               |`/tvguide`                              |v2.2.0
+|Date menu                  |`/tvguide/channel`                      |v2.2.0
+|Date menu by channel       |`/tvguide/channel/<channel>`            |v2.2.0
+|Program listing            |`/tvguide/channel/<channel>/<date>`     |v2.2.0
+|Channel menu               |`/tvguide/date`                         |v2.2.0
+|Channel menu by date       |`/tvguide/date/<date>`                  |v2.2.0
+|Today's TV guide           |`/tvguide/date/today`                   |v2.2.0
+|Program listing            |`/tvguide/date/<date>/<channel>`        |v2.2.0
+|Tomorrow's Canvas TV guide |`/tvguide/date/tomorrow/canvas`         |v2.2.0
 |**Search**                 |`/search`                               |
 |Enter search keywords      |`/search/query`                         |
 |Search results             |`/search/query/<keywords>`              |
 |Search results (by page)   |`/search/query/<keywords>/<page>`       |
+|Add search keyword         |`/search/add/<keywords>`                |v2.2.0
+|Remove search keyword      |`/search/remove/<keywords>`             |v2.2.0
 |Clear search history       |`/search/clear`                         |
 |**Play actions**           |
 |Play a video by video_id   |`/play/id/<video_id>`                   |
 |Play a video by pub_id     |`/play/id/<video_id>/<publication_id>`  |
 |Play a video by URL        |`/play/url/<url>`                       |
 |Play the latest episode    |`/play/latest/<program>`                |
-|Play a video by airdate    |`/play/airdate/<channel>/<start>`       |
-|Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|
+|Play a video by airdate    |`/play/airdate/<channel>/<start>`       |v2.1.0
+|Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|v2.1.0
 |**Other actions**          |
 |Delete cache               |`/cache/delete`                         |
 |Delete tokens              |`/tokens/delete`                        |
 |Install Widevine           |`/widevine/install`                     |
 |Follow program             |`/follow/<program>/<title>`             |
 |Unfollow program           |`/unfollow/<program>/<title>`           |
-
 
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
