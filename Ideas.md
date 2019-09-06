@@ -90,7 +90,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Add an item to check the login from the settings below the username and password fields~
   [#351](https://github.com/pietje666/plugin.video.vrt.nu/issues/351)
   [#352](https://github.com/pietje666/plugin.video.vrt.nu/issues/352)
-- Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)
+- ~Add an **Info** tab with valuable information (inputstream.adaptive version, Widevine, Kodi, plugin, etc...)~
+  [#480](https://github.com/pietje666/plugin.video.vrt.nu/issues/480)
 
 ## Features
 - ~Do not rely on web scraping only~
@@ -166,7 +167,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - ~Add docstrings to all functions/classes~
     [#297](https://github.com/pietje666/plugin.video.vrt.nu/pull/297)
   - Better separate generic functions and class methods
-  - Only import the stuff we are actually using from modules.
+  - ~Only import the stuff we are actually using from modules~
 - ~Use [script.module.routing](https://github.com/tamland/kodi-plugin-routing) to make code easier to navigate~
   [#103](https://github.com/pietje666/plugin.video.vrt.nu/issues/103)
   [#318](https://github.com/pietje666/plugin.video.vrt.nu/pull/318)
