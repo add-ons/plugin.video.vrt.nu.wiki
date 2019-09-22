@@ -30,7 +30,7 @@
   </ul></p>
 </details>
 
-## Gratis beschikbare Kodi plugins voor Vlaamse televisie en radio
+## Vrij beschikbare Kodi plugins voor Vlaamse televisie en radio
 Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te ontvangen via Kodi.
 
 ### TV
