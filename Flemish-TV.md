@@ -90,6 +90,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Vijf                  |       |       | V **SP**      |    | L  |
 |Zes                   |       |       | V **SP**      |    | L  |
 |                      |       |       |               |    |    |
+|dekamer.be            |       |       |               |    |    |
+|vlaamsparlement.tv    |       |       |               |    | L  |
+|                      |       |       |               |    |    |
 |ATV (Antwerpen)       |       |       |               | L  |    |
 |AVS (Gent)            |       |       |               |    |    |
 |BRUZZ (Brussel)       |       |       |               | L  |    |
@@ -113,7 +116,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |MENT                  |       |       |               |    | L  |
 |njam!                 |       |       |               |    | L  |
 |PlattelandsTv         |       |       |               |    | L  |
-|vlaamsparlement.tv    |       |       |               |    | L  |
 
 ## Other content
 ### TV
