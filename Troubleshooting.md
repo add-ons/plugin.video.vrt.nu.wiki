@@ -38,8 +38,8 @@ The add-on has a few options to troubleshoot any issues at hand.
 - **Use local HTTP cachine** -- *HTTP caching speeds up using the add-on, but could be the cause of issues*
   - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
 - **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
-  - **InputStream Adaptive configuration** -- *Your configuration of InputStream Adaptive could influence playback*
-  - **InputStream Helper** -- *A broken or missing Widevine setup could influence proper playback*
+  - **InputStream Adaptive config** -- *This configuration could influence proper playback*
+  - **InputStream Helper config** -- *A broken or missing Widevine could influence proper playback*
 - **Log level** -- *Put this to **Debug** in order to get the most detailed information*
 
 ## Log level
