@@ -92,6 +92,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |                      |       |       |               |    |    |
 |dekamer.be            |       |       |               |    |    |
 |vlaamsparlement.tv    |       |       |               |    | L  |
+|Gent Stadsbestuur     |       |       |               |    |    |
 |                      |       |       |               |    |    |
 |ATV (Antwerpen)       |       |       |               | L  |    |
 |AVS (Gent)            |       |       |               |    |    |
