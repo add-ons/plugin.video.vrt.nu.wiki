@@ -34,8 +34,12 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 The add-on has a few options to troubleshoot any issues at hand.
 - **Clear VRT tokens** -- *Clear any stored credentials from disk to force new tokens*
 - **Refresh favorites** -- *Get the latest favorites from VRT*
-- **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
+- **Use menu caching** -- *Menu caching speeds up using the add-on, but could be the cause of issues*
+- **Use local HTTP cachine** -- *HTTP caching speeds up using the add-on, but could be the cause of issues*
+  - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
 - **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
+  - **InputStream Adaptive configuration** -- *Your configuration of InputStream Adaptive could influence playback*
+  - **InputStream Helper** -- *A broken or missing Widevine setup could influence proper playback*
 - **Log level** -- *Put this to **Debug** in order to get the most detailed information*
 
 ## Log level
