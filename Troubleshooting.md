@@ -28,7 +28,7 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Cache-related** -- *In order to speed up the interface, certain requests are being cached*
 - **Geo-related** -- *Some content can not be viewed outside Belgium or Europe*
 - **Credential-related** -- *Your credentials may not allow playback, or require additional steps*
-- **Kodi-related** -- *Playback may require a working Kodi and **inputstream.adaptive** setup*
+- **Kodi-related** -- *Playback may require a working Kodi, Widevine and **inputstream.adaptive** setup*
 
 ## Troubleshooting menu in Add-on Settings
 The add-on has a few options to troubleshoot any issues at hand.
