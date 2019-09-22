@@ -31,7 +31,7 @@
 </details>
 
 ## Gratis beschikbare Kodi plugins voor Vlaamse televisie en radio
-Er zijn reest een aantal mogelijkheden om vandaag Vlaamse televisie te kijken en radio te luisteren via Kodi.
+Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te ontvangen via Kodi.
 
 ### TV
 - [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru en MNM*
