@@ -21,7 +21,7 @@ Most of the following are common sense, however for Kodi plugin projects this is
 
 
 ## Importing libraries on Raspberry Pi
-Because this goes against Python's philosophy, here a rationale for not importing libraries globally.
+Because this goes against Python's philosophy, here is a rationale for not importing libraries globally.
 
 - We noticed that on Raspberry Pi our Kodi add-on was very slow to start. This appeared to be caused by importing urllib3 (via Requests) and at some point was causing a 4 second delay due to precompiling regular expressions on import. (This was later somewhat improved, but we decided to stick with urllib/urllib2 anyway)
 
@@ -33,7 +33,7 @@ So these are the import-times for various libraries on a Raspberry Pi 3. These a
 - urllib2: 120ms *(most codepaths)*
 - dateutil: 40ms *(when needed)*
   - six: 40ms *(indirectly used, via dateutil)*
-- beautifulsoup4: 100ms *(when needed)
+- beautifulsoup4: 100ms *(when needed)*
 - pysocks: 130ms *(optionally, when needed)*
 - requests: 1100ms *(no longer used)*
   - urllib3: 900ms
