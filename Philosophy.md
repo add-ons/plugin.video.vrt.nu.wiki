@@ -47,4 +47,4 @@ This is on top of importing the standard Kodi libraries. For this reason we deci
 
 For libraries that are needed everywhere (like **routing**) we do import them globally.
 
-We brought startup import times down from a 1.5sec to 250ms in most caseson Raspberry Pi. Comparing our add-on startup time compared to other add-ons this is very noticable.
+We brought startup import times down from a 1.5sec to 250ms in most cases on Raspberry Pi. Comparing our add-on startup time compared to other add-ons this is very noticable.
