@@ -23,7 +23,7 @@ Most of the following are common sense, however for Kodi plugin projects this is
 ## Importing libraries on Raspberry Pi
 Because this goes against Python's philosophy, here is a rationale for not importing libraries globally.
 
-- We noticed that on Raspberry Pi our Kodi add-on was very slow to start. This appeared to be caused by importing urllib3 (via Requests) and at some point was causing a 4 second delay due to precompiling regular expressions on import. (This was later somewhat improved, but we decided to stick with urllib/urllib2 anyway)
+- We noticed that [on Raspberry Pi our Kodi add-on was very slow to start](https://github.com/pietje666/plugin.video.vrt.nu/issues/169). This appeared to be caused by importing urllib3 (via Requests) and at some point was causing a 4 second delay due to [precompiling regular expressions on import](https://github.com/urllib3/urllib3/issues/1590). (This was later somewhat improved, but we decided to stick with urllib/urllib2 anyway)
 
 - During profiling our code we noticed that importing some other libraries was unexpectedly slow, adding more than 1 second to the startup time. And since the design of Kodi add-ons, the add-on is being started for every action. (We implemented `reuselanguageinvoker` to help here as well)
 
