@@ -28,20 +28,20 @@ Because this goes against Python's philosophy, here is a rationale for not impor
 - During profiling our code we noticed that importing some other libraries was unexpectedly slow, adding more than 1 second to the startup time. And since the design of Kodi add-ons, the add-on is being started for every action. (We implemented `reuselanguageinvoker` to help here as well)
 
 So these are the import-times for various libraries on a Raspberry Pi 3. These are approximations.
-- routing: 100ms *(globally)*
-- urllib: 100ms *(most codepaths)*
-- urllib2: 120ms *(most codepaths)*
-- dateutil: 40ms *(when needed)*
-  - six: 40ms *(indirectly used, via dateutil)*
-- beautifulsoup4: 100ms *(when needed)*
-- pysocks: 130ms *(optionally, when needed)*
-- requests: 1100ms *(no longer used)*
-  - urllib3: 900ms
-  - chardet: 70ms
-  - certifi: 20ms
-  - idna: 50ms
-- inputstreamhelper: *(when used)*
-  - kodi-six: 50ms *(no longer used)*
+- **routing**: 100ms *(globally)*
+- **urllib**: 100ms *(most codepaths)*
+- **urllib2**: 120ms *(most codepaths)*
+- **dateutil**: 40ms *(when needed)*
+  - **six**: 40ms *(indirectly used, via dateutil)*
+- **beautifulsoup4**: 100ms *(when needed)*
+- **pysocks**: 130ms *(optionally, when needed)*
+- **requests**: 1100ms *(no longer used)*
+  - **urllib3**: 900ms
+  - **chardet**: 70ms
+  - **certifi**: 20ms
+  - **idna**: 50ms
+- **inputstreamhelper**: *(when used)*
+  - **kodi-six**: 50ms *(no longer used)*
 
 This is on top of importing the standard Kodi libraries. For this reason we decided to not load all required Python libraries by default, but only import the libraries we need in the code-path that needs it. We do this not just for external libraries, we do the same for our own libraries where it makes sense.
 
