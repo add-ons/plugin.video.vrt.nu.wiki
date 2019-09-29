@@ -38,7 +38,7 @@ The tv show name is the part right after `/a-z/`, in this case `de-columbus`
 
 ## Playing a program by channel and airdate
 
-You can also play a program by providing the channel and date/time it was aired.
+You can also play a program by providing the channel and date/time it was aired. You can just provide a channel with a start date/time and the program that matches best is returned. Providing a stop date/time is optional.
 
 - timestamp format: ISO 8601 Notation `yyyy-mm-ddThh:mm:ss` (example: `2019-09-29T11:00:00`)
 - channels: `een, canvas, ketnet`
