@@ -36,6 +36,17 @@ For instance:
 
 The tv show name is the part right after `/a-z/`, in this case `de-columbus`
 
+## Playing a program by channel and airdate
+
+You can also play a program by providing the channel and date/time it was aired.
+
+timestamp format: ISO 8601 Notation `yyyy-mm-ddThh:mm:ss` (example: `2019-09-29T11:00:00`)
+
+For instance with curl:
+```
+curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/airdate/een/2019-09-29T11:00:00" }}, "id" : "1"}'
+```
+
 
 ## Plugin API
 The different actions are found in the main plugin entry source code:
