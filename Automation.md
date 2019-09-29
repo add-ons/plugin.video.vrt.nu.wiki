@@ -40,7 +40,8 @@ The tv show name is the part right after `/a-z/`, in this case `de-columbus`
 
 You can also play a program by providing the channel and date/time it was aired.
 
-timestamp format: ISO 8601 Notation `yyyy-mm-ddThh:mm:ss` (example: `2019-09-29T11:00:00`)
+- timestamp format: ISO 8601 Notation `yyyy-mm-ddThh:mm:ss` (example: `2019-09-29T11:00:00`)
+- channels: een, canvas, ketnet
 
 For instance with curl:
 ```
