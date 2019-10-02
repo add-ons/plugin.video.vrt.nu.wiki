@@ -27,6 +27,7 @@ This is the collaborative space for the VRT NU Kodi Add-on.
 
 ## More Flemish channels
 - **[[Televisie in Vlaanderen]]**
+- [[Flemish TV]]
 
 ## Development
 - [[Ideas]]
