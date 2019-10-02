@@ -14,7 +14,7 @@
 
 **More Flemish channels**
 - **[[Televisie in Vlaanderen]]**
-- **[[Flemish TV]]**
+- [[Flemish TV]]
 
 **Development**
 - [[Ideas]]
