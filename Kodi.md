@@ -6,7 +6,7 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 
 ## Kodi Plugin API shortcomings
 ### General
-- Would be nice if e.g. Live TV or Radio streams could be added/registered in the TV/Radio Kodi menus
+- Would be nice if e.g. Live TV or Radio streams could be added/registered in the Kodi TV/Radio menus
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
   See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
 - We would like to register add-on calls to the autostart selection menu so users can boot into add-on functionality
@@ -14,8 +14,6 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
 - Current add-on design is old/broken, restarting the script for every menu-call is not very efficient
   - uselanguageinvoker is mostly a hack
-- Various metadata-options are missing for TV (video) or Radio (music) channels, and custom metadata would be nice
-  - So we can e.g. add a permalink to the Information pane, or provide additional information (Genres, Brands, etc.)
 - Kodi does not have a solution for localized day-of-the-week or month strings
   - JEOS (Just Enough OS) solutions, like LibreELEC, do not offer full localization so this needs to come from Kodi
     [#224](https://github.com/pietje666/plugin.video.vrt.nu/pull/224)
@@ -23,6 +21,22 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - Changing a view back to *Sort by Default* doesn't take effect
     [#382](https://github.com/pietje666/plugin.video.vrt.nu/issues/382)
     [xbmc#16370](https://github.com/xbmc/xbmc/issues/16370)
+
+
+### Metadata / InfoLabels
+Currently the metadata/infolabel support for add-ons was not designed with Video-on-Demand or Live TV in mind.
+And because of this add-ons have to add this information to the plot.
+- For Video-on-Demand listitems we lack properties for
+  - Availability / Due-by information (to indicate when content will be removed)
+  - Geo-locked (to indicate which content may not work outside of Europe / country)
+  - Support for custom ids internal to content provider (id, publicationid, videoid, whatsonid)
+  - Permalink information (short URL going straight to content online)
+  - Mark programs/tvshows as being tracked/followed
+  - Mark episodes as 'to watch later'
+- For Live TV listitems we lack properties for
+  - Channel name
+  - EPG information
+
 
 ### Add-on API
 - Impossible to set the menu list sort order default (ascending/descending)
