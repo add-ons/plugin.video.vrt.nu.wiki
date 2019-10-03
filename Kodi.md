@@ -21,6 +21,9 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - Changing a view back to *Sort by Default* doesn't take effect
     [#382](https://github.com/pietje666/plugin.video.vrt.nu/issues/382)
     [xbmc#16370](https://github.com/xbmc/xbmc/issues/16370)
+- It would be nice if skins could expose colouring information to add-ons so that
+  - A colour for emphasizing information in text is possible
+  - We use colours to emphasize: availability, geo-locked, today's EPG, search keyword in plot
 
 
 ### Metadata / InfoLabels
