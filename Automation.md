@@ -21,31 +21,99 @@ import xbmc
 xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
 
-## Playing the latest episode of a tv show
+## Jumping to a specific menu (JSON-RPC)
+If you like to jump to a specific menu remotely, you can use JSON-RPC for running a menu. There are two calls that can be used for this, **Addons.ExecuteAddon** or **GUI.ActivateWindow**.
+
+**Using Addons.ExecuteAddon:**
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "Addons.ExecuteAddon",
+    "params": {
+        "addonid": "plugin.video.vrt.nu",
+        "params": ["/programs/tik-tak/2019/"]
+    },
+    "id": 1
+}
+```
+
+Or when using curl:
+```bash
+$ curl -X POST -H "content-type:application/json" http://kodi01:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Addons.ExecuteAddon", "params": {"addonid": "plugin.video.vrt.nu", "params": ["/programs/tik-tak/2019/"] }, "id": 1}'
+```
+
+
+**Using GUI.ActivateWindow:**
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "GUI.ActivateWindow",
+    "params": {
+        "window": "videos",
+        "parameters": ["plugin://plugin.video.vrt.nu/programs/tik-tak/allseasons"]
+    },
+    "id": 1
+}
+```
+
+Or when using curl:
+```bash
+$ curl -X POST -H "content-type:application/json" http://kodi01:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "GUI.ActivateWindow", "params": {"window": "videos", "parameters": [ "plugin://plugin.video.vrt.nu/programs/tik-tak/allseasons" ]}, "id": 1}'
+```
+
+
+## Playing the latest episode of a tv show (JSON-RPC)
 We implemented a function that plays the latest episode of a tv show or program.
 You can call this function through the [Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
 
-For instance with curl:
+Using JSON-RPC the payload would be:
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "Player.Open",
+    "params": {
+        "item": {
+            "file": "plugin://plugin.video.vrt.nu/play/latest/het-journaal"
+        }
+    },
+    "id": 1
+}
 ```
-curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/latest/het-journaal" }}, "id" : "1"}'
+
+For instance with curl:
+```bash
+$ curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params": {"item": {"file": "plugin://plugin.video.vrt.nu/play/latest/het-journaal" }}, "id": 1}'
 ```
 
 You can call this method with every tv show on VRT NU. You can find tv show names in the VRT NU URLs.
 For instance:
 - De Columbus: https://www.vrt.be/vrtnu/a-z/de-columbus/2/de-columbus-s2a6/
 
-The tv show name is the part right after `/a-z/`, in this case `de-columbus`
+The tvshow name is the part right after `/a-z/`, in this case `de-columbus`
 
-## Playing a program by channel and airdate
-
+## Playing a program by channel and airdate (JSON-RPC)
 You can also play a program by providing the channel and date/time it was aired. You can just provide a channel with a start date/time and the program that matches best is returned. Providing a stop date/time is optional.
 
 - timestamp format: ISO 8601 Notation `yyyy-mm-ddThh:mm:ss` (example: `2019-09-29T11:00:00`)
 - channels: `een, canvas, ketnet`
 
-For instance with curl:
+Using JSON-RPC the payload would become:
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "Player.Open",
+    "params": {
+        "item": {
+            "file": "plugin://plugin.video.vrt.nu/play/airdate/een/2019-09-29T11:00:00"
+        }
+    },
+    "id": 1
+}
 ```
-curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params":{"item": {"file" : "plugin://plugin.video.vrt.nu/play/airdate/een/2019-09-29T11:00:00" }}, "id" : "1"}'
+
+For instance with curl:
+```bash
+$ curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Player.Open", "params": {"item": {"file": "plugin://plugin.video.vrt.nu/play/airdate/een/2019-09-29T11:00:00" }}, "id": "1"}'
 ```
 
 
