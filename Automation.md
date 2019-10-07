@@ -185,4 +185,6 @@ Possible actions include:
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
 - [The Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
-- [Example using Home Automation](https://github.com/pietje666/plugin.video.vrt.nu/issues/293#issuecomment-500122864)
+- Examples using Home Automation
+  - https://github.com/pietje666/plugin.video.vrt.nu/issues/293#issuecomment-500122864
+  - https://github.com/pietje666/plugin.video.vrt.nu/issues/513
