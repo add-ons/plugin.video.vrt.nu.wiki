@@ -6,9 +6,6 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 
 ## Kodi Plugin API shortcomings
 ### General
-- Would be nice if e.g. Live TV or Radio streams could be added/registered in the Kodi TV/Radio menus
-  (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
-  See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
 - We would like to register add-on calls to the autostart selection menu so users can boot into add-on functionality
   (See [this comment](https://github.com/pietje666/plugin.video.vrt.nu/issues/38#issuecomment-439734827) and [[Automation]])
 - Support for non-blocking spaces (&amp;nbsp;) in Kodi formatted text (to avoid splitting multi-word strings)
@@ -26,19 +23,38 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
   - We use colours to emphasize: availability, geo-locked, today's EPG, search keyword in plot
 
 
+### Video-on-Demand / Live TV
+Ideally Video-on-Demand content (movies, tvshows) and live TV or live Radio streams are listed in Kodi's Movies, TV shows and TV/Radio listings. And ideally we have different content views, and ListItems for live-tv and video-on-demand content.
+- Would be nice if e.g. Live TV or Radio streams could be added/registered in the Kodi TV/Radio menus
+  (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
+  See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
+
+
 ### Metadata / InfoLabels
 Currently the metadata/infolabel support for add-ons was not designed with Video-on-Demand or Live TV in mind.
 And because of this add-ons have to add this information to the plot.
+
 - For Video-on-Demand listitems we lack properties for
+  - Broadcast date/time vs Added date/time (when it was broadcasted, and when it became available, often the same)
   - Availability / Due-by information (to indicate when content will be removed)
-  - Geo-locked (to indicate which content may not work outside of Europe / country)
+  - Geo-blocked (to indicate which content may not work outside of Europe / country)
+  - Channel name (or brand name) this content is associated with
   - Support for custom ids internal to content provider (id, publicationid, videoid, whatsonid)
   - Permalink information (short URL going straight to content online)
   - Mark programs/tvshows as being tracked/followed
   - Mark episodes as 'to watch later'
 - For Live TV listitems we lack properties for
   - Channel name
-  - EPG information
+  - EPG information (playing now, playing next)
+
+Currently we have to reuse other InfoLabels, or abuse the plot or ListItem label to make this information available.
+- we add availability/geo-blocked/permalink information to the "plot"
+- we add broadcast information in the "premiered" infolabel
+- we add channel information in the "studio" infolabel
+- we add a ° marker to the label to indicate when a tvshow/episode is being followed
+- we add short EPG information to the plot of Live TV channels
+
+But we also need to integrate with existing context menus for "Mark as watched" and "Mark as unwatched", or "Reset resume position".
 
 
 ### Add-on API
