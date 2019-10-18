@@ -21,6 +21,7 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
 - It would be nice if skins could expose colouring information to add-ons so that
   - A colour for emphasizing information in text is possible
   - We use colours to emphasize: availability, geo-locked, today's EPG, search keyword in plot
+- Add support for [url] bb-code, this could be formatted in Kodi skins, and become a real link in the web interface/Smartphone app
 
 
 ### Video-on-Demand / Live TV
