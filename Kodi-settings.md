@@ -8,7 +8,7 @@ If you have a remote with a proper **Back** button, there is no need to have *Pa
 
 > **Settings** » **Media** » **General** » **Show parent folder items**
 
-*This setting affects all add-ons.*
+*This setting may affect other add-ons.*
 
 ### Show "All items" entry *(videolibrary.showallitems)*
 *Included in v1.10.0*
@@ -24,9 +24,9 @@ The add-on shows more useful information (like channel flags and aired-date) to 
 
 > **Settings** » **Interface** » **Skin** » **Configure skin...** » **General** » **Show media flags**
 
-(Due to an issue with the default Estuary skin no channel icons are being displayed, we have a fix that you may want to apply yourself manually to get this functionality: https://github.com/xbmc/xbmc/pull/16298)
+> **NOTE:** Due to an issue with the default Estuary skin no channel icons are being displayed, we have a fix that you may want to apply yourself manually to get this functionality: https://github.com/xbmc/xbmc/pull/16298) This fix will ship with Kodi v19 (Matrix).
 
-*This setting affects all add-ons.*
+*This setting may affect other add-ons.*
 
 
 ## Network-related
@@ -49,7 +49,7 @@ Read more on the [[Proxy]] page.
 The VRT NU add-on supports Dutch and English as interface languages. You can change the interface language in the Kodi settings menu:
 > **Settings** » **Interface** » **Regional** » **Language**
 
-*This setting affects all add-ons.*
+*This setting may affect other add-ons.*
 
 ### Date and time *(locale.timezone)*
 Please ensure that you set the correct date and time on your Kodi device or operating system to enjoy a flawless experience with the VRT NU add-on.
@@ -57,4 +57,15 @@ Please ensure that you set the correct date and time on your Kodi device or oper
 In Kodi you have to set the correct timezone for your country:
 > **Settings** » **Interface** » **Regional** » **Timezone country**
 
-*This setting affects all add-ons.*
+*This setting may affect other add-ons.*
+
+
+## System-related
+
+### Debug logging *(debug.showloginfo)*
+While the add-on has its own logging treshold to increase the verbosity of the add-on for troubleshooting, the add-on also adheres to the global Kodi `debug.showloginfo` setting.
+
+In Kodi you have to enable debug logging:
+> **Settings** » **System** » **Logging** » **Enable debug logging**
+
+*This setting may affect other add-ons.*
