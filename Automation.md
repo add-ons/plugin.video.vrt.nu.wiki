@@ -125,7 +125,7 @@ Possible actions include:
 
 *This API is included in v2.0.0*
 
-|**Interface**              |**Action**                              |**Added since**
+|**Interface**              |**Action**                              |**Added/Removed**
 |:--------------------------|:---------------------------------------|:--------------
 |**Main menu**              |`/`                                     |
 |**My programs**            |`/favorites`                            |
@@ -136,6 +136,9 @@ Possible actions include:
 |My soon offline (by page)  |`/favorites/offline/<page>`             |
 |My documentaries           |`/favorites/docu`                       |
 |Refresh favorites          |`/favorites/refresh`                    |
+|Continue watching          |`/resumepoints/continue`                |Added in v2.3.0
+|Watch later                |`/resumepoints/watchlater`              |Added in v2.3.0
+|Refresh resumepoints       |`/resumepoints/refresh`                 |Added in v2.3.0
 |**A-Z**                    |`/programs`                             |
 |Episodes/Seasons listing   |`/programs/<program>`                   |
 |Season listing             |`/programs/<program>/<season>`          |
@@ -152,35 +155,39 @@ Possible actions include:
 |Soon offline (by page)     |`/offline/<page>`                       |
 |**Featured content**       |`/featured`                             |
 |Feature content by feature |`/featured/<feature>`                   |
-|**TV guide**               |`/tvguide`                              |v2.2.0
-|Date menu                  |`/tvguide/channel`                      |v2.2.0
-|Date menu by channel       |`/tvguide/channel/<channel>`            |v2.2.0
-|Program listing            |`/tvguide/channel/<channel>/<date>`     |v2.2.0
-|Channel menu               |`/tvguide/date`                         |v2.2.0
-|Channel menu by date       |`/tvguide/date/<date>`                  |v2.2.0
-|Today's TV guide           |`/tvguide/date/today`                   |v2.2.0
-|Program listing            |`/tvguide/date/<date>/<channel>`        |v2.2.0
-|Tomorrow's Canvas TV guide |`/tvguide/date/tomorrow/canvas`         |v2.2.0
+|**TV guide**               |`/tvguide`                              |Added in v2.2.0
+|Date menu                  |`/tvguide/channel`                      |Added in v2.2.0
+|Date menu by channel       |`/tvguide/channel/<channel>`            |Added in v2.2.0
+|Program listing            |`/tvguide/channel/<channel>/<date>`     |Added in v2.2.0
+|Channel menu               |`/tvguide/date`                         |Added in v2.2.0
+|Channel menu by date       |`/tvguide/date/<date>`                  |Added in v2.2.0
+|Today's TV guide           |`/tvguide/date/today`                   |Added in v2.2.0
+|Program listing            |`/tvguide/date/<date>/<channel>`        |Added in v2.2.0
+|Tomorrow's Canvas TV guide |`/tvguide/date/tomorrow/canvas`         |Added in v2.2.0
 |**Search**                 |`/search`                               |
 |Enter search keywords      |`/search/query`                         |
 |Search results             |`/search/query/<keywords>`              |
 |Search results (by page)   |`/search/query/<keywords>/<page>`       |
-|Add search keyword         |`/search/add/<keywords>`                |v2.2.0
-|Remove search keyword      |`/search/remove/<keywords>`             |v2.2.0
+|Add search keyword         |`/search/add/<keywords>`                |Added in v2.2.0
+|Remove search keyword      |`/search/remove/<keywords>`             |Added in v2.2.0
 |Clear search history       |`/search/clear`                         |
 |**Play actions**           |
 |Play a video by video_id   |`/play/id/<video_id>`                   |
 |Play a video by pub_id     |`/play/id/<video_id>/<publication_id>`  |
-|Play a video by URL        |`/play/url/<url>`                       |
+|Play a video by URL        |`/play/url/<video_url>`                 |
 |Play the latest episode    |`/play/latest/<program>`                |
-|Play a video by airdate    |`/play/airdate/<channel>/<start>`       |v2.1.0
-|Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|v2.1.0
+|Play a video by airdate    |`/play/airdate/<channel>/<start>`       |Added in v2.1.0
+|Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|Added in v2.1.0
+|Play a video by whatsonid  |`/play/whatson/<whatson_id>`            |Added in v2.3.0
 |**Other actions**          |
 |Delete cache               |`/cache/delete`                         |
+|Delete cache by file       |`/cache/delete/<file>`                  |
 |Delete tokens              |`/tokens/delete`                        |
-|Install Widevine           |`/widevine/install`                     |
+|~Install Widevine~         |`/widevine/install`                     |Removed in v2.2.2
 |Follow program             |`/follow/<program>/<title>`             |
 |Unfollow program           |`/unfollow/<program>/<title>`           |
+|Watch later episode        |`/watchlater/<url>/<uuid>/<title>       |Added in v2.3.0
+|Unwatch later episode      |`/unwatchlater/<url>/<uuid>/<title>     |Added in v2.3.0
 
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
