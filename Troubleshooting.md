@@ -9,7 +9,7 @@ Unfortunately, even if the VRT NU add-on is the most reliable piece of software 
   - No ? Collect the existing information, and any relevant context information wrt. what you were doing.
 
 - Do you have a custom setup ?
-  -  Think of anything that may be out of the ordinary in your case. Using a proxy? Unreliable network? Older Kodi? Weared-out SD card?
+  -  Think of anything that may be out of the ordinary in your case. Using a proxy? Unreliable network? Older Kodi? Weared-out SD card? Disk full?
 
 - Is your issue already reported ?
   - Check the [existing Github issues](https://github.com/pietje666/plugin.video.vrt.nu/issues?q=is:issue+label:bug) for any existing open or closed issue that seems related. Maybe the cause is already known.
