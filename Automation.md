@@ -186,8 +186,8 @@ Possible actions include:
 |~Install Widevine~         |`/widevine/install`                     |Removed in v2.2.2
 |Follow program             |`/follow/<program>/<title>`             |
 |Unfollow program           |`/unfollow/<program>/<title>`           |
-|Watch later episode        |`/watchlater/<url>/<uuid>/<title>       |Added in v2.3.0
-|Unwatch later episode      |`/unwatchlater/<url>/<uuid>/<title>     |Added in v2.3.0
+|Watch later episode        |`/watchlater/<url>/<uuid>/<title>`      |Added in v2.3.0
+|Unwatch later episode      |`/unwatchlater/<url>/<uuid>/<title>`    |Added in v2.3.0
 
 ## Related information
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
