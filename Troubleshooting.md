@@ -30,22 +30,24 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Credential-related** -- *Your credentials may not allow playback, or require additional steps*
 - **Kodi-related** -- *Playback requires a working Kodi, Widevine and **inputstream.adaptive** setup*
 
-## Troubleshooting menu in Add-on Settings
+## Expert menu in Add-on Settings
 The add-on has a few options to troubleshoot any issues at hand.
 - **Clear VRT tokens** -- *Clear any stored credentials from disk to force new tokens*
 - **Refresh favorites** -- *Get the latest favorites from VRT*
+- **Refresh watching activity** -- *Store resume points and watch later info at VRT*
 - **Use menu caching** -- *Menu caching speeds up using the add-on, but could be the cause of issues*
 - **Use local HTTP cachine** -- *HTTP caching speeds up using the add-on, but could be the cause of issues*
   - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
-- **Enable InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
-  - **InputStream Adaptive config** -- *This configuration could influence proper playback*
-  - **InputStream Helper config** -- *A broken or missing Widevine could influence proper playback*
+- **Use InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
+  - **InputStream Adaptive settings** -- *This configuration could influence proper playback*
+- **InputStream Helper information** -- *Show information related to your setup*
+  - **InputStream Helper settings** -- *A broken or missing Widevine could influence proper playback*
 - **Log level** -- *Put this to **Debug** in order to get the most detailed information*
 
 ## Log level
 When you encounter problems and you can reproduce them, it may help to increase the log level. For reporting issues we prefer to get Debug-level logging.
 
-> **Add-on settings** » **Troubleshooting** » **Log level**
+> **Add-on settings** » **Expert** » **Log level**
 
 Below is a list of log levels and what it entails to.
 
