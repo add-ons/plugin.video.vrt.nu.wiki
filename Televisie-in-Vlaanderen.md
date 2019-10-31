@@ -58,7 +58,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |**V**                      |Video-On-Demand |                       |                 |
 |**Y**                      |YouTube content |4K, 1080p, 720p, ...   |                 |
 |*VRT NU* (**VN**)          |Live TV + VOD   |720p (Live), 540p (VOD)|                 |
-|*VTM GO*                   |Live TV + VOD   |1080p, 720p, 540p, ... |                 |
+|*VTM GO*                   |Live TV + VOD   |4K, 1080p, 720p, 540p  |                 |
 |*Stievie FREE* (**SF**)    |Live TV + VOD   |540p                   |*slechts 7 dagen*|
 |*Stievie PREMIUM* (**SP**) |Live TV + VOD   |540p                   |*slechts 7 dagen*|
 |*Hans*                     |Live TV         |720p or 540p           |                 |
