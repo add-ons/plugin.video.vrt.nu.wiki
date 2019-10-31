@@ -25,6 +25,12 @@ If you made any changes and you want to test those (on Linux), you can make a zi
     $ make
 
 This will perform some basic sanity checks of your (modified) code and then creates a new zip package.
+You can also run:
+
+    $ make zip
+
+To skip these sanity tests.
+
 
 ### Make a zip package on Windows
 If you made any changes and you want to test those (on Windows), you can make a zip package by doing:
