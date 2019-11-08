@@ -37,9 +37,9 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru en MNM*
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf, Zes, VRT NU en Stievie*
-- [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, Evenaar, XITE en regionale zenders (alleen live televisie)*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat Vlaamse en internationale kanalen als je een Telenet Digital TV abonnement hebt (enkel live televisie)*
 - [Regio TV](https::/github.com/dagwieers/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders*
+- [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, XITE en regionale zenders (alleen live televisie)*
 
 ### Radio
 - [VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki) -- *bevat alle VRT radio stations* 
