@@ -37,6 +37,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Sporza, Radio 1, StuBru en MNM*
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf, Zes, VRT NU en Stievie*
+- [Regio TV](https::/github.com/dagwieers/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, Evenaar, XITE en regionale zenders (alleen live televisie)*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat Vlaamse en internationale kanalen als je een Telenet Digital TV abonnement hebt (enkel live televisie)*
 
@@ -61,12 +62,13 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |*VTM GO*                   |Live TV + VOD   |4K, 1080p, 720p, 540p  |                 |
 |*Stievie FREE* (**SF**)    |Live TV + VOD   |540p                   |*slechts 7 dagen*|
 |*Stievie PREMIUM* (**SP**) |Live TV + VOD   |540p                   |*slechts 7 dagen*|
+|*Regio TV*                 |Live TV         |720p, 540p             |                 |
 |*Hans*                     |Live TV         |720p or 540p           |                 |
 |*Yelo*                     |Live TV         |720p or 540p           |*Telenet klanten*|
 
 #### TV Zenders
-|Zenders               |VRT NU |VTM GO |Retrospect     |Hans|Yelo|
-|:---------------------|:-----:|:-----:|:-------------:|:--:|:--:|
+|Zenders               |VRT NU |VTM GO |Retrospect     |Hans|Yelo|Regio TV|
+|:---------------------|:-----:|:-----:|:-------------:|:--:|:--:|:------:|
 |Eén                   | L V Y |       | **VN** **SP** | L  | L  |
 |Canvas                | L V Y |       | **VN** **SP** | L  | L  |
 |Ketnet                | L V Y |       | **VN** **SP** | L  | L  |
@@ -94,16 +96,16 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |vlaamsparlement.tv    |       |       |               |    | L  |
 |Gent Stadsbestuur     |       |       |               |    |    |
 |                      |       |       |               |    |    |
-|ATV (Antwerpen)       |       |       |               | L  |    |
+|ATV (Antwerpen)       |       |       |               | L  |    | L     |
 |AVS (Gent)            |       |       |               |    |    |
-|BRUZZ (Brussel)       |       |       |               | L  |    |
-|Focus TV              |       |       |               | L  |    |
+|BRUZZ (Brussel)       |       |       |               | L  |    | L     |
+|Focus TV              |       |       |               | L  |    | L     |
 |RingTV                |       |       |               |    |    |
-|ROB TV (Brabant)      |       |       |               | L  |    |
+|ROB TV (Brabant)      |       |       |               | L  |    | L     |
 |RTV                   |       |       |               |    |    |
-|TVL (Limburg)         |       |       |               | L  |    |
-|TVO (Oost-Vlaanderen) |       |       |               | L  |    |
-|WTV (West-Vlaanderen) |       |       |               | L  |    |
+|TVL (Limburg)         |       |       |               | L  |    | L     |
+|TVO (Oost-Vlaanderen) |       |       |               | L  |    | L     |
+|WTV (West-Vlaanderen) |       |       |               | L  |    | L     |
 |                      |       |       |               |    |    |
 |Discovery VL          |       |       | **SP**        |    | L  |
 |TLC                   |       |       | **SP**        |    |    |
@@ -122,23 +124,10 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 ### TV
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
-  - **[ATV](https://www.atv.be/)**:
-    [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
-    ([retrospect#1198](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1198/add-support-for-atv-flanders-regional))
   - **[AVS](https://www.avs.be/)**: no livestream
     ([retrospect#1199](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1199/add-support-for-avs-flanders-regional))
-  - **[BRUZZ](https://www.bruzz.be/)**: [livestream](https://hls-origin01-bruzz.cdn02.rambla.be/adliveorigin-bruzz/_definst_/AZwy8w.smil/chunklist_b3000000.m3u8)
-  - **[Focus TV](https://www.focus-wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8)
   - **[RingTV](https://www.ringtv.be/)**: no livestream
-  - **[ROB.tv](https://www.robtv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8)
   - **[RTV](https://www.rtv.be/)**: no livestream
-  - **[TVL](https://www.tvl.be/)**:
-    [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452383/live.m3u8)
-    ([retrospect#1200](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1200/add-support-for-tvl-flanders-regional))
-  - **[TVO](https://www.tvoost.be/)**:
-    [livestream](https://www.tvoost.be/live)
-    ([retrospect#1201](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1201/add-support-for-tvoost-flanders-regional))
-  - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**:
   [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
   ([retrospect#1203](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1203/add-support-for-bvn-flanders-netherlands))
