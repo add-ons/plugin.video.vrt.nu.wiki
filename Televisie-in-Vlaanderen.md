@@ -62,63 +62,62 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |*VTM GO*                   |Live TV + VOD   |4K, 1080p, 720p, 540p  |                 |
 |*Stievie FREE* (**SF**)    |Live TV + VOD   |540p                   |*slechts 7 dagen*|
 |*Stievie PREMIUM* (**SP**) |Live TV + VOD   |540p                   |*slechts 7 dagen*|
-|*Hans*                     |Live TV         |720p or 540p           |                 |
 |*Yelo*                     |Live TV         |720p or 540p           |*Telenet klanten*|
 |*Regio TV*                 |Live TV         |720p, 540p             |                 |
 
 #### TV Zenders
-|Zenders               |VRT NU |VTM GO |Retrospect     |Hans|Yelo|Regio TV|
-|:---------------------|:-----:|:-----:|:-------------:|:--:|:--:|:------:|
-|Eén                   | L V Y |       | **VN** **SP** | L  | L  |        |
-|Canvas                | L V Y |       | **VN** **SP** | L  | L  |        |
-|Ketnet                | L V Y |       | **VN** **SP** | L  | L  |        |
-|Ketnet Junior         | L V Y |       | **VN**        | L  |    |        |
-|Sporza                | L V Y |       | **VN**        |    |    |        |
-|Radio 1               | L V Y |       |               | L  |    |        |
-|Radio 2               | V Y   |       |               |    |    |        |
-|Klara                 | V Y   |       |               |    |    |        |
-|StuBru                | L V Y |       | **VN**        | L  |    |        |
-|MNM                   | L V Y |       | **VN**        | L  |    |        |
-|VTM                   |       | L V Y | L V **SF**    |    | L  |        |
-|VTM Nieuws            |       | Y     | V             |    |    |        |
-|VTM Koken             |       | Y     |               |    |    |        |
-|Q2                    |       | L V Y | L V **SF**    |    | L  |        |
-|CAZ                   |       | L V   | **SF**        |    | L  |        |
-|Vitaya                |       | L V Y | **SF**        |    | L  |        |
-|VTM KIDS              |       | L V Y | **SF**        |    | L  |        |
-|VTM KIDS Jr           |       | L V   | **SF**        |    | L  |        |
-|Q-music               |       | L V Y | **SF**        |    | L  |        |
-|Vier                  |       |       | V **SP**      |    | L  |        |
-|Vijf                  |       |       | V **SP**      |    | L  |        |
-|Zes                   |       |       | V **SP**      |    | L  |        |
-|                      |       |       |               |    |    |        |
-|dekamer.be            |       |       |               |    |    |        |
-|vlaamsparlement.tv    |       |       |               |    | L  |        |
-|Gent Stadsbestuur     |       |       |               |    |    |        |
-|                      |       |       |               |    |    |        |
-|ATV (Antwerpen)       |       |       |               | L  |    | L      |
-|AVS (Gent)            |       |       |               |    |    |        |
-|BRUZZ (Brussel)       |       |       |               | L  |    | L      |
-|Focus TV              |       |       |               | L  |    | L      |
-|RingTV                |       |       |               |    |    |        |
-|ROB TV (Brabant)      |       |       |               | L  |    | L      | 
-|RTV                   |       |       |               |    |    |        |
-|TVL (Limburg)         |       |       |               | L  |    | L      |
-|TVO (Oost-Vlaanderen) |       |       |               | L  |    | L      |
-|WTV (West-Vlaanderen) |       |       |               | L  |    | L      |
-|                      |       |       |               |    |    |        |
-|Discovery VL          |       |       | **SP**        |    | L  |        |
-|TLC                   |       |       | **SP**        |    |    |        |
-|National Geographic   |       |       | **SP**        |    |    |        |
-|Nat. Geo. WILD        |       |       | **SP**        |    |    |        |
-|Eurosport             |       |       | **SP**        |    |    |        |
-|XITE                  |       |       |               | L  | L  |        |
-|Disney VL             |       |       |               |    | L  |        |
-|DOBBIT TV             |       |       |               |    | L  |        |
-|KanaalZ               |       |       |               |    | L  |        |
-|MENT                  |       |       |               |    | L  |        |
-|njam!                 |       |       |               |    | L  |        |
-|PlattelandsTv         |       |       |               |    | L  |        |
+|Zenders               |VRT NU |VTM GO |Retrospect     |Yelo|Regio TV|
+|:---------------------|:-----:|:-----:|:-------------:|:--:|:------:|
+|Eén                   | L V Y |       | **VN** **SP** | L  |        |
+|Canvas                | L V Y |       | **VN** **SP** | L  |        |
+|Ketnet                | L V Y |       | **VN** **SP** | L  |        |
+|Ketnet Junior         | L V Y |       | **VN**        |    |        |
+|Sporza                | L V Y |       | **VN**        |    |        |
+|Radio 1               | L V Y |       |               |    |        |
+|Radio 2               | V Y   |       |               |    |        |
+|Klara                 | V Y   |       |               |    |        |
+|StuBru                | L V Y |       | **VN**        |    |        |
+|MNM                   | L V Y |       | **VN**        |    |        |
+|VTM                   |       | L V Y | L V **SF**    | L  |        |
+|VTM Nieuws            |       | Y     | V             |    |        |
+|VTM Koken             |       | Y     |               |    |        |
+|Q2                    |       | L V Y | L V **SF**    | L  |        |
+|CAZ                   |       | L V   | **SF**        | L  |        |
+|Vitaya                |       | L V Y | **SF**        | L  |        |
+|VTM KIDS              |       | L V Y | **SF**        | L  |        |
+|VTM KIDS Jr           |       | L V   | **SF**        | L  |        |
+|Q-music               |       | L V Y | **SF**        | L  |        |
+|Vier                  |       |       | V **SP**      | L  |        |
+|Vijf                  |       |       | V **SP**      | L  |        |
+|Zes                   |       |       | V **SP**      | L  |        |
+|                      |       |       |               |    |        |
+|dekamer.be            |       |       |               |    |        |
+|vlaamsparlement.tv    |       |       |               | L  |        |
+|Gent Stadsbestuur     |       |       |               |    |        |
+|                      |       |       |               |    |        |
+|ATV (Antwerpen)       |       |       |               |    | L      |
+|AVS (Gent)            |       |       |               |    |        |
+|BRUZZ (Brussel)       |       |       |               |    | L      |
+|Focus TV              |       |       |               |    | L      |
+|RingTV                |       |       |               |    |        |
+|ROB TV (Brabant)      |       |       |               |    | L      | 
+|RTV                   |       |       |               |    |        |
+|TVL (Limburg)         |       |       |               |    | L      |
+|TVO (Oost-Vlaanderen) |       |       |               |    | L      |
+|WTV (West-Vlaanderen) |       |       |               |    | L      |
+|                      |       |       |               |    |        |
+|Discovery VL          |       |       | **SP**        | L  |        |
+|TLC                   |       |       | **SP**        |    |        |
+|National Geographic   |       |       | **SP**        |    |        |
+|Nat. Geo. WILD        |       |       | **SP**        |    |        |
+|Eurosport             |       |       | **SP**        |    |        |
+|XITE                  |       |       |               | L  |        |
+|Disney VL             |       |       |               | L  |        |
+|DOBBIT TV             |       |       |               | L  |        |
+|KanaalZ               |       |       |               | L  |        |
+|MENT                  |       |       |               | L  |        |
+|njam!                 |       |       |               | L  |        |
+|PlattelandsTv         |       |       |               | L  |        |
 
 ## Andere zenders
 ### TV
