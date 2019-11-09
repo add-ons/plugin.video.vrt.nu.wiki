@@ -123,23 +123,10 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 ### TV
 - **[Vlaamsparlement.tv](https://vlaamsparlement.tv/)**: no livestream
 - Regional channels
-  - **[ATV](https://www.atv.be/)**:
-    [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452381/live.m3u8)
-    ([retrospect#1198](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1198/add-support-for-atv-flanders-regional))
   - **[AVS](https://www.avs.be/)**: no livestream
     ([retrospect#1199](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1199/add-support-for-avs-flanders-regional))
-  - **[BRUZZ](https://www.bruzz.be/)**: [livestream](https://hls-origin01-bruzz.cdn02.rambla.be/adliveorigin-bruzz/_definst_/AZwy8w.smil/chunklist_b3000000.m3u8)
-  - **[Focus TV](https://www.focus-wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/AK4e8O.smil/playlist.m3u8)
   - **[RingTV](https://www.ringtv.be/)**: no livestream
-  - **[ROB.tv](https://www.robtv.be/)**: [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8462344/live.m3u8)
   - **[RTV](https://www.rtv.be/)**: no livestream
-  - **[TVL](https://www.tvl.be/)**:
-    [livestream](https://player-api.new.livestream.com/accounts/27755193/events/8452383/live.m3u8)
-    ([retrospect#1200](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1200/add-support-for-tvl-flanders-regional))
-  - **[TVO](https://www.tvoost.be/)**:
-    [livestream](https://www.tvoost.be/live)
-    ([retrospect#1201](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1201/add-support-for-tvoost-flanders-regional))
-  - **[WTV](https://www.wtv.be/)**: [livestream](https://hls-origin01-focus-wtv.cdn01.rambla.be/adliveorigin-focus-wtv/_definst_/VzXNby.smil/playlist.m3u8)
 - **[BVN](https://www.bvn.tv/)**:
   [livestream](https://npobvn-prd.cdn.eurovisioncdn.net/live/npo/u/npo/drm/dash_cenc/bvn/0/0/0/bvn.isml/stream.mpd)
   ([retrospect#1203](https://bitbucket.org/basrieter/xbmc-online-tv/issues/1203/add-support-for-bvn-flanders-netherlands))
@@ -154,7 +141,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - **[njam!](https://www.njam.tv)**: no livestream
 - **[MENT](https://menttv.be/)**: no livestream
 - **[XITE](https://xite.be/)**: [livestream](https://xite.be/live)
-- **[Q-Music TV](https://qmusic.be/)**: [livestream](https://youtu.be/02TvtXuCwt4)
 
 ### Radio
 - JoeFM
