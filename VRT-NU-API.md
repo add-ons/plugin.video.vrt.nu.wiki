@@ -137,9 +137,9 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - **seasonTitle**
 - **transcodingStatus**
   - one of: AVAILABLE
--**whatsonId**
- - not a unique identifier, correspondends to a timeslot in a broadcast schedule: https://en.wikipedia.org/wiki/WHATS%27On_(Software)
- - episodes with multiple versions (for audio description or Flemish Sign Language) have the same whatsonId
+- **whatsonId**
+  - not a unique identifier, correspondends to a timeslot in a broadcast schedule: https://en.wikipedia.org/wiki/WHATS%27On_(Software)
+  - episodes with multiple versions (for audio description or Flemish Sign Language) have the same whatsonId
 
 ### Restrictions
 - Returned items are limited to a maximum of ~150~300 entries.
