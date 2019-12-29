@@ -1,5 +1,9 @@
 Before release we want to be sure everything is working as expected.
 
+## Code testing
+- [LGTM](https://lgtm.com/projects/g/pietje666/plugin.video.vrt.nu/alerts?mode=list)
+- [Sonarcloud](https://sonarcloud.io/dashboard?id=dagwieers_plugin.video.vrt.nu)
+
 ## Test matrix
 - Kodi versions
   - Kodi 17
