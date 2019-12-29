@@ -27,11 +27,23 @@ Before release we want to be sure everything is working as expected.
   - inputstream.adaptive + Widevine (DRM)
 
 ## Manual testing
-- Test without credentials
-- Test after removing all tokens
+### Playback
 - Test A-Z listing and playback
 - Test Categories and playback
 - Test Live streams
+### Credentials
+- Use add-on with and without credentials
+- Use add-on after removing all tokens
+### My programs
+- Follow and unfollow a program
+- Mark and unmark an episode to watch later
+- Seeking to the start and stopping should remove "ongoing" overlay and reset resumetime
+- Seeking to the end should automatically stop the player (and mark as watched)
+- Seeking and stopping, should have "ongoing" overlay, propose start from (correct) resumetime
+- Refreshing any listing after playing should not show any differences
+### Up Next
+- Playing the next episode (without action) should advance without delay
+- Playing the next episode (by clicking) should advance without delay
 
 ## Unit tests
 Almost everything can be tested automatically. And Travis CI currently already tests a lot.
