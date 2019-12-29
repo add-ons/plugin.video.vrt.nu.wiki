@@ -15,6 +15,7 @@ Before release we want to be sure everything is working as expected.
   - Dutch
   - English
 - Platforms
+  - Android
   - LibreELEC
   - Windows
 - Remotes
