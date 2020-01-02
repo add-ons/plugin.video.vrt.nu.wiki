@@ -60,7 +60,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |**Y**                      |YouTube content |4K, 1080p, 720p, ...   |                    |
 |*VRT NU* (**VN**)          |Live TV + VOD   |720p (Live), 540p (VOD)|                    |
 |*VTM GO*                   |Live TV + VOD   |4K, 1080p, 720p, 540p  |                    |
-|*Stievie FREE* (**SF**)    |Live TV + VOD   |540p                   |*Eindigt 2020-02-01*|
+|*Stievie FREE* (**SF**)    |Live TV + VOD   |540p                   |*ends 2020-02-01*   |
 |*Stievie PREMIUM* (**SP**) |Live TV + VOD   |540p                   |*7 days of content* |
 |*Yelo*                     |Live TV         |1080p, 720p or 540p    |*Telenet customers* |
 |*Regio TV*                 |Live TV         |720p, 540p             |                    |
