@@ -96,17 +96,17 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |vlaamsparlement.tv        |       |       |          | L      |       |
 |Gent Stadsbestuur         |       |       |          |        |       |
 |                          |       |       |          |        |       |
-|**Zenders**               |**Regio TV**|  |          |        |       |
-|ATV (Antwerpen)           | L     |       |          |        |       |
+|**Zenders**               |       |       |**Regio TV**|      |       |
+|ATV (Antwerpen)           |       |       | L        |        |       |
 |AVS (Gent)                |       |       |          |        |       |
-|BRUZZ (Brussel)           | L     |       |          |        |       |
-|Focus TV (West-Vlaanderen)| L     |       |          |        |       |
+|BRUZZ (Brussel)           |       |       | L        |        |       |
+|Focus TV (West-Vlaanderen)|       |       | L        |        |       |
 |RingTV                    |       |       |          |        |       |
-|ROB TV (Brabant)          | L     |       |          |        |       |
+|ROB TV (Brabant)          |       |       | L        |        |       |
 |RTV                       |       |       |          |        |       |
-|TVL (Limburg)             | L     |       |          |        |       |
-|TV Oost (Oost-Vlaanderen) | L     |       |          |        |       |
-|WTV (West-Vlaanderen)     | L     |       |          |        |       |
+|TVL (Limburg)             |       |       | L        |        |       |
+|TV Oost (Oost-Vlaanderen) |       |       | L        |        |       |
+|WTV (West-Vlaanderen)     |       |       | L        |        |       |
 |                          |       |       |          |        |       |
 |**Zenders**               |       |       |          |**Yelo**|**Stievie**|
 |Discovery VL              |       |       |          | L      | L V   |
