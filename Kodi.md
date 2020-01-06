@@ -30,6 +30,8 @@ Ideally Video-on-Demand content (movies, tvshows) and live TV or live Radio stre
   (e.g. directly into a Live TV stream, today's TV guide or recently added videos)
   See [#209](https://github.com/pietje666/plugin.video.vrt.nu/issues/209)
   - Feature request at: https://forum.kodi.tv/showthread.php?tid=348763
+- We lack an interface to add chapters to video streams
+  - Feature request at: https://forum.kodi.tv/showthread.php?tid=347080
 
 
 ### Metadata / InfoLabels
@@ -77,6 +79,9 @@ But we also need to integrate with existing context menus for "Mark as watched" 
 - When ordering TV shows by Name or by Episode it should be showing season+episode, like in local listings
   [#xbmc/16371](https://github.com/xbmc/xbmc/issues/16371)
   - It should also include the duration in this listing
+- There is no interface to update resume position or playcount value for plugin:// sources
+  [#568](https://github.com/pietje666/plugin.video.vrt.nu/issues/568)
+  - Feature request at: https://forum.kodi.tv/showthread.php?tid=350726
 
 ### Documentation
 - A lot of the documentation is incomplete
