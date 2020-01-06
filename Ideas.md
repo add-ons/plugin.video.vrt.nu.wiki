@@ -156,7 +156,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#217](https://github.com/pietje666/plugin.video.vrt.nu/issues/217)
   - ~Test everything (that doesn't require credentials) automatically~
   - ~Test with credentials (either from Kodi, or stored in a private file)~
-    - *See ./test/userdata/credentials.json*
+    - ~*See ./test/userdata/credentials.json*~
 - ~Improve logging messages~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
 - ~Restructure codebase~
