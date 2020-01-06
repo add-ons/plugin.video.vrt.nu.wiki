@@ -61,6 +61,7 @@ But we also need to integrate with existing context menus for "Mark as watched" 
 ### Add-on API
 - Impossible to set the menu list sort order default (ascending/descending)
   - There is a JSONRPC call to influence this, but we would like to change the default and leave it up to the user
+  - Feature request at: [Python interface to set default sort order of a virtual directory](https://forum.kodi.tv/showthread.php?tid=350699)
 - Not possible to set the cursor to a specific menu item by default (e.g. to "Today" in TV guide)
 - Fanart does not work on ".." (Parent directory) while visually that looks better
   - Would be nice if it would be possible to set a default fanart, thumbnail or icon for the container which is inherited
