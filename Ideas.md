@@ -159,7 +159,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
     - *See ./test/userdata/credentials.json*
 - ~Improve logging messages~
   [#199](https://github.com/pietje666/plugin.video.vrt.nu/issues/199)
-- Restructure codebase
+- ~Restructure codebase~
   - ~Get rid of the directory structure~
     [#269](https://github.com/pietje666/plugin.video.vrt.nu/issues/269)
   - ~Move some classes together in a single module~
