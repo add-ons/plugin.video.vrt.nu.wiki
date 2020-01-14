@@ -178,7 +178,6 @@ Possible actions include:
 |Play the latest episode    |`/play/latest/<program>`                |
 |Play a video by airdate    |`/play/airdate/<channel>/<start>`       |Added in v2.1.0
 |Play a video by airdate    |`/play/airdate/<channel>/<start>/<stop>`|Added in v2.1.0
-|Play a video by whatsonid  |`/play/whatson/<whatson_id>`            |Added in v2.3.0
 |**Other actions**          |
 |Delete cache               |`/cache/delete`                         |
 |Delete cache by file       |`/cache/delete/<file>`                  |
