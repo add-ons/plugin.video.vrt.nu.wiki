@@ -22,6 +22,8 @@ But we are also bound to limitations in Kodi or Kodi's add-on interface that we 
   - A colour for emphasizing information in text is possible
   - We use colours to emphasize: availability, geo-locked, today's EPG, search keyword in plot
 - Add support for [url] bb-code, this could be formatted in Kodi skins, and become a real link in the web interface/Smartphone app
+- Add support for listing separator in virtual directories (a separator ListItem)
+- Add support for unplayable LitsItems (i.e. don't work and are grayed-out automatically as per theme style)
 
 
 ### Video-on-Demand / Live TV
