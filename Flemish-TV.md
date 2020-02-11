@@ -70,25 +70,25 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Eén                       | L V Y |       | L V W    | L      | L V   |
 |Canvas                    | L V Y |       | L V      | L      | L V   |
 |Ketnet                    | L V Y |       | L V W    | L      | L V   |
-|Ketnet Junior             | L V Y |       | V        |        |       |
+|Ketnet Junior             | L V Y |       |   V      |        |       |
 |Sporza                    | L V Y |       | L        |        |       |
 |Radio 1                   | L V Y |       |          |        |       |
-|Radio 2                   | V Y   |       |          |        |       |
-|Klara                     | V Y   |       |          |        |       |
+|Radio 2                   | L V Y |       |          |        |       |
+|Klara                     | L V Y |       |          |        |       |
 |StuBru                    | L V Y |       | L V      |        |       |
 |MNM                       | L V Y |       | L V      |        |       |
-|VTM                       |       | L V Y | L W      | L      | L V   |
-|VTM Nieuws                |       | Y     | W        |        |       |
-|VTM Koken                 |       | Y     |          |        |       |
+|VTM                       |       | L V Y | L   W    | L      | L V   |
+|VTM Nieuws                |       |     Y |     W    |        |       |
+|VTM Koken                 |       |     Y |          |        |       |
 |Q2                        |       | L V Y | L        | L      | L V   |
 |CAZ                       |       | L V   |          | L      | L V   |
 |Vitaya                    |       | L V Y |          | L      | L V   |
 |VTM KIDS                  |       | L V Y |          | L      | L V   |
 |VTM KIDS Jr               |       | L V   |          | L      | L V   |
 |Q-music                   |       | L V Y |          | L      | L V   |
-|Vier                      |       |       | W        | L      | L V   |
-|Vijf                      |       |       | W        | L      | L V   |
-|Zes                       |       |       | W        | L      | L V   |
+|Vier                      |       |       |     W    | L      | L V   |
+|Vijf                      |       |       |     W    | L      | L V   |
+|Zes                       |       |       |     W    | L      | L V   |
 |                          |       |       |          |        |       |
 |**Channels**              |       |       |          |**Yelo**|       |
 |dekamer.be                |       |       |          |        |       |
