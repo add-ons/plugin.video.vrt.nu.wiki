@@ -53,17 +53,17 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 
 ### TV
 
-|**Legende**           |**Beschrijving**|**Kwaliteit**          |**Info**            |
-|:---------------------|:---------------|-----------------------|--------------------|
-|**L**                 |Live TV         |                       |                    |
-|**V**                 |Video-On-Demand |                       |                    |
-|**W**                 |Website scraped |                       |*Lage kwaliteit*    |
-|**Y**                 |YouTube content |4K, 1080p, 720p, ...   |                    |
-|*VRT NU*              |Live TV + VOD   |720p (Live), 540p (VOD)|                    |
-|*VTM GO*              |Live TV + VOD   |4K, 1080p, 720p, 540p  |                    |
-|*Yelo*                |Live TV         |1080p, 720p of 540p    |*Telenet klanten*   |
-|*Regio TV*            |Live TV         |720p, 540p             |                    |
-|*Stievie* (Retrospect)|Live TV + VOD   |540p                   |*Betalend, 7 dagen* |
+|**Legende**           |**Beschrijving**|**Kwaliteit**          |**Info**             |
+|:---------------------|:---------------|-----------------------|---------------------|
+|**L**                 |Live TV         |                       |                     |
+|**V**                 |Video-On-Demand |                       |                     |
+|**W**                 |Website scraped |                       |*Vaak lage kwaliteit*|
+|**Y**                 |YouTube content |4K, 1080p, 720p, ...   |                     |
+|*VRT NU*              |Live TV + VOD   |720p (Live), 540p (VOD)|                     |
+|*VTM GO*              |Live TV + VOD   |4K, 1080p, 720p, 540p  |                     |
+|*Yelo*                |Live TV         |1080p, 720p of 540p    |*Telenet klanten*    |
+|*Regio TV*            |Live TV         |720p, 540p             |                     |
+|*Stievie* (Retrospect)|Live TV + VOD   |540p                   |*Betalend, 7 dagen*  |
 
 #### TV Zenders
 |Zenders                   |VRT NU |VTM GO |Retrospect|Yelo    |Stievie|
@@ -71,25 +71,25 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |Eén                       | L V Y |       | L V W    | L      | L V   |
 |Canvas                    | L V Y |       | L V      | L      | L V   |
 |Ketnet                    | L V Y |       | L V W    | L      | L V   |
-|Ketnet Junior             | L V Y |       | V        |        |       |
+|Ketnet Junior             | L V Y |       |   V      |        |       |
 |Sporza                    | L V Y |       | L        |        |       |
 |Radio 1                   | L V Y |       |          |        |       |
 |Radio 2                   | L V Y |       |          |        |       |
 |Klara                     | L V Y |       |          |        |       |
 |StuBru                    | L V Y |       | L V      |        |       |
 |MNM                       | L V Y |       | L V      |        |       |
-|VTM                       |       | L V Y | L W      | L      | L V   |
-|VTM Nieuws                |       | Y     | W        |        |       |
-|VTM Koken                 |       | Y     |          |        |       |
+|VTM                       |       | L V Y | L   W    | L      | L V   |
+|VTM Nieuws                |       |     Y |     W    |        |       |
+|VTM Koken                 |       |     Y |          |        |       |
 |Q2                        |       | L V Y | L        | L      | L V   |
 |CAZ                       |       | L V   |          | L      | L V   |
 |Vitaya                    |       | L V Y |          | L      | L V   |
 |VTM KIDS                  |       | L V Y |          | L      | L V   |
 |VTM KIDS Jr               |       | L V   |          | L      | L V   |
 |Q-music                   |       | L V Y |          | L      | L V   |
-|Vier                      |       |       | W        | L      | L V   |
-|Vijf                      |       |       | W        | L      | L V   |
-|Zes                       |       |       | W        | L      | L V   |
+|Vier                      |       |       |     W    | L      | L V   |
+|Vijf                      |       |       |     W    | L      | L V   |
+|Zes                       |       |       |     W    | L      | L V   |
 |                          |       |       |          |        |       |
 |**Zenders**               |       |       |          |**Yelo**|       |
 |dekamer.be                |       |       |          |        |       |
