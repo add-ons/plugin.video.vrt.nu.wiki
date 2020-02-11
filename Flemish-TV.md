@@ -56,7 +56,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |:---------------------|:---------------|-----------------------|--------------------|
 |**L**                 |Live TV         |                       |                    |
 |**V**                 |Video-On-Demand |                       |                    |
-|**W**                 |Website scraped |                       |*Low quality*       |
+|**W**                 |Website scraped |                       |*Often low quality* |
 |**Y**                 |YouTube content |4K, 1080p, 720p, ...   |                    |
 |*VRT NU*              |Live TV + VOD   |720p (Live), 540p (VOD)|                    |
 |*VTM GO*              |Live TV + VOD   |4K, 1080p, 720p, 540p  |                    |
