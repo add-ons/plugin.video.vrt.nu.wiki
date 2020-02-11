@@ -74,8 +74,8 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |Ketnet Junior             | L V Y |       | V        |        |       |
 |Sporza                    | L V Y |       | L        |        |       |
 |Radio 1                   | L V Y |       |          |        |       |
-|Radio 2                   | V Y   |       |          |        |       |
-|Klara                     | V Y   |       |          |        |       |
+|Radio 2                   | L V Y |       |          |        |       |
+|Klara                     | L V Y |       |          |        |       |
 |StuBru                    | L V Y |       | L V      |        |       |
 |MNM                       | L V Y |       | L V      |        |       |
 |VTM                       |       | L V Y | L W      | L      | L V   |
