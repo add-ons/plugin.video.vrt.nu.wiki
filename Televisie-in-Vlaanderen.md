@@ -104,7 +104,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |Focus TV (West-Vlaanderen)|       |       | L        |        |       |
 |RingTV (Vlaamse rand)     |       |       |          |        |       |
 |ROB TV (Brabant)          |       |       | L        |        |       |
-|RTV                       |       |       |          |        |       |
+|RTV (Kempen)              |       |       |          |        |       |
 |TVL (Limburg)             |       |       | L        |        |       |
 |TV Oost (Oost-Vlaanderen) |       |       | L        |        |       |
 |WTV (West-Vlaanderen)     |       |       | L        |        |       |
