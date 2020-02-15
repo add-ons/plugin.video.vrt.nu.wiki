@@ -102,7 +102,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |AVS (Gent)                |       |       |          |        |       |
 |BRUZZ (Brussel)           |       |       | L        |        |       |
 |Focus TV (West-Vlaanderen)|       |       | L        |        |       |
-|RingTV                    |       |       |          |        |       |
+|RingTV (Vlaamse rand)     |       |       |          |        |       |
 |ROB TV (Brabant)          |       |       | L        |        |       |
 |RTV                       |       |       |          |        |       |
 |TVL (Limburg)             |       |       | L        |        |       |
