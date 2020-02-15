@@ -40,6 +40,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat +70 Vlaamse en internationale live kanalen via een Telenet TV abonnement*
 - [Regio TV](https://github.com/dagwieers/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, XITE en regionale zenders (enkel live)*
+- [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *bevat Vlaamse series*
 
 ### Radio
 - [VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki) -- *bevat alle VRT radio stations* 
