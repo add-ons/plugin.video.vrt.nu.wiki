@@ -38,9 +38,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- *includes VTM, Q2, CAZ, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *includes Eén, Canvas, Ketnet, VTM, Q2, Vier, Vijf, Zes, VRT NU and Stievie*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *includes Flemish and international channels for Telenet Digital TV subscribers (Live TV only)*
-- [Regio TV](https://github.com/dagwieers/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
+- [Regio TV](https://github.com/dagwieers/plugin.video.regiotv) -- *includes Flemish regional channels (Live TV only)*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *includes VRT, Evenaar, XITE and regional channels (Live TV only)*
-- [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *bevat Vlaamse series*
+- [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *includes Flemish TV shows*
 
 ### Radio
 - [VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki) -- *includes all VRT radio stations* 
