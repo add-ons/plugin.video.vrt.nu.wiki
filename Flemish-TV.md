@@ -101,9 +101,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |AVS (Gent)                |       |       |          |        |       |
 |BRUZZ (Brussel)           |       |       | L        |        |       |
 |Focus TV (West-Vlaanderen)|       |       | L        |        |       |
-|RingTV                    |       |       |          |        |       |
+|RingTV (Vlaamse rand)     |       |       |          |        |       |
 |ROB TV (Brabant)          |       |       | L        |        |       |
-|RTV                       |       |       |          |        |       |
+|RTV (Kempen)              |       |       |          |        |       |
 |TVL (Limburg)             |       |       | L        |        |       |
 |TV Oost (Oost-Vlaanderen) |       |       | L        |        |       |
 |WTV (West-Vlaanderen)     |       |       | L        |        |       |
