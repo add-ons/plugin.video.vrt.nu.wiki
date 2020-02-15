@@ -40,6 +40,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *includes Flemish and international channels for Telenet Digital TV subscribers (Live TV only)*
 - [Regio TV](https://github.com/dagwieers/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *includes VRT, Evenaar, XITE and regional channels (Live TV only)*
+- [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *bevat Vlaamse series*
 
 ### Radio
 - [VRT Radio](https://github.com/dagwieers/plugin.audio.vrt.radio/wiki) -- *includes all VRT radio stations* 
