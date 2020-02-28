@@ -42,7 +42,7 @@ And because of this add-ons have to add this information to the plot.
 
 - For Video-on-Demand listitems we lack properties for
   - Broadcast date/time vs Added date/time (when it was broadcasted, and when it became available, often the same)
-  - Availability / Due-by information (to indicate when content will be removed)
+  - Availability / Disposal (due-by) information (to indicate when content will be removed)
   - Geo-blocked (to indicate which content may not work outside of Europe / country)
   - Channel name (or brand name) this content is associated with
   - Support for custom ids internal to content provider (id, publicationid, videoid, whatsonid)
@@ -59,6 +59,8 @@ Currently we have to reuse other InfoLabels, or abuse the plot or ListItem label
 - we add channel information in the "studio" infolabel
 - we add a ° marker to the label to indicate when a tvshow/episode is being followed
 - we add short EPG information to the plot of Live TV channels
+
+But this doesn't make it possible to e.g. sort by availability date, or disposal date.
 
 But we also need to integrate with existing context menus for "Mark as watched" and "Mark as unwatched", or "Reset resume position". [xbmc#17372](https://github.com/xbmc/xbmc/issues/17372)
 
