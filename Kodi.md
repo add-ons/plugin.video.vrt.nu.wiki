@@ -60,7 +60,7 @@ Currently we have to reuse other InfoLabels, or abuse the plot or ListItem label
 - we add a ° marker to the label to indicate when a tvshow/episode is being followed
 - we add short EPG information to the plot of Live TV channels
 
-But we also need to integrate with existing context menus for "Mark as watched" and "Mark as unwatched", or "Reset resume position".
+But we also need to integrate with existing context menus for "Mark as watched" and "Mark as unwatched", or "Reset resume position". [xbmc#17372](https://github.com/xbmc/xbmc/issues/17372)
 
 
 ### Add-on API
