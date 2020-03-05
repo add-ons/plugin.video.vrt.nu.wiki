@@ -68,9 +68,9 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 #### TV Channels
 |Channels                  |VRT NU |VTM GO |Retrospect|Yelo    |Stievie|
 |:-------------------------|:-----:|:-----:|:--------:|:------:|:-----:|
-|Eén                       | L V Y |       | L V W    | L      | L V   |
-|Canvas                    | L V Y |       | L V      | L      | L V   |
-|Ketnet                    | L V Y |       | L V W    | L      | L V   |
+|Eén                       | L V Y |       | L V W    | L      | L     |
+|Canvas                    | L V Y |       | L V      | L      | L     |
+|Ketnet                    | L V Y |       | L V W    | L      | L     |
 |Ketnet Junior             | L V Y |       |   V      |        |       |
 |Sporza                    | L V Y |       | L        |        |       |
 |Radio 1                   | L V Y |       |          |        |       |
@@ -78,18 +78,19 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Klara                     | L V Y |       |          |        |       |
 |StuBru                    | L V Y |       | L V      |        |       |
 |MNM                       | L V Y |       | L V      |        |       |
-|VTM                       |       | L V Y | L   W    | L      | L V   |
+|VTM                       |       | L V Y | L   W    | L      | L     |
 |VTM Nieuws                |       |     Y |     W    |        |       |
 |VTM Koken                 |       |     Y |          |        |       |
-|Q2                        |       | L V Y | L        | L      | L V   |
-|CAZ                       |       | L V   |          | L      | L V   |
-|Vitaya                    |       | L V Y |          | L      | L V   |
-|VTM KIDS                  |       | L V Y |          | L      | L V   |
-|VTM KIDS Jr               |       | L V   |          | L      | L V   |
-|Q-music                   |       | L V Y |          | L      | L V   |
-|Vier                      |       |       |   V      | L      | L V   |
-|Vijf                      |       |       |   V      | L      | L V   |
-|Zes                       |       |       |   V      | L      | L V   |
+|Q2                        |       | L V Y |          | L      | L     |
+|CAZ                       |       | L V   |          | L      | L     |
+|CAZ2                      |       | L V   |          | L      | L     |
+|Vitaya                    |       | L V Y |          | L      | L     |
+|VTM KIDS                  |       | L V Y |          | L      | L     |
+|VTM KIDS Jr               |       | L V   |          | L      | L     |
+|Q-music                   |       | L V Y |          | L      | L     |
+|Vier                      |       |       |   V      | L      | L     |
+|Vijf                      |       |       |   V      | L      | L     |
+|Zes                       |       |       |   V      | L      | L     |
 |                          |       |       |          |        |       |
 |**Channels**              |       |       |          |**Yelo**|       |
 |dekamer.be                |       |       |          |        |       |
@@ -109,11 +110,11 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |WTV (West-Vlaanderen)     |       |       | L        |        |       |
 |                          |       |       |          |        |       |
 |**Channels**              |       |       |          |**Yelo**|**Stievie**|
-|Discovery VL              |       |       |          | L      | L V   |
-|Eurosport                 |       |       |          |        | L V   |
-|National Geographic       |       |       |          |        | L V   |
-|Nat. Geo. WILD            |       |       |          |        | L V   |
-|TLC                       |       |       |          |        | L V   |
+|Discovery VL              |       |       |          | L      | L     |
+|Eurosport                 |       |       |          |        | L     |
+|National Geographic       |       |       |          |        | L     |
+|Nat. Geo. WILD            |       |       |          |        | L     |
+|TLC                       |       |       |          |        | L     |
 |Baby TV                   |       |       |          | L      |       |
 |Disney VL                 |       |       |          | L      |       |
 |DOBBIT TV                 |       |       |          | L      |       |
