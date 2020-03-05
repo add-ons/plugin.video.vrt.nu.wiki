@@ -3,7 +3,7 @@
 [![Codecov status](https://img.shields.io/codecov/c/github/pietje666/plugin.video.vrt.nu/master)](https://codecov.io/gh/pietje666/plugin.video.vrt.nu/branch/master)
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-yellow.svg)](https://opensource.org/licenses/GPL-3.0)
 [![Contributors](https://img.shields.io/github/contributors/pietje666/plugin.video.vrt.nu.svg)](https://github.com/pietje666/plugin.video.vrt.nu/graphs/contributors)
-[![Python](https://img.shields.io/badge/python-2.7+|+3.8-blue?logo=python)](https://kodi.tv/article/attention-addon-developers-migration-python-3)
+[![Python](https://img.shields.io/badge/python-2.7+%7C+3.8-blue?logo=python)](https://kodi.tv/article/attention-addon-developers-migration-python-3)
 [![Donate!](https://img.shields.io/static/v1.svg?label=&message=Donate!&color=lightgrey&logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6C58R2PNAWTNW&source=url)
 
 # VRT NU Kodi Add-on
