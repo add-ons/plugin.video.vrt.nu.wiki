@@ -11,14 +11,14 @@ On a typical Windows system this path would be:
 Add the statements below to this *autoexec.py* file.
 ```python
 import xbmc
-xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu)')
+xbmc.executebuiltin('RunAddon(plugin.video.vrt.nu)')
 ```
 
 ## Starting within a menu
 You can also go directly inside one of the menus, by specifying an action:
 ```python
 import xbmc
-xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
+xbmc.executebuiltin('RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
 
 ## Start playing live TV
