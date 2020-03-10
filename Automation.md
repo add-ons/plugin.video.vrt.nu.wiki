@@ -21,6 +21,13 @@ import xbmc
 xbmc.executebuiltin('XBMC.RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
 
+## Start playing live TV
+If you would rather like to start playing a specific Live TV stream, you can use:
+```python
+import xbmc
+xbmc.executebuiltin('PlayMedia(plugin://plugin.video.vrt.nu/play/id/vualto_een_geo)')
+```
+
 ## Jumping to a specific menu (JSON-RPC)
 If you like to jump to a specific menu remotely, you can use JSON-RPC for running a menu. There are two calls that can be used for this, **Addons.ExecuteAddon** or **GUI.ActivateWindow**.
 
