@@ -48,9 +48,6 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat nationale en regionale radio stations*
 - [Radio](https://kodi.tv/addon/music-add-ons-plugins/radio) -- *bevat lokale, national en internationale radio stations*
 
-### Events
-- [FOSDEM Videos](https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos) -- *bevat videos van alle presentaties op FOSDEM*
-
 ## Support matrix
 
 ### TV
