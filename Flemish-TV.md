@@ -48,9 +48,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *includes national and regional radio stations*
 - [Radio](https://kodi.tv/addon/music-add-ons-plugins/radio) -- *includes local, national and international radio stations*
 
-### Events
-- [FOSDEM Videos](https://kodi.tv/addon/plugins-video-add-ons/fosdem-videos)
-
 ## Support matrix
 ### TV
 
