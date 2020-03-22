@@ -86,6 +86,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |VTM Koken        |       |     Y |                 |          |        |       |
 |Q2               |       | L V Y |                 |          | L      | L     |
 |CAZ              |       | L V   |                 |          | L      | L     |
+|CAZ2             |       | L V   |                 |          | L      | L     |
 |Vitaya           |       | L V Y |                 |          | L      | L     |
 |VTM KIDS         |       | L V Y |                 |          | L      | L     |
 |VTM KIDS Jr      |       | L V   |                 |          | L      | L     |
