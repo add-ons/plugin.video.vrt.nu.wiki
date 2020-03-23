@@ -88,9 +88,9 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |VTM KIDS         |       | L V Y |                 |          | L      | L     |
 |VTM KIDS Jr      |       | L V   |                 |          | L      | L     |
 |Q-music          |       | L V Y |                 |          | L      | L     |
-|Vier             |       |       |     W           |     W    | L      | L     |
-|Vijf             |       |       |     W           |     W    | L      | L     |
-|Zes              |       |       |     W           |     W    | L      | L     |
+|Vier             |       |       |   W Y           |     W    | L      | L     |
+|Vijf             |       |       |   W Y           |     W    | L      | L     |
+|Zes              |       |       |   W Y           |     W    | L      | L     |
 |                 |       |       |                 |          |        |       |
 |**Zenders**      |       |       |                 |          |**Yelo**|       |
 |dekamer.be       |       |       |                 |          |        |       |
