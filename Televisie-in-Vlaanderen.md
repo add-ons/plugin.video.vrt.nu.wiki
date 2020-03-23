@@ -90,7 +90,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |Q-music          |       | L V Y |                 |          | L      | L     |
 |Vier             |       |       |   W Y           |     W    | L      | L     |
 |Vijf             |       |       |   W Y           |     W    | L      | L     |
-|Zes              |       |       |   W Y           |     W    | L      | L     |
+|Zes              |       |       |   W             |     W    | L      | L     |
 |                 |       |       |                 |          |        |       |
 |**Zenders**      |       |       |                 |          |**Yelo**|       |
 |dekamer.be       |       |       |                 |          |        |       |
