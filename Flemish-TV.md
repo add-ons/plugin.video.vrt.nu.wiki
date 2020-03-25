@@ -34,7 +34,7 @@
 A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 
 ### TV
-- [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu/wiki) -- *includes Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru and MNM*
+- [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu/wiki) -- *includes Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru and MNM*
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *includes VTM, CAZ, CAZ2, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Vier/Vijf/Zes](https://github.com/add-ons/plugin.video.viervijfzes) -- *includes Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *includes Flemish regional channels (Live TV only)*
