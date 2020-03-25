@@ -34,7 +34,7 @@
 Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te ontvangen via Kodi.
 
 ### TV
-- [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru en MNM*
+- [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru en MNM*
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, CAZ2, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
 - [Vier/Vijf/Zes](https://github.com/add-ons/plugin.video.viervijfzes) -- *bevat Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
