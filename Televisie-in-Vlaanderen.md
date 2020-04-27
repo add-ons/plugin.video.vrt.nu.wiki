@@ -1,3 +1,5 @@
+We hebben nu ook [een Kodi Vlaanderen Facebook group](https://www.facebook.com/groups/kodivlaanderen/).
+
 ## Hoe kijk je (gratis) naar de Vlaamse televisie?
 <details>
   <summary>Er zijn een paar mogelijkheden, klik hier...</summary>
