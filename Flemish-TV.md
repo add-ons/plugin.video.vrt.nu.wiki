@@ -1,3 +1,5 @@
+We now also have [a Kodi Vlaanderen Facebook group](https://www.facebook.com/groups/kodivlaanderen/).
+
 ## How to get free TV and Radio in Flanders ?
 <details>
   <summary>There are a few options to do this, click here...</summary>
