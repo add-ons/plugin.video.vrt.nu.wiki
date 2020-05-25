@@ -87,7 +87,6 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |CAZ2             |       | L V   |             |          | L      | L     |
 |Vitaya           |       | L V Y |             |          | L      | L     |
 |VTM KIDS         |       | L V Y |             |          | L      | L     |
-|VTM KIDS Jr      |       | L V   |             |          | L      | L     |
 |Q-music          |       | L V Y |             |          | L      | L     |
 |Vier             |       |       |   W Y       |     W    | L      | L     |
 |Vijf             |       |       |   W Y       |     W    | L      | L     |
