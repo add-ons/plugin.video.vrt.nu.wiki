@@ -1,0 +1,1 @@
+*The English translation is available at [[HD quality]].*
