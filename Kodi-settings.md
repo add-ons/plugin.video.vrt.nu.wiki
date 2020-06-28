@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Kodi instellingen]].*
+
 # Kodi settings that influence VRT NU
 Various Kodi settings affect how the VRT NU add-on behaves.
 
