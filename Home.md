@@ -8,28 +8,39 @@
 
 # VRT NU Kodi Add-on
 Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
+
 **Dit project wordt niet onderschreven door VRT.**
 
-This is the collaborative space for the VRT NU Kodi Add-on.
-**This project is not endorsed by VRT.**
-
-## User Documentation
-- [[Automation]]
-- [[Bandwidth]]
-- [[Credentials]]
+## Gebruikshandleiding
+- [[Automatisatie]]
+  ([[en|Automation]])
+- [[Bandbreedte]]
+  ([[en|Bandwidth]])
+- [[Inloggegevens]]
+  ([[en|Credentials]])
 - [[DRM]]
+  ([[en|DRM.en]])
 - [[Geo-blocked]]
-- [[HD quality]]
-- [[Installing]]
-- [[Kodi settings]]
-- [[Parental control]]
+  ([[en|Geo-blocked.en]])
+- [[HD kwaliteit]]
+  ([[en|HD quality]])
+- [[Installeren]]
+  ([[en|Installing]])
+- [[Kodi instellingen]]
+  ([[en|Kodi settings]])
+- [[Ouderlijk toezicht]]
+  ([[en|Parental control]])
 - [[Proxy]]
-- [[Troubleshooting]]
-- [[Updating]]
+  ([[en|Proxy.en]])
+- [[Foutopsporing]]
+  ([[en|Troubleshooting]])
+- [[Updaten]]
+  ([[en|Updating]])
 
-## More Flemish channels
+## Meer info
 - **[[Televisie in Vlaanderen]]**
-- [[Flemish TV]]
+  ([[en|Flemish TV]])
+- [VRT Radio add-on](https://github.com/add-ons/plugin.audio.vrt.radio/wiki)
 
 ## Development
 - [[Ideas]]
