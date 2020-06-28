@@ -1,1 +1,0 @@
-*The English translation is available at [[Geo-blocked.en]].*
