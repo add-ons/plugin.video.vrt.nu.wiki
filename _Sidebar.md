@@ -19,7 +19,7 @@
   ([[en|Kodi settings]])
 - [[Ouderlijk toezicht]]
   ([[en|Parental control]])
-- [[Proxy gebruik]]
+- [[Proxygebruik]]
   ([[en|Proxy usage]])
 - [[Updaten]]
   ([[en|Updating]])
