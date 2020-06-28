@@ -1,1 +1,1 @@
-*Feel free to add to or improve this Wiki space. Questions can be asked by [opening an issue](https://github.com/pietje666/plugin.video.vrt.nu/issues/new?template=propose_feature.md).*
+*Als u zaken ziet in onze gebruikshandleiding die kunnen verbeterd worden, ga gerust uw gang. Vragen kunnen via [opening an issue](https://github.com/pietje666/plugin.video.vrt.nu/issues/new?template=propose_feature.md).*
