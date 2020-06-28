@@ -7,8 +7,8 @@
   ([[en|Credentials]])
 - [[DRM]]
   ([[en|DRM.en]])
-- [[Geo-blocked]]
-  ([[en|Geo-blocked.en]])
+- [[Geo-geblokkeerde inhoud]]
+  ([[en|Geo-blocked content]])
 - [[HD kwaliteit]]
   ([[en|HD quality]])
 - [[Installeren]]
