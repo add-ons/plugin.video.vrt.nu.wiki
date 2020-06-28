@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Geo-geblokkeerd]].*
+
 # Geo-blocked content and Roaming
 Some VRT NU content is accessible worldwide, but most content is geo-blocked (geographically blocked) to Belgium. However, if you [[register on the VRT NU website|Credentials]] using a Belgium phone number and use these credentials in the VRT NU Kodi add-on you can access *Geo-blocked* content anywhere from within Europe, just as you would from the VRT NU website.
 
