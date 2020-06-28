@@ -23,4 +23,4 @@ Deze add-on werkt momenteel enkel met de eerst methode (gebruikersnaam en wachtw
 Je zal een e-mail ontvangen die toelaat om een wachtwoord in te stellen. Gebruik dit wachtwoord bij het invullen van de Add-on instellingen als het gevraagd wordt.
 
 ## Bijkomende informatie
-- [[Geo-blocked inhoud]]
+- [[Geo-geblokkeerde inhoud]]
