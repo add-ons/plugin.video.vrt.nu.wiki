@@ -1,1 +1,19 @@
 *The English translation is available at [[DRM]].*
+
+# Hoe afspelen met DRM activeren in de VRT NU add-on
+*Beschikbaar vanaf v1.5.0*
+
+**Dit werkt normaal out-of-the-box op Kodi v17 (Krypton) en Kodi v18 (Leia).**
+
+Sommige streams op VRT NU zijn DRM-beschermd, inclusief de 720p live tv streams.
+
+## Mechanisme
+De VRT NU add-on gebruikt de **script.module.inputstreamhelper** plugin voor het afspelen van DRM-beschermde streams. Deze plugin wordt automatisch geïnstalleerd bij het installeren van de VRT NU add-on. Van zodra een DRM-beschermde stream wordt afgespeeld, zal er gevraagd worden om de noodzakelijke Widevine CDM library af te halen, uit te pakken en te installeren. Van zodra dit is gebeurd, zal de stream automatisch beginnen afspelen.
+
+Af en toe zal deze plugin ook controleren of je de laatste versie hebt, en vragen om de versie bij te werken indien nodig.
+
+## Activeren van 720p HD kwaliteit live tv streams
+Zie [[HD kwaliteit]] voor instructies om 720p HD kwaliteit te activeren.
+
+## Bijkomende informatie
+- [The script.module.inputstreamhelper project](https://github.com/emilsvennesson/script.module.inputstreamhelper)
