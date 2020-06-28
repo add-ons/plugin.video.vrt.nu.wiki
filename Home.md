@@ -32,7 +32,7 @@ Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
   ([[en|Kodi settings]])
 - [[Ouderlijk toezicht]]
   ([[en|Parental control]])
-- [[Proxy gebruik]]
+- [[Proxygebruik]]
   ([[en|Proxy usage]])
 - [[Updaten]]
   ([[en|Updating]])
