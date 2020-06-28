@@ -1,4 +1,4 @@
-*De Nederlandse vertaling is beschikbaar via [[Proxy gebruik]].*
+*De Nederlandse vertaling is beschikbaar via [[Proxygebruik]].*
 
 # Proxy support
 *Included in v1.7.0*
