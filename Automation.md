@@ -1,4 +1,4 @@
-*De Nederlandse vertaling is beschikbaar op [[Automatisatie]].*
+*De Nederlandse vertaling is beschikbaar via [[Automatisatie]].*
 
 ## Starting the VRT NU add-on on Kodi startup
 You can make Kodi perform actions on startup by creating an *autoexec.py* file in your Kodi userdata directory.
