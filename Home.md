@@ -7,10 +7,11 @@
 [![Donate!](https://img.shields.io/static/v1.svg?label=&message=Donate!&color=lightgrey&logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6C58R2PNAWTNW&source=url)
 
 # VRT NU Kodi Add-on
+Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
+**Dit project wordt niet onderschreven door VRT.**
+
 This is the collaborative space for the VRT NU Kodi Add-on.
 **This project is not endorsed by VRT.**
-
-*If you are looking for VRT radio support, please look at: **[plugin.audio.vrt.radio](https://github.com/add-ons/plugin.audio.vrt.radio/wiki)***
 
 ## User Documentation
 - [[Automation]]
