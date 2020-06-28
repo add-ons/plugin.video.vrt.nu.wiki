@@ -7,7 +7,7 @@
   ([[en|Credentials]])
 - [[DRM]]
   ([[en|DRM.en]])
-- [[Geo-geblokkeerd]
+- [[Geo-geblokkeerd]]
   ([[en|Geo-blocked]])
 - [[HD kwaliteit]]
   ([[en|HD quality]])
