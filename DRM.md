@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Digitaal rechtenbeheer]].*
+
 # How to enable DRM playback on VRT NU addon
 *Included in v1.5.0*
 
