@@ -1,19 +1,19 @@
-**Gebruikshandleiding / User Documentation**
-- [[Automatisatie]] / [[Automation]]
-- [[Bandbreedte]] / [[Bandwidth]]
-- [[Inloggegevens]] / [[Credentials]]
-- [[DRM]] / [[DRM.en]]
-- [[Geo-blocked]] / [[Geo-blocked.en]]
-- [[HD kwaliteit]] / [[HD quality]]
-- [[Installeren]] / [[Installing]]
-- [[Kodi instellingen]] / [[Kodi settings]]
-- [[Ouderlijk toezicht]] / [[Parental control]]
-- [[Proxy]] / [[Proxy.en]]
-- [[Foutopsporing]] / [[Troubleshooting]]
-- [[Updaten]] / [[Updating]]
+**Gebruikshandleiding**
+- [[Automatisatie]]
+- [[Bandbreedte]]
+- [[Inloggegevens]]
+- [[DRM]]
+- [[Geo-blocked]]
+- [[HD kwaliteit]]
+- [[Installeren]]
+- [[Kodi instellingen]]
+- [[Ouderlijk toezicht]]
+- [[Proxy]]
+- [[Foutopsporing]]
+- [[Updaten]]
 
 **Meer info / More info**
-- **[[Televisie in Vlaanderen]]** / [[Flemish TV]]
+- **[[Televisie in Vlaanderen]]**
 - [VRT NU Facebook](https://www.facebook.com/kodivrtnu/)
 - [Kodi Vlaanderen](https://www.facebook.com/groups/kodivlaanderen/)
 - [Kodi add-ons](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)
