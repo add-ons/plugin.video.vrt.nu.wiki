@@ -32,7 +32,7 @@ Je kan dit doen vanaf de GitHub project pagina via de **Clone or download** knop
 Dan kopieer je het ZIP bestand naar je Kodi systeem en installeer je het handmatig:
 
 
-> **Installeren** » **Add-ons** » **Installeren via een zip bestand**
+> **Instellingen** » **Add-ons** » **Installeren via een zip bestand**
 
 en dan selecteer je het ZIP bestand dat je net hebt afgehaald.
 
