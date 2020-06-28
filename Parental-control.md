@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Ouderlijk toezicht]].*
+
 # Parental Control
 *This is a work in progress*
 
