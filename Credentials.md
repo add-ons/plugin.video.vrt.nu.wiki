@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Inloggegevens]].*
+
 # Credentials for logging in to VRT NU
 The VRT NU platform requires users to sign in before gaining access to video-on-demand content. Users can sign in with a user name and password, or sign in with their Google, or Facebook account.
 
