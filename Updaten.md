@@ -19,7 +19,7 @@ Als je dit doet dan zal de Add-on depot dat het VRT NU add-on aanbiedt worden bi
 ## Handmatig bijwerken
 
 ### Een andere versie installeren
-Als een nieuwere versie nog niet beschikbaar is in het Kodi Add-on depot, of je wil naar een oudere versie terugkeren, dan kan je een andere versie downloaden als ZIP bestand vanaf de [GitHub releases pagina](https://github.com/pietje666/plugin.video.vrt.nu/releases), deze kopiëren naar je Kodi systeem en handmatig installeren:
+Als een nieuwere versie nog niet beschikbaar is in het Kodi Add-on depot, of je wil naar een oudere versie terugkeren, dan kan je een andere versie downloaden als ZIP bestand vanaf de [GitHub releases pagina](https://github.com/add-ons/plugin.video.vrt.nu/releases), deze kopiëren naar je Kodi systeem en handmatig installeren:
 
 > **Instellingen** » **Add-ons** » **Installeren via een zip bestand**
 
@@ -27,7 +27,7 @@ en dan selecteer je het ZIP bestand dat je net hebt afgehaald.
 
 ### De laatste ontwikkelversie installeren (master branch)
 Veruit de eenvoudigste manier om de laatste en beste code te testen is door de ZIP versie van de master branch af te halen.
-Je kan dit doen vanaf de GitHub project pagina via de **Clone or download** knop en te klikken op [Download ZIP](https://github.com/pietje666/plugin.video.vrt.nu/archive/master.zip).
+Je kan dit doen vanaf de GitHub project pagina via de **Clone or download** knop en te klikken op [Download ZIP](https://github.com/add-ons/plugin.video.vrt.nu/archive/master.zip).
 
 Dan kopieer je het ZIP bestand naar je Kodi systeem en installeer je het handmatig:
 
@@ -41,6 +41,6 @@ en dan selecteer je het ZIP bestand dat je net hebt afgehaald.
 Zie [[Testing]] om een ZIP bestand te maken van een branch naar keuze om de VRT NU add-on te test, wijzigen of verbeteren.
 
 ## Bijkomende informatie
-- [VRT NU add-on releases](https://github.com/pietje666/plugin.video.vrt.nu/releases)
+- [VRT NU add-on releases](https://github.com/add-ons/plugin.video.vrt.nu/releases)
 - [Kodi repo-plugins requests](https://github.com/xbmc/repo-plugins/pulls)
 - [Kodi add-on depot](https://mirrors.kodi.tv/addons/)
