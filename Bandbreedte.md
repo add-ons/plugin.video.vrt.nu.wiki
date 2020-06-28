@@ -11,7 +11,7 @@ Je kan je bandbreedte beperken in Kodi globaal, dit kan via de volgende Kodi ins
 
 > **Instellingen** » **Systeem** » **Internettoegang** » **Bandbreedte internetverbinding beperken**
 
-*OPGELET: Niet alle add-ons houden zich aan de globale Kodi instellingen, maar de VRT NU add-on doet dit wél.*
+***OPGELET**: Niet alle add-ons houden zich aan de globale Kodi instellingen, maar de VRT NU add-on doet dit wél.*
 
 
 ## Instellen van een lagere bandbreedte in de VRT NU add-on
