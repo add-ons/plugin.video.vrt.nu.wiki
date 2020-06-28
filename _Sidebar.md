@@ -27,6 +27,7 @@
 **Meer info**
 - **[[Televisie in Vlaanderen]]**
   ([[en|Flemish TV]])
+- [VRT Radio add-on](https://github.com/add-ons/plugin.audio.vrt.radio/wiki)
 - [VRT NU Facebook](https://www.facebook.com/kodivrtnu/)
 - [Kodi Vlaanderen](https://www.facebook.com/groups/kodivlaanderen/)
 - [Kodi add-ons](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0)
