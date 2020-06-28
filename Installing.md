@@ -1,4 +1,4 @@
-De Nederlandse vertaling is beschikbaar via [[Installeren]].
+*De Nederlandse vertaling is beschikbaar via [[Installeren]].*
 
 # Installing the VRT NU Kodi add-on
 
