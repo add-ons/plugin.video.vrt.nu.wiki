@@ -11,7 +11,7 @@ You can limit the bandwidth for Kodi globally, this is done from the Kodi settin
 
 > **Settings** » **System** » **Internet access** » **Internet connection bandwidth limitation**
 
-*Beware that not all add-ons adhere to this global Kodi setting, however the VRT NU add-on does.*
+***BEWARE**: Not all add-ons adhere to this global Kodi setting, however the VRT NU add-on does.*
 
 
 ## Setting a lower bandwidth for the add-on
