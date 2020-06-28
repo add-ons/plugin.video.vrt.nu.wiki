@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Updaten]].*
+
 # Updating your VRT NU add-on
 
 **This ought to work out-of-the-box.**
