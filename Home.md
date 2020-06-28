@@ -20,8 +20,8 @@ Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
   ([[en|Credentials]])
 - [[DRM]]
   ([[en|DRM.en]])
-- [[Geo-blocked]]
-  ([[en|Geo-blocked.en]])
+- [[Geo-geblokkeerd]]
+  ([[en|Geo-blocked]])
 - [[HD kwaliteit]]
   ([[en|HD quality]])
 - [[Installeren]]
