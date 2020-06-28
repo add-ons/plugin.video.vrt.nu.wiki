@@ -3,24 +3,24 @@
   ([[en|Automation]])
 - [[Bandbreedte]]
   ([[en|Bandwidth]])
-- [[Inloggegevens]]
-  ([[en|Credentials]])
-- [[DRM]]
-  ([[en|DRM.en]])
+- [[Digitaal rechtenbeheer]]
+  ([[en|DRM]])
+- [[Foutopsporing]]
+  ([[en|Troubleshooting]])
 - [[Geo-geblokkeerd]]
   ([[en|Geo-blocked]])
 - [[HD kwaliteit]]
   ([[en|HD quality]])
+- [[Inloggegevens]]
+  ([[en|Credentials]])
 - [[Installeren]]
   ([[en|Installing]])
 - [[Kodi instellingen]]
   ([[en|Kodi settings]])
 - [[Ouderlijk toezicht]]
   ([[en|Parental control]])
-- [[Proxy]]
-  ([[en|Proxy.en]])
-- [[Foutopsporing]]
-  ([[en|Troubleshooting]])
+- [[Proxy gebruik]]
+  ([[en|Proxy usage]])
 - [[Updaten]]
   ([[en|Updating]])
 
