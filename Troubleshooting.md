@@ -1,3 +1,5 @@
+**De Nederlandse vertaling is beschikbaar via [[Foutopsporing]].
+
 # How to troubleshoot add-on issues
 If you encounter any issues with the plugin, we would like to know. But it helps if you can provide us with as much detailed information as possible.
 
