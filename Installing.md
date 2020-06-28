@@ -12,7 +12,7 @@ In Kodi, simply **Search add-ons** for `VRT`, and install the VRT NU add-on.
 > **Settings** » **Add-ons** » **Search** » **VRT**
 
 ## Installing from a ZIP file
-Alternatively, you can download a ZIP archive from the [GitHub releases](https://github.com/pietje666/plugin.video.vrt.nu/releases)
+Alternatively, you can download a ZIP archive from the [GitHub releases](https://github.com/add-ons/plugin.video.vrt.nu/releases)
 or the [Kodi plugin page](https://kodi.tv/addon/plugins-video-add-ons/vrt-nu-0) and install it directly in Kodi
 using the **Install from zip file** option.
 
