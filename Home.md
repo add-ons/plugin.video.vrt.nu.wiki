@@ -48,5 +48,4 @@ Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
 - [[Philosophy]]
 - [[Test plan]]
 - [[Testing]]
-- [[Translations]]
 - [[VRT NU API]]
