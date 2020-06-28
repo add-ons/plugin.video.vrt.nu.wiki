@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[Bandbreedte]].*
+
 # Bandwidth limitation
 *Included in v1.10.0*
 
