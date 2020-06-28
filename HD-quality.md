@@ -1,3 +1,5 @@
+*De Nederlandse vertaling is beschikbaar via [[HD kwaliteit]].*
+
 # How to enable 720p HD quality
 Unfortunately most content hosted by VRT NU is only provided in SD quality (max 540p).
 One exception are the Live TV streams, they are available in HD quality (max 720p).
