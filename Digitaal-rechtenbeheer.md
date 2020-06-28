@@ -3,7 +3,7 @@
 # Hoe afspelen met DRM activeren in de VRT NU add-on
 *Beschikbaar vanaf v1.5.0*
 
-**Dit werkt normaal out-of-the-box op Kodi v17 (Krypton) en Kodi v18 (Leia).**
+**Dit werkt normaal vanzelf op Kodi v17 (Krypton) en Kodi v18 (Leia).**
 
 Sommige streams op VRT NU zijn DRM-beschermd, inclusief de 720p live tv streams.
 
