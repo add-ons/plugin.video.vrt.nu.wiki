@@ -41,6 +41,6 @@ Als je enige [[bandbreedtebeperkingen|Bandbreedte]] hebt ingesteld in Kodi, dan 
 ## Activeer DRM ondersteuning
 Controleer dat [[DRM]] ingesteld staat als de stream DRM ondersteuning vereist.
 
-> **Instellingen - VRT NU** » **Afspelen** » **Gebruik Widevine DRM _(vereist voor beschermde videos)_**
+> **Instellingen - VRT NU** » **Afspelen** » **Gebruik Widevine DRM _(voor beveiligde video's)_**
 
 *Vanaf v1.10.0 is DRM niet langer vereist voor 720p HD kwaliteit met live streams, maar het is mogelijk dat in de toekomst DRM toch opnieuw tijdelijk of definitief nodig zal zijn.*
