@@ -53,7 +53,7 @@ De VRT NU add-on heeft een aantal opties om een probleem te beïnvloeden.
 ## Log niveau
 Als je een probleem opmerkt en je kan het reproduceren, dan helpt het om meer informatie in het logboek te krijgen. Bij het rapporteren van problemen verkiezen we **Foutopsporing**-niveau logging.
 
-> **Add-on instellingen** » **Expert** » **Log niveau**
+> **Instellingen - VRT NU** » **Expert** » **Log niveau**
 
 Hier is een lijst van log niveaus and wat ze inhouden.
 
@@ -67,4 +67,4 @@ Hier is een lijst van log niveaus and wat ze inhouden.
 ## Kodi instellingen
 Je krijgt ook meer context van Kodi door in de Kodi instellingen **Debug logging** te activeren:
 
-> **Instellingen** » **Systeem** » **Logboek** » **Activeer debug logging**
+> **Instellingen** » **Systeem** » **Registratie** » **Activeer foutregistratie**
