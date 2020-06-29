@@ -29,7 +29,7 @@ Issues met het afspelen van videos kunnen gerelateerd zijn aan verscheidene mech
 - **Token-gerelateerd** -- *Verschillende content gebruikt verschillende mechanismen voor authorisatie*
 - **Netwerk-gerelateerd** -- *Je netwerk of DNS kan configuratieproblemen of betrouwbaarheidsproblemen hebben*
 - **Bandbreedte-gerelateerd** -- *Je Internet bandbreedte of bandbreedtebeperking kan het juist afspelen beïnvloeden*
-- **Gebruik-gerelateerd** -- *Populariteit kan voor overbevraging zorgen van de VRT NU infrastructuur (bv. bij bepaalde evenementen)*
+- **Gebruik-gerelateerd** -- *Populariteit kan voor overbevraging van de VRT NU infrastructuur zorgen (bv. bij evenementen)*
 - **API-gerelateerd** -- *Veranderingen aan de VRT NU API kan het correct afspelen beïnvloeden*
 - **Cache-gerelateerd** -- *Om het gebruik te versnellen worden sommige handelingen gecached*
 - **Geo-gerelateerd** -- *Sommige videos kunnen niet afgespeeld worden buiten België of Europa*
