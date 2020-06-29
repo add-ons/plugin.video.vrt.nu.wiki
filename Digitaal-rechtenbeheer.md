@@ -1,6 +1,6 @@
 *The English translation is available at [[DRM]].*
 
-# Hoe afspelen met DRM activeren in de VRT NU add-on
+# Afspelen met DRM activeren in de VRT NU add-on
 *Beschikbaar vanaf v1.5.0*
 
 **Dit werkt normaal vanzelf op Kodi v17 (Krypton) en Kodi v18 (Leia).**
