@@ -5,7 +5,7 @@
 *Deze add-on heeft Kodi nodig. Tegenwoordig kan je [Kodi installeren](https://kodi.tv/download#download) op bijna ieder toestel: smartphones, tablets, laptops (Windows, Linux, Mac of Chromebook), Android smart TV's, spelconsoles of mediaspelers zoals AppleTV of Amazon FireTV.*
 
 ## Eenvoudige installatie
-De VRT NU Kodi add-on wordt meegeleverd in de standaard **Kodi Add-ons depot**.
+De VRT NU Kodi add-on wordt meegeleverd in de standaard **Kodi Add-ons repository**.
 
 Je kan eenvoudig zoeken in Kodi bij **Zoeken naar add-ons** naar `VRT` en dan de VRT NU add-on installeren.
 
