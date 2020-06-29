@@ -16,7 +16,7 @@ Unfortunately, even if the VRT NU add-on is the most reliable piece of software 
 - Is your issue already reported ?
   - Check the [existing Github issues](https://github.com/pietje666/plugin.video.vrt.nu/issues?q=is:issue+label:bug) for any existing open or closed issue that seems related. Maybe the cause is already known.
 
-- Has your issue already been fixed ?
+- Is your issue already fixed ?
   - Sometimes a newer version or the development version already has had changes or improvements in the code that caused the problem. For this reason you can [[try the latest development version|https://github.com/add-ons/plugin.video.vrt.nu/wiki/Updates]] to verify this.
 
 ## Playback issues
