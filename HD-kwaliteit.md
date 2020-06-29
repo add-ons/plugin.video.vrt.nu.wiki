@@ -17,21 +17,21 @@ Live streams kunnen ook langer duren alvorens ze beginnen te spelen door bufferi
 ## InputStream Adaptive instellen
 Controleer dat InpustStream Adaptive je bandbreedte of stream kwaliteit niet beperkt:
 
-> **Instellingen - InputStream Adaptive** » **Algemeen** » **Max. Bandbreedte (Bit/s)**
+> **Instellingen - InputStream Adaptive** » **Algemeen** » **Maximum bandbreedte (Bit/s)**
 
-> **Instellingen - InputStream Adaptive** » **Algemeen** » **Max. Resolution general decoder**
+> **Instellingen - InputStream Adaptive** » **Algemeen** » **Maximum resolutie algemene decoder**
 
-> **Instellingen - InputStream Adaptive** » **Algemeen** » **Max. Resolution secure decoder**
+> **Instellingen - InputStream Adaptive** » **Algemeen** » **Maximum resolutie beveiligde decoder**
 
 Controleer ook dat je schermresolutie niet genegeerd wordt als ze lager is:
 
-> **Instellingen - InputStream Adaptive** » **Algemeen** » **Ignore Display Resolution**
+> **Instellingen - InputStream Adaptive** » **Algemeen** » **Negeer schermresolutie**
 
 
 ## Desactiveren van artificiële bandbreedtebeperkingen
 Als je enige [[bandbreedtebeperkingen|Bandbreedte]] hebt ingesteld in Kodi, dan kan dit het correct afspelen van HD kwaliteit streams beïnvloeden.
 
-> **Instellingen** » **Systeem** » **Internet toegang** » **Internet connection bandwidth limitation**
+> **Instellingen** » **Systeem** » **Internettoegang** » **Bandbreedte internetverbinding beperken**
 
 > **Instellingen - VRT NU** » **Afspelen** » **Maximum bandbreedte (in kbps)**
 
@@ -41,6 +41,6 @@ Als je enige [[bandbreedtebeperkingen|Bandbreedte]] hebt ingesteld in Kodi, dan 
 ## Activeer DRM ondersteuning
 Controleer dat [[DRM]] ingesteld staat als de stream DRM ondersteuning vereist.
 
-> **Instellingen - VRT NU** » **Afspelen** » **Gebruik DRM _(vereist voor beschermde videos)_**
+> **Instellingen - VRT NU** » **Afspelen** » **Gebruik Widevine DRM _(vereist voor beschermde videos)_**
 
 *Vanaf v1.10.0 is DRM niet langer vereist voor 720p HD kwaliteit met live streams, maar het is mogelijk dat in de toekomst DRM toch opnieuw tijdelijk of definitief nodig zal zijn.*
