@@ -6,7 +6,7 @@
 ## Je proxy instellen
 De VRT NU Kodi add-on ondersteunt de globale proxy configuratie instellingen van Kodi. Je kan je proxy configureren in Kodi via:
 
-> **Instellingen** » **Systeem** » **Internet toegang** » **Gebruik een proxy server**
+> **Instellingen** » **Systeem** » **Internettoegang** » **Gebruik proxyserver**
 
 Voor de meeste gebruikers van de VRT NU add-on is een proxy server nutteloos, maar in sommige organisaties kan je enkel op het Internet door het gebruik van een proxy server.
 
