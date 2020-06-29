@@ -38,7 +38,7 @@ en dan selecteer je het ZIP bestand dat je net hebt afgehaald.
 
 
 ### Een andere ontwikkelversie installeren (feature branch or pull request)
-Zie [[Testing]] om een ZIP bestand te maken van een branch naar keuze om de VRT NU add-on te test, wijzigen of verbeteren.
+Zie [[Testing]] om een ZIP bestand te maken van een branch naar keuze om de VRT NU add-on te testen, wijzigen of verbeteren.
 
 ## Bijkomende informatie
 - [VRT NU add-on releases](https://github.com/add-ons/plugin.video.vrt.nu/releases)
