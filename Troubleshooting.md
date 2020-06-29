@@ -16,6 +16,9 @@ Unfortunately, even if the VRT NU add-on is the most reliable piece of software 
 - Is your issue already reported ?
   - Check the [existing Github issues](https://github.com/pietje666/plugin.video.vrt.nu/issues?q=is:issue+label:bug) for any existing open or closed issue that seems related. Maybe the cause is already known.
 
+- Has your issue already been fixed ?
+  - Sometimes a newer version or the development version already has had changes or improvements in the code that caused the problem. For this reason you can [[try the latest development version|https://github.com/add-ons/plugin.video.vrt.nu/wiki/Updates]] to verify this.
+
 ## Playback issues
 Issues with video playback could be related to various mechanisms in the VRT NU add-on.
 
@@ -23,7 +26,7 @@ Issues with video playback could be related to various mechanisms in the VRT NU 
 - **Stream-related** -- *Depending on context, a different stream is selected for playback*
 - **Subtitle-related** -- *Subtitles could be broken at the source, or incorrectly translated or placed*
 - **Token-related** -- *Different content uses a different mechanism for authorization*
-- **Network-related** -- Your network or DNS may have configuration or reliability issues*
+- **Network-related** -- *Your network or DNS may have configuration or reliability issues*
 - **Bandwidth-related** -- *Your bandwidth or bandwidth-limitations may affect proper playback*
 - **Subscription-related** -- *Popularity may cause oversubscription issues of VRT NU infrastructure*
 - **API-related** -- *Changes to the VRTNU API may affect proper playback*
@@ -38,7 +41,7 @@ The add-on has a few options to troubleshoot any issues at hand.
 - **Refresh favorites** -- *Get the latest favorites from VRT*
 - **Refresh watching activity** -- *Store resume points and watch later info at VRT*
 - **Use menu caching** -- *Menu caching speeds up using the add-on, but could be the cause of issues*
-- **Use local HTTP cachine** -- *HTTP caching speeds up using the add-on, but could be the cause of issues*
+- **Use local HTTP caching** -- *HTTP caching speeds up using the add-on, but could be the cause of issues*
   - **Invalidate local HTTP cache** -- *Get rid of any old caches still being used*
 - **Use InputStream Adaptive** -- *Influence the stream-selection mechanism, MPEG-DASH vs HLS*
   - **InputStream Adaptive settings** -- *This configuration could influence proper playback*
