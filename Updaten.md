@@ -43,4 +43,4 @@ Zie [[Testing]] om een ZIP bestand te maken van een branch naar keuze om de VRT 
 ## Bijkomende informatie
 - [VRT NU add-on releases](https://github.com/add-ons/plugin.video.vrt.nu/releases)
 - [Kodi repo-plugins requests](https://github.com/xbmc/repo-plugins/pulls)
-- [Kodi add-on depot](https://mirrors.kodi.tv/addons/)
+- [Kodi add-on repository](https://mirrors.kodi.tv/addons/)
