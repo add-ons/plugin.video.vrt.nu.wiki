@@ -22,12 +22,12 @@ Je kan ook direct naar één van de menus gaan door een volgende actie:
 import xbmc
 xbmc.executebuiltin('RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
-> **LET OP**: Om naar een menu te gaan gebruik je altijd de `RunAddon` builtin functie.
-
 Je kan ook testen op de command prompt met het commando:
 ```bash
 $ kodi-send -a 'RunAddon(plugin.video.vrt.nu,/livetv)'
 ```
+
+> **LET OP**: Om naar een menu te gaan gebruik je altijd de `RunAddon` builtin functie.
 
 ## Opstarten van live (rechtstreekse) televisie
 Als je liever een rechtstreekse televisiekanaal start, dan kan dat met de volgende actie:
@@ -36,12 +36,12 @@ import xbmc
 xbmc.executebuiltin('PlayMedia(plugin://plugin.video.vrt.nu/play/id/vualto_een_geo)')
 ```
 
-> **LET OP**: Om iets af te spelen (typisch de `/play/` locaties) gebruik je altijd de `PlayMedia` builtin functie.
-
 Je kan ook testen op de command prompt met het commando:
 ```bash
 $ kodi-send -a 'PlayMedia(plugin://plugin.video.vrt.nu/play/id/vualto_een_geo)'
 ```
+
+> **LET OP**: Om iets af te spelen (typisch de `/play/` locaties) gebruik je altijd de `PlayMedia` builtin functie.
 
 ## Springen naar een specifiek menu
 Als je liever springt naar een specifiek menu (op afstand), dan kan je JSON-RPC gebruiken. Er zijn twee oproepmogelijkheden hiervoor, **Addons.ExecuteAddon** or **GUI.ActivateWindow**.
