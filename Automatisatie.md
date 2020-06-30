@@ -16,24 +16,37 @@ import xbmc
 xbmc.executebuiltin('RunAddon(plugin.video.vrt.nu)')
 ```
 
-## Opstarten binnenin een menu
+## Opstarten binnen in een menu
 Je kan ook direct naar één van de menus gaan door een volgende actie:
 ```python
 import xbmc
 xbmc.executebuiltin('RunAddon(plugin.video.vrt.nu,/livetv)')
 ```
+> **LET OP**: Om naar een menu te gaan gebruik je altijd de `RunAddon` builtin functie.
+
+Je kan ook testen op de command prompt met het commando:
+```bash
+$ kodi-send -a 'RunAddon(plugin.video.vrt.nu,/livetv)'
+```
 
 ## Opstarten van live (rechtstreekse) televisie
-Als je liever een rechtstreekse televeisiekanaal start, dan kan dat met de volgende actie:
+Als je liever een rechtstreekse televisiekanaal start, dan kan dat met de volgende actie:
 ```python
 import xbmc
 xbmc.executebuiltin('PlayMedia(plugin://plugin.video.vrt.nu/play/id/vualto_een_geo)')
 ```
 
-## Springen naar een specifiek menu (via JSON-RPC)
+> **LET OP**: Om iets af te spelen (typisch de `/play/` locaties) gebruik je altijd de `PlayMedia` builtin functie.
+
+Je kan ook testen op de command prompt met het commando:
+```bash
+$ kodi-send -a 'PlayMedia(plugin://plugin.video.vrt.nu/play/id/vualto_een_geo)'
+```
+
+## Springen naar een specifiek menu
 Als je liever springt naar een specifiek menu (op afstand), dan kan je JSON-RPC gebruiken. Er zijn twee oproepmogelijkheden hiervoor, **Addons.ExecuteAddon** or **GUI.ActivateWindow**.
 
-**Gebruik van Addons.ExecuteAddon:**
+### Gebruik van Addons.ExecuteAddon
 ```json
 {
     "jsonrpc": "2.0",
@@ -51,8 +64,7 @@ Of bij gebruik van cURL:
 $ curl -X POST -H "content-type:application/json" http://kodi01:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "Addons.ExecuteAddon", "params": {"addonid": "plugin.video.vrt.nu", "params": ["/programs/tik-tak/2019/"] }, "id": 1}'
 ```
 
-
-**Gebruik van GUI.ActivateWindow:**
+### Gebruik van GUI.ActivateWindow
 ```json
 {
     "jsonrpc": "2.0",
@@ -70,8 +82,7 @@ Of bij gebruik van cURL:
 $ curl -X POST -H "content-type:application/json" http://kodi01:8080/jsonrpc -d '{"jsonrpc": "2.0", "method": "GUI.ActivateWindow", "params": {"window": "videos", "parameters": [ "plugin://plugin.video.vrt.nu/programs/tik-tak/allseasons" ]}, "id": 1}'
 ```
 
-
-## Afspelen van de laatste aflevering van een serie (via JSON-RPC)
+## Afspelen van de laatste aflevering van een serie
 We voorzien een functie die meteen de laatste aflevering van een serie of programma afspeelt.
 Je kan deze functie aanroepen via de [Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API).
 
