@@ -37,7 +37,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 
 ### TV
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru en MNM*
-- [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, CAZ2, Vitaya, VTM Kids, VTM Kids Jr en Q-Music*
+- [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, CAZ2, Vitaya, VTM Kids, VTM Nieuws en Q-Music*
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) -- *bevat Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Ketnet, VTM, Vier, Vijf, Zes en VRT NU*
@@ -80,7 +80,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |StuBru           | L V Y |       |                 | L V      |        |
 |MNM              | L V Y |       |                 | L V      |        |
 |VTM              |       | L V Y |                 | L   W    | L      |
-|VTM Nieuws       |       |     Y |                 |     W    |        |
+|VTM Nieuws       |       | L V Y |                 |     W    |        |
 |VTM Koken        |       |     Y |                 |          |        |
 |Q2               |       | L V Y |                 |          | L      |
 |CAZ              |       | L V   |                 |          | L      |
