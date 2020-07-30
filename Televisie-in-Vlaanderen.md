@@ -111,7 +111,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |TV Oost (Oost-Vlaanderen)|   |   |                 | L        |             |        |
 |WTV (West-Vlaanderen)|   |       |                 | L        |             |        |
 |                 |       |       |                 |          |             |        |
-|**Zenders**      |       |       |                 |          |             |**Yelo**|
+|**Zenders**      |       |       |                 |          |**TV Vlaanderen**|**Yelo**|
 |Baby TV          |       |       |                 |          | L V         | L      |
 |Disney VL        |       |       |                 |          | L V         | L      |
 |Duck TV          |       |       |                 |          | L V         |        |
