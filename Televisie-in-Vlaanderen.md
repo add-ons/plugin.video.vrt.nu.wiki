@@ -41,7 +41,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) -- *bevat Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Ketnet, VTM, Vier, Vijf, Zes en VRT NU*
-- [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) -- *in ontwikkeling*
+- [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) -- *(in ontwikkeling) bevat de meeste Vlaamse zenders en meer (35, 50 of 67 zenders)*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat +70 Vlaamse en internationale live kanalen via een Telenet TV abonnement*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, XITE en regionale zenders (enkel live)*
 - [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *bevat Vlaamse series*
