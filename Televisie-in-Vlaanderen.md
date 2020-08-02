@@ -118,17 +118,20 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |FOX NL           |       |       |                 |          | L V         | L      |
 |KanaalZ          |       |       |                 |          | L V         | L      |
 |MENT             |       |       |                 |          | L V         | L      |
-|National Geographic|     |       |                 |          | L V         |        |
-|Nat. Geo. WILD   |       |       |                 |          | L V         |        |
-|Nickelodeon      |       |       |                 |          | L V         |        |
-|Nickelodeon Jr   |       |       |                 |          | L V         |        |
+|National Geographic|     |       |                 |          | L V         | L      |
+|Nat. Geo. WILD   |       |       |                 |          | L V         | L      |
+|Nickelodeon      |       |       |                 |          | L V         | L      |
+|Nickelodeon Jr   |       |       |                 |          | L V         | L      |
 |NPO1             |       |       |                 |          | L V         | L      |
 |NPO2             |       |       |                 |          | L V         | L      |
 |NPO3             |       |       |                 |          | L V         | L      |
 |Schlager TV      |       |       |                 |          | L V         |        |
 |Spike TV         |       |       |                 |          | L V         |        |
 |Discovery VL     |       |       |                 |          |             | L      |
+|Disney JR        |       |       |                 |          |             | L      |
 |DOBBIT TV        |       |       |                 |          |             | L      |
+|Eurosport        |       |       |                 |          |             | L      |
+|Eurosport 2      |       |       |                 |          |             | L      |
 |njam!            |       |       |                 |          |             | L      |
 |PlattelandsTv    |       |       |                 |          |             | L      |
 |Play time        |       |       |                 |          |             | L      |
