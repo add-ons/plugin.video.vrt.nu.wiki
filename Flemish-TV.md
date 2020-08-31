@@ -1,3 +1,5 @@
+**This page is no longer maintained, only the Dutch version is: [[Televisie in Vlaanderen]]**
+
 We now also have [a Kodi Vlaanderen Facebook group](https://www.facebook.com/groups/kodivlaanderen/).
 
 ## How to get free TV and Radio in Flanders ?
