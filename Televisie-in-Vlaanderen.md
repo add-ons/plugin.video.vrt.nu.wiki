@@ -37,7 +37,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 
 ### TV
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu/wiki) -- *bevat Eén, Canvas, Ketnet, Ketnet Jr, Sporza, Radio 1, Radio 2, Klara, StuBru en MNM*
-- [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, Q2, CAZ, CAZ2, Vitaya, VTM Kids, VTM Nieuws en Q-Music*
+- [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, VTM 2, VTM 3, VTM 4, CAZ2, VTM Kids, VTM Nieuws en Q-Music*
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) -- *bevat Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Ketnet, VTM, Vier, Vijf, Zes en VRT NU*
@@ -84,10 +84,10 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |VTM              |       | L V Y |             | L   W    | L V         | L      |
 |VTM Nieuws       |       | L V Y |             |     W    |             |        |
 |VTM Koken        |       |     Y |             |          |             |        |
-|Q2               |       | L V Y |             |          | L V         | L      |
-|CAZ              |       | L V   |             |          | L V         | L      |
+|VTM 2            |       | L V Y |             |          | L V         | L      |
+|VTM 3            |       | L V Y |             |          | L V         | L      |
+|VTM 4            |       | L V   |             |          | L V         | L      |
 |CAZ2             |       | L V   |             |          | L V         | L      |
-|Vitaya           |       | L V Y |             |          | L V         | L      |
 |VTM KIDS         |       | L V Y |             |          | L V         | L      |
 |Q-music          |       | L V Y |             |          |             | L      |
 |Vier             |       |       |   W Y       |     W    | L V         | L      |
