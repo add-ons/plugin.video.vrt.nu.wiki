@@ -82,12 +82,12 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |StuBru           | L V Y |       |             | L V      |             |        |
 |MNM              | L V Y |       |             | L V      |             |        |
 |VTM              |       | L V Y |             | L   W    | L V         | L      |
-|VTM Nieuws       |       | L V Y |             |     W    |             |        |
-|VTM Koken        |       |     Y |             |          |             |        |
 |VTM 2            |       | L V Y |             |          | L V         | L      |
 |VTM 3            |       | L V Y |             |          | L V         | L      |
 |VTM 4            |       | L V   |             |          | L V         | L      |
 |CAZ2             |       | L V   |             |          | L V         | L      |
+|VTM Nieuws       |       | L V Y |             |     W    |             |        |
+|VTM Koken        |       |     Y |             |          |             |        |
 |VTM KIDS         |       | L V Y |             |          | L V         | L      |
 |Q-music          |       | L V Y |             |          |             | L      |
 |Vier             |       |       |   W Y       |     W    | L V         | L      |
