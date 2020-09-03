@@ -65,10 +65,10 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |*VRT NU*              |Live TV + VOD   |720p (Live), 540p (VOD)|                              |
 |*VTM GO*              |Live TV + VOD   |4K, 1080p, 720p, 540p  |                              |
 |*Vier/Vijf/Zes*       |VOD             |540p                   |*Web scraped*                 |
+|*Regio TV*            |Live TV         |1080p,720p, 540p       |                              |
 |*TV Vlaanderen*       |Live TV + VOD   |720p, 540p             |*Betalend, VOD niet compleet* |
 |*Streamz*             |VOD             |1080p, 720p            |*Betalend, ook HBO en films*  |
 |*Yelo*                |Live TV         |1080p, 720p of 540p    |*Telenet klanten*             |
-|*Regio TV*            |Live TV         |1080p,720p, 540p       |                              |
 
 #### TV Zenders
 |Zenders          |VRT NU |VTM GO |Vier/Vijf/Zes|Retrospect|TV Vlaanderen|Yelo    |
