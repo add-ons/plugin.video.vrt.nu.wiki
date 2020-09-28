@@ -132,7 +132,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - **programTags**
   - **programTags.title**
 - **programType**
-  - one of: oneoff, reeksaflopend, reeksoplopend
+  - one of: daily, oneoff, reeksaflopend, reeksoplopend
 - **programUrl**
 - **seasons**
 - **seasonTitle**
