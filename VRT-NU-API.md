@@ -83,7 +83,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 
 ### order
 - **value:** _desc_ or _asc_
-- **order:** sort search results by facet.
+- **order:** sort search results descending or ascending.
 - Defaults to `desc`.
 
 ### orderBy
