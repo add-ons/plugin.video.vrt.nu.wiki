@@ -88,7 +88,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 
 ### orderBy
 - **value:** any key from the api
-- **order:** sort search results by key
+- **order:** order search results by key
 
 ### facets[key]=[values]
 - **value:** keys and values from the api
