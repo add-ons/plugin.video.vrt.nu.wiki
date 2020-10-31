@@ -128,7 +128,7 @@ $ curl -X POST -H "content-type:application/json" http://localhost:8080/jsonrpc 
 
 ## Plugin API
 The different actions are found in the main plugin entry source code:
-https://github.com/pietje666/plugin.video.vrt.nu/blob/master/resources/lib/addon.py
+https://github.com/add-ons/plugin.video.vrt.nu/blob/master/resources/lib/addon.py
 
 Possible actions include:
 
@@ -201,5 +201,5 @@ Possible actions include:
 - [Autoexec.py on Kodi website](https://kodi.wiki/view/Autoexec.py)
 - [The Kodi JSON-RPC API](https://kodi.wiki/?title=JSON-RPC_API)
 - Examples using Home Automation
-  - https://github.com/pietje666/plugin.video.vrt.nu/issues/293#issuecomment-500122864
-  - https://github.com/pietje666/plugin.video.vrt.nu/issues/513
+  - https://github.com/add-ons/plugin.video.vrt.nu/issues/293#issuecomment-500122864
+  - https://github.com/add-ons/plugin.video.vrt.nu/issues/513
