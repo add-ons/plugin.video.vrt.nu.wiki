@@ -101,7 +101,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |vlaamsparlement.tv|      |       |             |          |             | L      |
 |Gent Stadsbestuur|       |       |             |          |             |        |
 |                 |       |       |             |          |             |        |
-|**Zenders**      |**Regio TV**|  |             |          |             |        |
+|**Zenders**      |**Regio TV**|  |             |          |**TV Vlaanderen**|    |
 |ATV (Antwerpen)  | L     |       |             |          | L           |        |
 |AVS (Gent)       |       |       |             |          |             |        |
 |BRUZZ (Brussel)  | L     |       |             |          |             |        |
