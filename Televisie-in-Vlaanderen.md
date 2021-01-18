@@ -40,7 +40,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- *bevat VTM, VTM 2, VTM 3, VTM 4, CAZ2, VTM Kids, VTM Nieuws en Q-Music*
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) -- *bevat Vier, Vijf en Zes*
 - [Regio TV](https://github.com/add-ons/plugin.video.regiotv) -- *bevat Vlaamse regionale zenders (enkel live)*
-- [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Ketnet, VTM, Vier, Vijf, Zes en VRT NU*
+- [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect/wiki) -- *bevat Eén, Ketnet, Vier, Vijf, Zes en VRT NU*
 - [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) -- *bevat de meeste Vlaamse zenders en meer (35, 50 of 67 zenders)*
 - [Streamz](https://github.com/add-ons/plugin.video.streamz) -- *bevat veel Vlaamse content van DPG, SBS en VRT, maar ook HBO series en films, maar geen live tv*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat +70 Vlaamse en internationale live kanalen via een Telenet TV abonnement*
@@ -73,17 +73,17 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 #### TV Zenders
 |Zenders          |VRT NU |VTM GO |Vier/Vijf/Zes|Retrospect|TV Vlaanderen|Yelo    |
 |:----------------|:-----:|:-----:|:-----------:|:--------:|:-----------:|:------:|
-|Eén              | L V Y |       |             | L V W    | L V         |L      |
-|Canvas           | L V Y |       |             | L V      | L V         |L      |
-|Ketnet           | L V Y |       |             | L V W    | L V         |L      |
+|Eén              | L V Y |       |             |   V W    | L V         |L      |
+|Canvas           | L V Y |       |             |   V      | L V         |L      |
+|Ketnet           | L V Y |       |             |   V      | L V         |L      |
 |Ketnet Junior    | L V Y |       |             |   V      |             |       |
-|Sporza           | L V Y |       |             | L        |             |        |
+|Sporza           | L V Y |       |             |          |             |        |
 |Radio 1          | L V Y |       |             |          |             |        |
 |Radio 2          | L V Y |       |             |          |             |        |
 |Klara            | L V Y |       |             |          |             |        |
-|StuBru           | L V Y |       |             | L V      |             |        |
-|MNM              | L V Y |       |             | L V      |             |        |
-|VTM              |       | L V Y |             | L        | L V         | L      |
+|StuBru           | L V Y |       |             |   V      |             |        |
+|MNM              | L V Y |       |             |   V      |             |        |
+|VTM              |       | L V Y |             |          | L V         | L      |
 |VTM 2            |       | L V Y |             |          | L V         | L      |
 |VTM 3            |       | L V Y |             |          | L V         | L      |
 |VTM 4            |       | L V   |             |          | L V         | L      |
