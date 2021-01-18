@@ -101,17 +101,17 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 |vlaamsparlement.tv|      |       |             |          |             | L      |
 |Gent Stadsbestuur|       |       |             |          |             |        |
 |                 |       |       |             |          |             |        |
-|**Zenders**      |       |       |             |**Regio TV**|           |        |
-|ATV (Antwerpen)  |       |       |             | L        | L           |        |
+|**Zenders**      |**Regio TV**|  |             |          |             |        |
+|ATV (Antwerpen)  | L     |       |             |          | L           |        |
 |AVS (Gent)       |       |       |             |          |             |        |
-|BRUZZ (Brussel)  |       |       |             | L        |             |        |
-|Focus TV (West-Vlaanderen)|  |   |             | L        |             |        |
+|BRUZZ (Brussel)  | L     |       |             |          |             |        |
+|Focus TV (West-Vlaanderen)| L |  |             |          |             |        |
 |RingTV (Vlaamse rand)|   |       |             |          |             |        |
-|ROB TV (Brabant) |       |       |             | L        |             |        |
+|ROB TV (Brabant) | L     |       |             |          |             |        |
 |RTV (Kempen)     |       |       |             |          |             |        |
-|TVL (Limburg)    |       |       |             | L        | L           |        |
-|TV Oost (Oost-Vlaanderen)|   |   |             | L        | L           |        |
-|WTV (West-Vlaanderen)|   |       |             | L        |             |        |
+|TVL (Limburg)    | L     |       |             |          | L           |        |
+|TV Oost (Oost-Vlaanderen)| L |   |             |          | L           |        |
+|WTV (West-Vlaanderen)| L |       |             |          |             |        |
 |                 |       |       |             |          |             |        |
 |**Zenders**      |       |       |             |          |**TV Vlaanderen**|**Yelo**|
 |192TV            |       |       |             |          | L V         |        |
