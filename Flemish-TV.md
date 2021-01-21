@@ -70,18 +70,18 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 #### TV Channels
 |Channels         |VRT NU |VTM GO |Vier / Vijf / Zes|Retrospect|Yelo    |
 |:----------------|:-----:|:-----:|:-----------:|:--------:|:------:|
-|Eén              | L V Y |       |             | L V W    | L      |
-|Canvas           | L V Y |       |             | L V      | L      |
-|Ketnet           | L V Y |       |             | L V W    | L      |
+|Eén              | L V Y |       |             |   V W    | L      |
+|Canvas           | L V Y |       |             |   V      | L      |
+|Ketnet           | L V Y |       |             |   V      | L      |
 |Ketnet Junior    | L V Y |       |             |   V      |        |
-|Sporza           | L V Y |       |             | L        |        |
+|Sporza           | L V Y |       |             |          |        |
 |Radio 1          | L V Y |       |             |          |        |
 |Radio 2          | L V Y |       |             |          |        |
 |Klara            | L V Y |       |             |          |        |
-|StuBru           | L V Y |       |             | L V      |        |
-|MNM              | L V Y |       |             | L V      |        |
-|VTM              |       | L V Y |             | L   W    | L      |
-|VTM Nieuws       |       |     Y |             |     W    |        |
+|StuBru           | L V Y |       |             |   V      |        |
+|MNM              | L V Y |       |             |   V      |        |
+|VTM              |       | L V Y |             |          | L      |
+|VTM Nieuws       |       |     Y |             |          |        |
 |VTM Koken        |       |     Y |             |          |        |
 |Q2               |       | L V Y |             |          | L      |
 |CAZ              |       | L V   |             |          | L      |
