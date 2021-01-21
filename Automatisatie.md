@@ -1,6 +1,12 @@
 *The English translation is available at [[Automation]].*
 
 ## De VRT NU add-on starten tijdens de Kodi startup
+### Nieuwe manier
+De nieuwe manier is beschreven op de volgende Kodi wiki pagina: https://kodi.wiki/view/Autoexec_Service
+
+Buiten een wat complexere aanpassing en een andere locatie voor de `autoexec.py` file, verandert er weinig.
+
+### Oude manier (Kodi v18 and older)
 Je kan Kodi acties laten uitvoeren bij het opstarten door een *autoexec.py* bestand aan the make in je Kodi *userdata* directory.
 
 Op een typisch Linux systeem is dit de volgende directory:
