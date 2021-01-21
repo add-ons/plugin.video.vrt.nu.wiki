@@ -66,7 +66,7 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |*VRT NU*              |Live TV + VOD   |720p (Live), 540p (VOD)|
 |*VTM GO*              |Live TV + VOD   |4K, 1080p, 720p, 540p  |
 |*Vier/Vijf/Zes*       |VOD             |540p                   |*Web scraping*
-|*Regio TV*            |Live TV         |720p, 540p             |
+|*Regio TV*            |Live TV         |1080p, 720p, 540p      |
 |*TV Vlaanderen*       |Live TV + VOD   |720p, 540p             |*Paid subscription, VOD incomplete*
 |*Streamz*             |VOD             |1080p, 720p            |*Paid subscription, also HBO and movies*
 |*Yelo*                |Live TV         |1080p, 720p of 540p    |*Telenet customers*
