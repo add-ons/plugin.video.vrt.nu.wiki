@@ -84,10 +84,10 @@ A few alternatives exist to access Flemish TV channels and Radio on Kodi.
 |Klara            | L V Y |       |             |          |             |
 |StuBru           | L V Y |       |             |   V      |             |
 |MNM              | L V Y |       |             |   V      |             |
-|VTM              |       | L V Y |             |          | L V Y       | L      |
-|VTM 2            |       | L V Y |             |          | L V Y       | L      |
-|VTM 3            |       | L V Y |             |          | L V Y       | L      |
-|VTM 4            |       | L V Y |             |          | L V Y       | L      |
+|VTM              |       | L V Y |             |          | L V         | L      |
+|VTM 2            |       | L V Y |             |          | L V         | L      |
+|VTM 3            |       | L V Y |             |          | L V         | L      |
+|VTM 4            |       | L V Y |             |          | L V         | L      |
 |CAZ2             |       | L V   |             |          | L V         | L      |
 |VTM Nieuws       |       | L V Y |             |          |             |
 |VTM Koken        |       |     Y |             |          |             |
