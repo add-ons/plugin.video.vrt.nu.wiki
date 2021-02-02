@@ -67,30 +67,30 @@ In Kodi the best way to test a new version of the add-on is by loading another a
 Our testing-suite also includes a command-line utility that can run any API call directly.
 
 ### Show main menu
-```
-$ ./test/run.py /
-** Running URI: plugin://plugin.video.vrt.nu/
-Debug: [plugin.video.vrt.nu][routing] Dispatching to 'main_menu', args: {}
-* A-Z -> /programs
-* Categories -> /categories
-* Channels -> /channels
-* Live TV -> /livetv
-* Most recent -> /recent
-* Soon offline -> /offline
-* Featured content -> /featured
-* TV guide -> /tvguide
-* Search VRT NU -> /search
-```
+    $ ./tests/run.py /
+    ** Running URI plugin://plugin.video.vrt.nu/ with args 
+    Info: [plugin.video.vrt.nu] Access: plugin://plugin.video.vrt.nu/
+    Debug: [plugin.video.vrt.nu][routing] Dispatching to 'main_menu', args: {}
+    -=( VRT NU )=-
+    » My favorites → /favorites
+    » All programs → /programs
+    » Categories → /categories
+    » Channels → /channels
+    » Live TV → /livetv
+    » Most recent → /recent
+    » Soon offline → /offline
+    » Featured content → /featured
+    » TV guide → /tvguide/date
+    » Search VRT NU → /search
+
 
 ### Show program listing
-```
-$ ./test/run.py /programs/buck
-** Running URI: plugin://plugin.video.vrt.nu/programs/buck
-Debug: [plugin.video.vrt.nu][routing] Dispatching to 'programs', args: {u'program': u'buck'}
-Notice: [plugin.video.vrt.nu] URL get: https://vrtnu-api.vrt.be/search?i=video&facets[programUrl]=//www.vrt.be/vrtnu/a-z/buck/&size=300
-* 03/07 - Katrien onderzoekt Buck in het ziekenhuis -> /play/id/vid-e1a59c6f-49eb-43f6-95c6-1fde47b55950/pbs-pub-98650577-63c2-4dcc-b8ae-ea84cc82aacc
-* 02/07 - Buck leert als een mens te leven -> /play/id/vid-e11ba6ff-259f-46d0-ae61-2bbb60a720e7/pbs-pub-f61cabb6-adc6-424a-a3bd-b094f22f9242
-* 01/07 - Hanne en Katrien houden een 'ladies night' -> /play/id/vid-7faef97a-5b49-4e4c-8167-6c255b45b6f0/pbs-pub-56532a92-6df1-4b69-b0ca-c0b8789e78bf
-* 30/06 - Elias ontdekt Buck in zijn kleerkast -> /play/id/vid-450e8d44-f6f0-4ae3-9e89-4e3524fe0a0f/pbs-pub-647cf2b7-c478-44df-95be-44aa89dcb622
-* 29/06 - Tijdens een onweer kruipt Buck uit een game -> /play/id/vid-99ae77f8-980c-43cd-90b1-f3b2a32c544d/pbs-pub-e389c3a8-ba3e-43fb-80bd-bf8c7febd878
-```
+    $ ./tests/run.py /programs/buck
+    ** Running URI plugin://plugin.video.vrt.nu/programs/buck with args 
+    Info: [plugin.video.vrt.nu] Access: plugin://plugin.video.vrt.nu/programs/buck
+    Debug: [plugin.video.vrt.nu][routing] Dispatching to 'programs', args: {u'program': u'buck'}
+    Notice: [plugin.video.vrt.nu] URL get: https://vrtnu-api.vrt.be/search?i=video&facets[programUrl]=//www.vrt.be/vrtnu/a-z/buck/&size=300
+    -=( Buck )=-
+    · Katrien onderzoekt Buck in het ziekenhuis → /play/id/vid-e1a59c6f-49eb-43f6-95c6-1fde47b55950/pbs-pub-dc469808-d71a-48c4-9477-c75f56329d30
+    · Dylan heeft een verrassing voor Mona → /play/id/vid-ec0717e4-bf3b-4805-8930-b809534db2b9/pbs-pub-aedc6044-6d42-48b7-a6da-cc920e3f692a
+    · Buck ontdekt dat Dylan Elias chanteert → /play/id/vid-388ea27a-1b35-425b-bc2e-630f90ee217c/pbs-pub-09416e93-acee-4043-9a4a-5c78f3875496
