@@ -44,6 +44,7 @@ Er zijn reeds een aantal mogelijkheden om vandaag Vlaamse televisie en radio te 
 - [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) -- *bevat de meeste Vlaamse zenders en meer (35, 50 of 67 zenders)*
 - [Streamz](https://github.com/add-ons/plugin.video.streamz) -- *bevat veel Vlaamse content van DPG, SBS en VRT, maar ook HBO series en films, maar geen live tv*
 - [Yelo](https://kodi.tv/addon/plugins-video-add-ons/yelo) -- *bevat +70 Vlaamse en internationale live kanalen via een Telenet TV abonnement*
+- [Catch-up TV & More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore) -- *bevat VRT, HLN en regionale zenders (enkel live)*
 - [Hans Kanalenlijst](https://github.com/Opvolger/plugin.video.hanssettings) -- *bevat VRT, XITE en regionale zenders (enkel live)*
 - [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- *bevat Vlaamse series*
 
