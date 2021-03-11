@@ -72,8 +72,8 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - **query:** keywords for your search query
 
 ### size
-- **value:** integer between 1 and 150
-- size, number of results per page, maximum value is 150.
+- **value:** integer between 1 and 300
+- size, number of results per page, maximum value is 300.
 - Defaults to `10`.
 
 ### from
