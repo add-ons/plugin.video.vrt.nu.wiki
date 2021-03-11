@@ -196,3 +196,4 @@ These are the internal channel codes (e.g. as used for EPG):
 - https://vrtnu-api.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
 - https://search.vrt.be/search?facets%5BprogramUrl%5D=test&facets%5BprogramUrl%5D=test
 - https://vrtnu-api.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
+- https://search.vrt.be/search?facets[allowedRegion]=[BE,WORLD]&size=300&from=9901
