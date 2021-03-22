@@ -185,6 +185,15 @@ These are the internal channel codes (e.g. as used for EPG):
     "adobeCloudId": "8f5c5681-5caa-46a8-8d6b-a194a0c46e6b"
 }
 ```
+## AEM JSON Exporter
+
+You can get all VRT NU Website content as a json file.
+
+# Examples:
+- Full VRT NU Homepage: https://www.vrt.be/vrtnu/jcr:content/par.model.json
+  - Item list from VRT NU Homepage https://www.vrt.be/vrtnu/jcr:content/par/list_946984311.model.json
+
+More info https://experienceleague.adobe.com/docs/experience-manager-64/developing/components/json-exporter.html
 
 ## Various other links
 - Production release information: https://tms.vrt.be/launch-EN0e9fa5f66610469ebf0ca80ecefbc63f.min.js
