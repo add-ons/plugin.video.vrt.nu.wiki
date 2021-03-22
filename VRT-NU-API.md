@@ -189,7 +189,7 @@ These are the internal channel codes (e.g. as used for EPG):
 
 You can get all VRT NU Website content as a json file.
 
-# Examples:
+### Examples:
 - Full VRT NU Homepage: https://www.vrt.be/vrtnu/jcr:content/par.model.json
   - Item list from VRT NU Homepage https://www.vrt.be/vrtnu/jcr:content/par/list_946984311.model.json
 
