@@ -192,6 +192,8 @@ You can get all VRT NU Website content as a json file.
 ### Examples:
 - Full VRT NU Homepage: https://www.vrt.be/vrtnu/jcr:content/par.model.json
   - Item list from VRT NU Homepage https://www.vrt.be/vrtnu/jcr:content/par/list_946984311.model.json
+- VRT NU Categorieën: https://www.vrt.be/vrtnu/categorieen/jcr:content/par/categories.model.json
+- VRT NU Thuis program listing: https://www.vrt.be/vrtnu/a-z/thuis.model.json
 
 More info https://experienceleague.adobe.com/docs/experience-manager-64/developing/components/json-exporter.html
 
