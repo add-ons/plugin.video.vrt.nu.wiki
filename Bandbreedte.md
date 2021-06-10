@@ -32,6 +32,6 @@ De volgende lijst is gemaakt door te kijken naar een stream manifest, je situati
 |512 kbps                |270p       |480x270      |                                                  |
 |1024 kbps               |360p       |640x360      |                                                  |
 |1536 kbps               |432p       |768x432      |                                                  |
-|2048 kbps               |540p       |960x540      |*Maximum voor de meeste VRT NU streams*           |
-|3072 kbps               |720p       |1280x720     |*Enkel voor live tv streams, zie [[HD kwaliteit]]*|
-|5120 kbps               |1080p      |1920x1080    |*VRT NU biedt (nog) geen 1080p HD streams aan*    |
+|2048 kbps               |540p       |960x540      |*Maximum voor uitgesteld kijken (VOD)*            |
+|3072 kbps               |720p       |1280x720     |                                                  |
+|5120 kbps               |1080p      |1920x1080    |*Enkel voor live tv streams, zie [[HD kwaliteit]]*|
