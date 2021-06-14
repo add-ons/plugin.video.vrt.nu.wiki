@@ -12,8 +12,8 @@ The VRT NU add-on uses the **script.module.inputstreamhelper** plugin which is a
 
 From time to time this plugin will check and update the existing Widevine library when needed.
 
-## Enable 720p HD quality live TV streams
-Look at [[HD quality]] for the instructions to enable 720p HD quality.
+## Enable 720p or 1080p HD quality live TV streams
+Look at [[HD quality]] for the instructions to enable 720p or 1080p HD quality.
 
 ## Related information
 - [The script.module.inputstreamhelper project](https://github.com/emilsvennesson/script.module.inputstreamhelper)
