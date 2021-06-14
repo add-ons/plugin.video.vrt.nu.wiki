@@ -12,8 +12,8 @@ De VRT NU add-on gebruikt de **script.module.inputstreamhelper** plugin voor het
 
 Af en toe zal deze plugin ook controleren of je de laatste versie hebt, en vragen om de versie bij te werken indien nodig.
 
-## Activeren van 720p HD kwaliteit live tv streams
-Zie [[HD kwaliteit]] voor instructies om 720p HD kwaliteit te activeren.
+## Activeren van 720p of 1080p HD kwaliteit live tv streams
+Zie [[HD kwaliteit]] voor instructies om 720p of 1080p HD kwaliteit te activeren.
 
 ## Bijkomende informatie
 - [VUALTO DRM documentatie](https://docs.vualto.com/projects/vudrm/en/latest/) [(download in PDF-formaat)](https://readthedocs.com/projects/vualto-vudrm-public-docs/downloads/pdf/latest/)
