@@ -24,7 +24,7 @@ The Search API only accepts GET requests and returns JSON information using cont
 - List 50 most recent episodes from ketnet: https://search.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
 ### Last chance
-- List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2019-05-17
+- List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2021-09-09
 
 This opens up the possibility list items that will disappear soon. We can have the same list filtered by programName for the "My programs" section. We can also list multiple dates:
 
