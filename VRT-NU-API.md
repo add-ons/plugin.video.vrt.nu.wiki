@@ -18,7 +18,7 @@ The Search API only accepts GET requests and returns JSON information using cont
 
 ### Program listing
 - List specific item by programName: https://search.vrt.be/search?size=150&facets[programName]=ademloos
-- List specific item by programUrl: https://search.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/ademloos/
+- List specific item by programUrl: https://search.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/winteruur/
 
 ### Recent listing
 - List 50 most recent episodes from ketnet: https://search.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
