@@ -17,7 +17,7 @@ The Search API only accepts GET requests and returns JSON information using cont
 - https://search.vrt.be/search?size=150&facets[categories]=docu
 
 ### Program listing
-- List specific item by programName: https://search.vrt.be/search?size=150&facets[programName]=ademloos
+- List specific item by programName: https://search.vrt.be/search?size=150&facets[programName]=winteruur
 - List specific item by programUrl: https://search.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/winteruur/
 
 ### Recent listing
