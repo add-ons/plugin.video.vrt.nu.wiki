@@ -155,7 +155,7 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - Ketnet: https://www.vrt.be/vrtnu-static/screenshots/ketnet.jpg
 
 ## EPG API
-- EPG information: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
+- EPG information: https://www.vrt.be/bin/epg/schedule.2021-09-09.json
 
 ## Services API
 This API is accessible through: https://services.vrt.be/
