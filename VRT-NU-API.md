@@ -8,8 +8,6 @@ The public API seems limited, like shown here: https://www.vrt.be/etc.clientlibs
 The VRT NU API is using the following domains:
 - search.vrt.be
 
-It is probably better to use the **vrtnu-api.vrt.be** for all requests.
-
 ## Search API
 The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
 
@@ -23,7 +21,7 @@ The Search API only accepts GET requests and returns JSON information using cont
 - List specific item by programUrl: https://search.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/ademloos/
 
 ### Recent listing
-- List 50 most recent episodes from ketnet: https://vrtnu-api.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
+- List 50 most recent episodes from ketnet: https://search.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
 ### Last chance
 - List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2019-05-17
@@ -41,7 +39,7 @@ The order will list programs based on broadcast date by default (newest first), 
 
 ### Dotted notation
 You can use dot notation in facets to navigate a level deeper in the JSON data:
-- https://vrtnu-api.vrt.be/search?i=video&facets[programTags.title]=Kinderen
+- https://search.vrt.be/search?i=video&facets[programTags.title]=Kinderen
 
 ## Suggest API
 The Suggest API gives access to short program info, e.g. https://search.vrt.be/suggest?q=waes
@@ -49,14 +47,14 @@ The Suggest API gives access to short program info, e.g. https://search.vrt.be/s
 The Suggest API only accepts GET requests and returns JSON information using content-type *application/json*.
 
 ### A-Z listing
-- Example A-Z listing: https://vrtnu-api.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
+- Example A-Z listing: https://search.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
 
 ### Category listing
-- List all items for **docu**: https://vrtnu-api.vrt.be/suggest?facets[categories]=docu
+- List all items for **docu**: https://search.vrt.be/suggest?facets[categories]=docu
 
 ### Episode listing
-- Detect multiple seasons by facets/buckets in episode list: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
-- List episodes by season: https://vrtnu-api.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
+- Detect multiple seasons by facets/buckets in episode list: https://search.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
+- List episodes by season: https://search.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
 
 ## VRT API parameters
 This is a limited list, there are more parameters to be used.
@@ -152,9 +150,9 @@ Check https://www.vrt.be/etc/clientlibs/components/search.js for more details.
 - Long API URLs with lots of query paramaters can result in an **HTTP 400 Bad Request** error, this still needs to be investigated
 
 ## Screenshot API
-- Eén: https://vrtnu-api.vrt.be/screenshots/een.jpg
-- Canvas: https://vrtnu-api.vrt.be/screenshots/canvas.jpg
-- Ketnet: https://vrtnu-api.vrt.be/screenshots/ketnet.jpg
+- Eén: https://www.vrt.be/vrtnu-static/screenshots/een.jpg
+- Canvas: https://www.vrt.be/vrtnu-static/screenshots/canvas.jpg
+- Ketnet: https://www.vrt.be/vrtnu-static/screenshots/ketnet.jpg
 
 ## EPG API
 - EPG information: https://www.vrt.be/bin/epg/schedule.2019-04-17.json
@@ -203,7 +201,7 @@ More info https://experienceleague.adobe.com/docs/experience-manager-64/developi
 - Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
 
 ## Interesting errors
-- https://vrtnu-api.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
+- https://search.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
 - https://search.vrt.be/search?facets%5BprogramUrl%5D=test&facets%5BprogramUrl%5D=test
-- https://vrtnu-api.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
+- https://search.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
 - https://search.vrt.be/search?facets[allowedRegion]=[BE,WORLD]&size=300&from=9901
