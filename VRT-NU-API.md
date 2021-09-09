@@ -7,7 +7,6 @@ The public API seems limited, like shown here: https://www.vrt.be/etc.clientlibs
 ## Domains
 The VRT NU API is using the following domains:
 - search.vrt.be
-- vrtnu-api.vrt.be (Reverse proxy for search.vrt.be)
 
 It is probably better to use the **vrtnu-api.vrt.be** for all requests.
 
