@@ -189,6 +189,7 @@ You can get all VRT NU Website content as a json file.
 ### Examples:
 - Full VRT NU Homepage: https://www.vrt.be/vrtnu/jcr:content/par.model.json
   - Popular on VRT NU item list: https://www.vrt.be/vrtnu/jcr:content/par/list.model.json
+- VRT NU A-Z Catalog: https://www.vrt.be/vrtnu/a-z/jcr:content/par/glossary.model.json
 - VRT NU Categorieën: https://www.vrt.be/vrtnu/categorieen/jcr:content/par/categories.model.json
 - VRT NU Thuis program listing: https://www.vrt.be/vrtnu/a-z/thuis.model.json
 
