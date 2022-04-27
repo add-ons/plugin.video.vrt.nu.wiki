@@ -6,55 +6,55 @@ The public API seems limited, like shown here: https://www.vrt.be/etc.clientlibs
 
 ## Domains
 The VRT NU API is using the following domains:
-- search.vrt.be
+- search7.vrt.be
 
 ## Search API
-The Search API gives access to all program info, e.g. https://search.vrt.be/search?q=waes
+The Search API gives access to all program info, e.g. https://search7.vrt.be/search?q=waes
 
 The Search API only accepts GET requests and returns JSON information using content-type *application/json*.
 
 ### Category listing
-- https://search.vrt.be/search?size=150&facets[categories]=docu
+- https://search7.vrt.be/search?size=150&facets[categories]=docu
 
 ### Program listing
-- List specific item by programName: https://search.vrt.be/search?size=150&facets[programName]=winteruur
-- List specific item by programUrl: https://search.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/winteruur/
+- List specific item by programName: https://search7.vrt.be/search?size=150&facets[programName]=winteruur
+- List specific item by programUrl: https://search7.vrt.be/search?size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/winteruur/
 
 ### Recent listing
-- List 50 most recent episodes from ketnet: https://search.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
+- List 50 most recent episodes from ketnet: https://search7.vrt.be/search?i=video&size=50&facets[transcodingStatus]=AVAILABLE&facets[brands]=ketnet
 
 ### Last chance
-- List of videos that disappear soon: https://search.vrt.be/search?size=150&facets[assetOffTime]=2021-09-09
+- List of videos that disappear soon: https://search7.vrt.be/search?size=150&facets[assetOffTime]=2021-09-09
 
 This opens up the possibility list items that will disappear soon. We can have the same list filtered by programName for the "My programs" section. We can also list multiple dates:
 
-- List multiple days: https://search.vrt.be/search?size=150&facets[assetOffTime]=[2019-05-18,2019-05-19]&order=asc
+- List multiple days: https://search7.vrt.be/search?size=150&facets[assetOffTime]=[2019-05-18,2019-05-19]&order=asc
 
 The order will list programs based on broadcast date by default (newest first), or ascending (oldest first). If you list more than one date, it will sort first by date of removal, and then by broadcast date (which is highly inconvenient for us).
 
 - Date format: https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-date-format.html
 
 ### Everything
-- https://search.vrt.be/search?q=/.*n/
+- https://search7.vrt.be/search?q=/.*n/
 
 ### Dotted notation
 You can use dot notation in facets to navigate a level deeper in the JSON data:
-- https://search.vrt.be/search?i=video&facets[programTags.title]=Kinderen
+- https://search7.vrt.be/search?i=video&facets[programTags.title]=Kinderen
 
 ## Suggest API
-The Suggest API gives access to short program info, e.g. https://search.vrt.be/suggest?q=waes
+The Suggest API gives access to short program info, e.g. https://search7.vrt.be/suggest?q=waes
 
 The Suggest API only accepts GET requests and returns JSON information using content-type *application/json*.
 
 ### A-Z listing
-- Example A-Z listing: https://search.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
+- Example A-Z listing: https://search7.vrt.be/suggest?facets[transcodingStatus]=AVAILABLE
 
 ### Category listing
-- List all items for **docu**: https://search.vrt.be/suggest?facets[categories]=docu
+- List all items for **docu**: https://search7.vrt.be/suggest?facets[categories]=docu
 
 ### Episode listing
-- Detect multiple seasons by facets/buckets in episode list: https://search.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
-- List episodes by season: https://search.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
+- Detect multiple seasons by facets/buckets in episode list: https://search7.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/
+- List episodes by season: https://search7.vrt.be/search?i=video&size=150&facets[programUrl]=//www.vrt.be/vrtnu/a-z/fc-de-kampioenen/&facets[seasonTitle]=2
 
 ## VRT API parameters
 This is a limited list, there are more parameters to be used.
@@ -202,7 +202,7 @@ More info https://experienceleague.adobe.com/docs/experience-manager-64/developi
 - Manifest: https://www.vrt.be/etc.clientlibs/vrtvideo/clientlibs/clientlib-site/resources/manifest.json
 
 ## Interesting errors
-- https://search.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
-- https://search.vrt.be/search?facets%5BprogramUrl%5D=test&facets%5BprogramUrl%5D=test
-- https://search.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
-- https://search.vrt.be/search?facets[allowedRegion]=[BE,WORLD]&size=300&from=9901
+- https://search7.vrt.be/search?i=video&size=150&facets%5BbroadcastDate%5D=2019-04-25
+- https://search7.vrt.be/search?facets%5BprogramUrl%5D=test&facets%5BprogramUrl%5D=test
+- https://search7.vrt.be/search?i=video&facets%5Bx%5D%5Bx%5
+- https://search7.vrt.be/search?facets[allowedRegion]=[BE,WORLD]&size=300&from=9901
