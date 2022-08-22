@@ -1,13 +1,13 @@
-[![GitHub release](https://img.shields.io/github/release/add-ons/plugin.video.vrt.nu.svg)](https://github.com/add-ons/plugin.video.vrt.nu/releases)
-[![Build status](https://github.com/add-ons/plugin.video.vrt.nu/workflows/CI/badge.svg)](https://github.com/add-ons/plugin.video.vrt.nu/actions)
-[![Codecov status](https://img.shields.io/codecov/c/github/add-ons/plugin.video.vrt.nu/master)](https://codecov.io/gh/add-ons/plugin.video.vrt.nu/branch/master)
+[![GitHub release](https://img.shields.io/github/release/add-ons/plugin.video.vrtmax.svg)](https://github.com/add-ons/plugin.video.vrtmax/releases)
+[![Build status](https://github.com/add-ons/plugin.video.vrtmax/workflows/CI/badge.svg)](https://github.com/add-ons/plugin.video.vrtmax/actions)
+[![Codecov status](https://img.shields.io/codecov/c/github/add-ons/plugin.video.vrtmax/master)](https://codecov.io/gh/add-ons/plugin.video.vrtmax/branch/master)
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-yellow.svg)](https://opensource.org/licenses/GPL-3.0)
-[![Contributors](https://img.shields.io/github/contributors/add-ons/plugin.video.vrt.nu.svg)](https://github.com/add-ons/plugin.video.vrt.nu/graphs/contributors)
+[![Contributors](https://img.shields.io/github/contributors/add-ons/plugin.video.vrtmax.svg)](https://github.com/add-ons/plugin.video.vrtmax/graphs/contributors)
 [![Python](https://img.shields.io/badge/python-2.7%20%7C%203.5-blue?logo=python)](https://kodi.tv/article/attention-addon-developers-migration-python-3)
 [![Donate!](https://img.shields.io/static/v1.svg?label=&message=Donate!&color=lightgrey&logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6C58R2PNAWTNW&source=url)
 
-# VRT NU Kodi Add-on
-Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
+# VRT MAX Kodi Add-on
+Dit is een ruimte waar we samenwerken rond de VRT MAX Kodi Add-on.
 
 **Dit project wordt niet onderschreven door VRT.**
 
@@ -48,4 +48,4 @@ Dit is een ruimte waar we samenwerken rond de VRT NU Kodi Add-on.
 - [[Philosophy]]
 - [[Test plan]]
 - [[Testing]]
-- [[VRT NU API]]
+- [[VRT MAX API]]
